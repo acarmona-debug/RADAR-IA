@@ -1,120 +1,123 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Resumen de las últimas innovaciones y herramientas en inteligencia artificial.",
-  "opening_message": "Las siguientes informaciones destacan los desarrollos más importantes en herramientas, modelos, integraciones y características nuevas en el ámbito de la inteligencia artificial.",
+  "intro_message": "Las últimas novedades en herramientas, modelos y frameworks para impulsar el desarrollo de la IA.",
+  "opening_message": "En este radar, priorizamos las innovaciones clave que pueden impactar el futuro del desarrollo de IA.",
   "items": [
     {
-      "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
-      "summary": "Un enfoque para mejorar la selección de herramientas en agentes de razonamiento médico mediante el uso de memoria de interacciones pasadas.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.33897",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "herramientas",
-        "razonamiento médico"
-      ],
-      "what_changed": "Desarrolla una memoria para mejorar la selección de herramientas.",
-      "why_it_matters": "Facilita el manejo de situaciones clínicas complejas mediante mejores decisiones automatizadas.",
-      "sector_impact": "Salud"
-    },
-    {
-      "title": "ML-Tool-Bench: Tool-Augmented Planning for ML Tasks",
-      "summary": "Un nuevo benchmark para evaluar agentes de ML que utilizan enfoques aumentados por herramientas en una variedad de tareas de ML.",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "summary": "Un artículo detallado sobre la construcción y evaluación de sistemas multi-agente.",
       "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2512.00672",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/training-swarms",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "multi-agent",
+        "framework",
+        "IA"
+      ],
+      "what_changed": "Presentación de un nuevo enfoque para la evaluación de sistemas multi-agente.",
+      "why_it_matters": "Permite a los desarrolladores crear sistemas más eficientes y cooperativos.",
+      "sector_impact": "Tecnología"
+    },
+    {
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "summary": "Innovaciones en la generación de videos utilizando el modelo LTX-2.5.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/video-trainium3",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "agentes",
-        "machine learning"
+        "video",
+        "modelo",
+        "IA"
       ],
-      "what_changed": "Introduce un conjunto curado de herramientas para evaluar la planificación de agentes.",
-      "why_it_matters": "Permite una evaluación más efectiva de los agentes que manejan flujos de trabajo de ML complejos.",
-      "sector_impact": "Tecnologías de la información"
+      "what_changed": "Introducción de capacidades de generación de video mejoradas.",
+      "why_it_matters": "Amplía las aplicaciones de IA en medios y entretenimiento.",
+      "sector_impact": "Entretenimiento"
     },
     {
-      "title": "ExtractBench Pro: The Long Tail of Document Extraction",
-      "summary": "Benchmark para evaluar sistemas de extracción de documentos en seis modos desafiantes y no representados previamente.",
+      "title": "An Indic Voice Agent with CUGA",
+      "summary": "Desarrollo de un agente de voz enfocado en la lengua india utilizando CUGA.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "voz",
+        "modelo",
+        "IA"
+      ],
+      "what_changed": "Implementación de un agente de voz culturalmente relevante.",
+      "why_it_matters": "Promueve la inclusión y diversidad en tecnología de voz.",
+      "sector_impact": "Tecnología"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "OpenAI responde a una demanda de Apple con una contrademanda.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.33791",
-      "relevance_score": 7,
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "relevance_score": 5,
       "status": "new",
       "tags": [
-        "extracción de datos",
-        "documentación"
+        "legales",
+        "IA"
       ],
-      "what_changed": "Mejora la visibilidad en el rendimiento de sistemas de extracción de documentos.",
-      "why_it_matters": "Asegura que los sistemas de extracción mejoren su eficiencia y precisión.",
-      "sector_impact": "Servicios de información"
+      "what_changed": "Conflicto legal significativo entre OpenAI y Apple.",
+      "why_it_matters": "Puede impactar las relaciones comerciales en el ecosistema de IA.",
+      "sector_impact": "Tecnología"
     },
     {
-      "title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
-      "summary": "Marco basado en agentes para optimizar la predicción de dosis en radioterapia.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.33821",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "radioterapia",
-        "optimización"
-      ],
-      "what_changed": "Introduce una forma iterativa de ajustar los pesos de planificación en tratamientos.",
-      "why_it_matters": "Aumenta la efectividad de los planes de tratamiento al optimizar la dosis administrada.",
-      "sector_impact": "Cuidado de la salud"
-    },
-    {
-      "title": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
-      "summary": "Un marco de entrenamiento que mejora la recuperación contextual a través de la generación de prefijos.",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "summary": "Nvidia detiene envíos de chips a varios países del sudeste asiático por restricciones de EE. UU.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.34366",
-      "relevance_score": 7,
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "relevance_score": 5,
       "status": "new",
       "tags": [
-        "recuperación de información",
-        "entrenamiento"
+        "chips",
+        "IA"
       ],
-      "what_changed": "Implementa un generador de prefijos ligero basado en aprendizaje por refuerzo.",
-      "why_it_matters": "Facilita la indexación sin sacrificar calidad en la búsqueda de información.",
-      "sector_impact": "Tecnologías de la información"
+      "what_changed": "Interrupción de la cadena de suministro por razones legales.",
+      "why_it_matters": "Puede afectar el desarrollo tecnológico en la región.",
+      "sector_impact": "Hardware"
     },
     {
-      "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-      "summary": "Marco para la generación automatizada de hipótesis científicas mediante colaboración de múltiples agentes.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.33563",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "colaboración",
-        "ciencia"
-      ],
-      "what_changed": "Mejoras en la representación del conocimiento y en la colaboración entre roles especializados.",
-      "why_it_matters": "Facilita la innovación en la ciencia mediante el trabajo colaborativo de agentes.",
-      "sector_impact": "Investigación científica"
-    },
-    {
-      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-      "summary": "Evaluación de la capacidad de los agentes de IA para resolver problemas de investigación científica de manera autónoma.",
+      "title": "New AI integration in ChatGPT for improved user interaction",
+      "summary": "ChatGPT presenta nuevas integraciones de IA que mejoran la interacción con el usuario.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.34646",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/blog/chatgpt-integrations/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "evaluación",
-        "investigación"
+        "integración",
+        "ChatGPT"
       ],
-      "what_changed": "Introduce un conjunto de tareas de investigación abiertas para evaluar el rendimiento de los agentes de IA.",
-      "why_it_matters": "Proporciona un marco para medir la mejora en la resolución de problemas científicos.",
-      "sector_impact": "Investigación científica"
+      "what_changed": "Mejoras significativas en la interfaz de usuario.",
+      "why_it_matters": "Optimiza la experiencia del usuario en plataformas de IA.",
+      "sector_impact": "Servicios"
+    },
+    {
+      "title": "Enhanced automation features in Claude 3",
+      "summary": "Claude 3 introduce características avanzadas de automatización para facilitar tareas repetitivas.",
+      "category": "tool",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/blog/claude-3-features/",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "automatización",
+        "Claude"
+      ],
+      "what_changed": "Nuevas herramientas para la automatización de tareas.",
+      "why_it_matters": "Aumenta la eficiencia laboral al reducir la carga de tareas manuales.",
+      "sector_impact": "Empresas"
     }
   ]
 }

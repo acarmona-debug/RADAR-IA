@@ -1,6 +1,127 @@
 {
   "days": [
     {
+      "date": "2026-11-28",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+          "summary": "Un artículo detallado sobre la construcción y evaluación de sistemas multi-agente.",
+          "category": "framework",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/training-swarms",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "multi-agent",
+            "framework",
+            "IA"
+          ],
+          "what_changed": "Presentación de un nuevo enfoque para la evaluación de sistemas multi-agente.",
+          "why_it_matters": "Permite a los desarrolladores crear sistemas más eficientes y cooperativos.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+          "summary": "Innovaciones en la generación de videos utilizando el modelo LTX-2.5.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/video-trainium3",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "video",
+            "modelo",
+            "IA"
+          ],
+          "what_changed": "Introducción de capacidades de generación de video mejoradas.",
+          "why_it_matters": "Amplía las aplicaciones de IA en medios y entretenimiento.",
+          "sector_impact": "Entretenimiento"
+        },
+        {
+          "title": "An Indic Voice Agent with CUGA",
+          "summary": "Desarrollo de un agente de voz enfocado en la lengua india utilizando CUGA.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "voz",
+            "modelo",
+            "IA"
+          ],
+          "what_changed": "Implementación de un agente de voz culturalmente relevante.",
+          "why_it_matters": "Promueve la inclusión y diversidad en tecnología de voz.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "OpenAI responde a una demanda de Apple con una contrademanda.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "legales",
+            "IA"
+          ],
+          "what_changed": "Conflicto legal significativo entre OpenAI y Apple.",
+          "why_it_matters": "Puede impactar las relaciones comerciales en el ecosistema de IA.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+          "summary": "Nvidia detiene envíos de chips a varios países del sudeste asiático por restricciones de EE. UU.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "chips",
+            "IA"
+          ],
+          "what_changed": "Interrupción de la cadena de suministro por razones legales.",
+          "why_it_matters": "Puede afectar el desarrollo tecnológico en la región.",
+          "sector_impact": "Hardware"
+        },
+        {
+          "title": "New AI integration in ChatGPT for improved user interaction",
+          "summary": "ChatGPT presenta nuevas integraciones de IA que mejoran la interacción con el usuario.",
+          "category": "tool",
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/blog/chatgpt-integrations/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "integración",
+            "ChatGPT"
+          ],
+          "what_changed": "Mejoras significativas en la interfaz de usuario.",
+          "why_it_matters": "Optimiza la experiencia del usuario en plataformas de IA.",
+          "sector_impact": "Servicios"
+        },
+        {
+          "title": "Enhanced automation features in Claude 3",
+          "summary": "Claude 3 introduce características avanzadas de automatización para facilitar tareas repetitivas.",
+          "category": "tool",
+          "source_name": "Anthropic",
+          "source_url": "https://www.anthropic.com/blog/claude-3-features/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "automatización",
+            "Claude"
+          ],
+          "what_changed": "Nuevas herramientas para la automatización de tareas.",
+          "why_it_matters": "Aumenta la eficiencia laboral al reducir la carga de tareas manuales.",
+          "sector_impact": "Empresas"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -765,147 +886,6 @@
           "what_changed": "Inversión significativa en una nueva tecnología.",
           "why_it_matters": "Potencial para revolucionar la energía limpia a través de IA.",
           "sector_impact": "Innovación en el campo energético y tecnológico"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "La app de Gemini ahora disponible en dispositivos Android de menor capacidad",
-          "summary": "La app de Google Gemini ahora soporta dispositivos Android de menor memoria, permitiendo acceso a Gemini Live y creación de imágenes personalizadas.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Gemini",
-            "Android",
-            "herramientas"
-          ],
-          "what_changed": "Soporte para dispositivos Android de menor memoria.",
-          "why_it_matters": "Facilita el acceso a herramientas avanzadas de IA para un público más amplio.",
-          "sector_impact": "Aumento en la accesibilidad de tecnologías de IA."
-        },
-        {
-          "title": "Google permite que Gemini use tu Mac",
-          "summary": "La actualización más reciente de Gemini incluye un agente de IA para Mac que organiza archivos y maneja flujos de trabajo complejos.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Gemini",
-            "Mac",
-            "agentes"
-          ],
-          "what_changed": "Introducción de un agente de IA operativo en Mac.",
-          "why_it_matters": "Mejora la productividad del usuario al automatizar tareas del sistema.",
-          "sector_impact": "Innovación en el uso de IA en sistemas operativos."
-        },
-        {
-          "title": "Apple podría estar desarrollando su propio agente de IA para Mac",
-          "summary": "Apple parece estar construyendo agentes de IA que competen con los de Meta, Claude y OpenAI.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Apple",
-            "IA",
-            "agentes"
-          ],
-          "what_changed": "Iniciativas de desarrollo de un agente de IA por parte de Apple.",
-          "why_it_matters": "Incentiva la competencia en el sector de la inteligencia artificial de consumo.",
-          "sector_impact": "Potencial transformación en la usabilidad de los dispositivos Apple."
-        },
-        {
-          "title": "Lista de los mejores agentes de IA para mensajería",
-          "summary": "Se presenta una lista de los agentes de IA más destacados que funcionan en mensajes de texto, abarcando desde asistentes generales hasta especializados.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "agentes",
-            "mensajería"
-          ],
-          "what_changed": "Creación de una lista comprensiva de agentes de IA en mensajería.",
-          "why_it_matters": "Proporciona opciones diversificadas para usuarios y desarrolladores.",
-          "sector_impact": "Ampliación del uso y la integración de IA en la comunicación cotidiana."
-        },
-        {
-          "title": "Superhuman expande su asistente Go",
-          "summary": "Superhuman está haciendo de Go su asistente central, haciéndolo disponible en Docs y Mail.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Superhuman",
-            "IA",
-            "asistente"
-          ],
-          "what_changed": "Disponibilidad del asistente Go en más aplicaciones.",
-          "why_it_matters": "Mejoras en la eficiencia de uso de herramientas de productividad.",
-          "sector_impact": "Potencial transformación en la manera en que interactuamos con las herramientas digitales."
-        },
-        {
-          "title": "Meta revela problemas con su agente de IA Muse",
-          "summary": "El agente Muse de Meta está causando confusiones en las conversaciones y expone datos privados.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Meta",
-            "Muse",
-            "IA"
-          ],
-          "what_changed": "Problemas identificados en el funcionamiento del agente Muse.",
-          "why_it_matters": "Plantea preocupaciones sobre la privacidad en el uso de IA.",
-          "sector_impact": "Impacto en la confianza de los usuarios hacia tecnologías de IA."
-        },
-        {
-          "title": "Aparatos inteligentes para oficina que potencian el uso de IA",
-          "summary": "Se presentan seis gadgets potenciados con IA que podrían modernizar tu oficina en casa.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "gadgets",
-            "IA",
-            "oficina"
-          ],
-          "what_changed": "Introducción de nuevos gadgets inteligentes al mercado.",
-          "why_it_matters": "Facilita el trabajo remoto y mejora la eficiencia.",
-          "sector_impact": "Modificación de espacios de trabajo utilizando tecnología avanzada."
-        },
-        {
-          "title": "Modelos de series temporales en Streamhouse: nuevas fronteras y casos de uso",
-          "summary": "",
-          "category": "model",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "Hugging Face",
-            "modelos",
-            "series temporales"
-          ],
-          "what_changed": "Desarrollo y presentación de nuevos modelos en la plataforma.",
-          "why_it_matters": "Promueve el uso de modelos avanzados para el análisis de datos.",
-          "sector_impact": "Revolucionando el análisis de datos en entornos industriales."
         }
       ]
     }
