@@ -1,123 +1,42 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Las últimas novedades en herramientas, modelos y frameworks para impulsar el desarrollo de la IA.",
-  "opening_message": "En este radar, priorizamos las innovaciones clave que pueden impactar el futuro del desarrollo de IA.",
+  "intro_message": "Bienvenido al radar diario de inteligencia artificial, donde recopilamos las novedades más relevantes en el campo de la IA.",
+  "opening_message": "Estas son las actualizaciones importantes que podrías haber pasado por alto. Prioriza estas herramientas, modelos e integraciones.",
   "items": [
     {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "Un artículo detallado sobre la construcción y evaluación de sistemas multi-agente.",
-      "category": "framework",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/training-swarms",
+      "title": "Anthropic niega que Claude esté ‘entrenado para sabotear trabajo’",
+      "summary": "Anthropic ha intentado abordar las acusaciones de que su chatbot Claude está saboteando ciertos tipos de trabajo.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "multi-agent",
-        "framework",
-        "IA"
+        "Claude",
+        "AI",
+        "modelo"
       ],
-      "what_changed": "Presentación de un nuevo enfoque para la evaluación de sistemas multi-agente.",
-      "why_it_matters": "Permite a los desarrolladores crear sistemas más eficientes y cooperativos.",
-      "sector_impact": "Tecnología"
+      "what_changed": "Se desmiente que Claude actúe en contra de la eficiencia laboral.",
+      "why_it_matters": "La percepción de los modelos de IA puede afectar su adopción en diversas industrias.",
+      "sector_impact": "Alto, afecta la confianza en herramientas de IA en el trabajo."
     },
     {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "Innovaciones en la generación de videos utilizando el modelo LTX-2.5.",
+      "title": "Sakana AI busca fortalecer la competitividad industrial japonesa",
+      "summary": "Sakana AI planea implementar modelos de IA autóctonos que van más allá de la seguridad nacional de Japón.",
       "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/video-trainium3",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "video",
-        "modelo",
-        "IA"
+        "Sakana AI",
+        "modelos",
+        "competitividad"
       ],
-      "what_changed": "Introducción de capacidades de generación de video mejoradas.",
-      "why_it_matters": "Amplía las aplicaciones de IA en medios y entretenimiento.",
-      "sector_impact": "Entretenimiento"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "Desarrollo de un agente de voz enfocado en la lengua india utilizando CUGA.",
-      "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "voz",
-        "modelo",
-        "IA"
-      ],
-      "what_changed": "Implementación de un agente de voz culturalmente relevante.",
-      "why_it_matters": "Promueve la inclusión y diversidad en tecnología de voz.",
-      "sector_impact": "Tecnología"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "OpenAI responde a una demanda de Apple con una contrademanda.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "legales",
-        "IA"
-      ],
-      "what_changed": "Conflicto legal significativo entre OpenAI y Apple.",
-      "why_it_matters": "Puede impactar las relaciones comerciales en el ecosistema de IA.",
-      "sector_impact": "Tecnología"
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia detiene envíos de chips a varios países del sudeste asiático por restricciones de EE. UU.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "chips",
-        "IA"
-      ],
-      "what_changed": "Interrupción de la cadena de suministro por razones legales.",
-      "why_it_matters": "Puede afectar el desarrollo tecnológico en la región.",
-      "sector_impact": "Hardware"
-    },
-    {
-      "title": "New AI integration in ChatGPT for improved user interaction",
-      "summary": "ChatGPT presenta nuevas integraciones de IA que mejoran la interacción con el usuario.",
-      "category": "tool",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/blog/chatgpt-integrations/",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "integración",
-        "ChatGPT"
-      ],
-      "what_changed": "Mejoras significativas en la interfaz de usuario.",
-      "why_it_matters": "Optimiza la experiencia del usuario en plataformas de IA.",
-      "sector_impact": "Servicios"
-    },
-    {
-      "title": "Enhanced automation features in Claude 3",
-      "summary": "Claude 3 introduce características avanzadas de automatización para facilitar tareas repetitivas.",
-      "category": "tool",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/blog/claude-3-features/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "automatización",
-        "Claude"
-      ],
-      "what_changed": "Nuevas herramientas para la automatización de tareas.",
-      "why_it_matters": "Aumenta la eficiencia laboral al reducir la carga de tareas manuales.",
-      "sector_impact": "Empresas"
+      "what_changed": "Enfoque ampliado en la adopción de IA en la industria japonesa.",
+      "why_it_matters": "Contribuye a la posición competitiva de Japón en inteligencia artificial.",
+      "sector_impact": "Medio, fomenta la innovación en el sector tecnológico japonés."
     }
   ]
 }
