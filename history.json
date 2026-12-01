@@ -1,6 +1,131 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Amazon lanza Docs, Sheets y Slides nativos de IA para desafiar a Microsoft y Google",
+          "summary": "AWS presenta herramientas con agentes de IA que mejoran la experiencia del usuario.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "relevance_score": 10,
+          "status": "new",
+          "tags": [
+            "AI",
+            "Amazon",
+            "productividad"
+          ],
+          "what_changed": "Introducción de herramientas de productividad con agentes inteligentes.",
+          "why_it_matters": "Establece un nuevo estándar en la competencia entre gigantes tecnológicos.",
+          "sector_impact": "Tecnología de la información y productividad empresarial"
+        },
+        {
+          "title": "Cómo los agentes están reformando la ingeniería de software",
+          "summary": "Varun Mohan de Google AI explora el impacto de Gemini 4 en el desarrollo de software.",
+          "category": "model",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "AI",
+            "ingeniería",
+            "Gemini 4"
+          ],
+          "what_changed": "Uso de agentes autónomos en el proceso de desarrollo.",
+          "why_it_matters": "Aumenta la eficiencia y la innovación en la ingeniería de software.",
+          "sector_impact": "Desarrollo de software"
+        },
+        {
+          "title": "Descubrimiento químico impulsado por IA apunta a ‘ciencia alienígena’",
+          "summary": "Google y Molecule.one descubren reacciones químicas relevantes para aplicaciones comerciales.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "IA",
+            "química",
+            "descubrimiento"
+          ],
+          "what_changed": "Aplicación de IA en la química para descubrimientos automatizados.",
+          "why_it_matters": "Potencial para revolucionar la industria farmacéutica y científica.",
+          "sector_impact": "Ciencias químicas y farmacéuticas"
+        },
+        {
+          "title": "Granite Docling V2: Modelos compactos de visión-lenguaje",
+          "summary": "Modelo de IA diseñado para conversión de documentos de extremo a extremo.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "modelo",
+            "IA",
+            "documentos"
+          ],
+          "what_changed": "Mejora significativa en la conversión de documentos.",
+          "why_it_matters": "Facilita el procesamiento automático de documentos.",
+          "sector_impact": "Tecnologías de la información"
+        },
+        {
+          "title": "Introducing Olmicro: Modelos híbridos pequeños y eficientes",
+          "summary": "Desarrollo de modelos de IA que son ligeros y abiertos.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/allenai/olmicro",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "modelo",
+            "IA",
+            "eficiencia"
+          ],
+          "what_changed": "Nuevos modelos híbridos más compactos.",
+          "why_it_matters": "Promueve la eficiencia en el uso de recursos de IA.",
+          "sector_impact": "Tecnologías de la información"
+        },
+        {
+          "title": "El último modelo de OpenAI resuelve un misterio histórico",
+          "summary": "Un modelo de OpenAI identifica a un noble francés detrás de un boceto anónimo.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "relevance_score": 3,
+          "status": "new",
+          "tags": [
+            "modelo",
+            "OpenAI",
+            "historia"
+          ],
+          "what_changed": "Aplicación de IA para descubrir información histórica.",
+          "why_it_matters": "Demuestra el potencial de la IA en la investigación histórica.",
+          "sector_impact": "Educación e investigación"
+        },
+        {
+          "title": "Nuevo modelo de IA de AutoFA para mejora dirigida",
+          "summary": "Un avance en el uso de IA para la mejora de sistemas específicos.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/nvidia/autofa",
+          "relevance_score": 2,
+          "status": "new",
+          "tags": [
+            "IA",
+            "mejora",
+            "sistemas"
+          ],
+          "what_changed": "Progreso en la mejora dirigida de modelos de IA.",
+          "why_it_matters": "Apoya la optimización de aplicaciones específicas.",
+          "sector_impact": "Tecnología y optimización de procesos"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -680,129 +805,6 @@
           "what_changed": "Nuevas metodologías en evaluaciones de IA.",
           "why_it_matters": "Guía sobre cómo construir y mantener evaluaciones para sistemas de IA autónomos.",
           "sector_impact": "IA y desarrollo de software."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "executive_title": "Radar diario de Innovaciones en IA",
-      "items": [
-        {
-          "title": "Anthropic lanza Claude Ship, permitiendo que agentes de IA revisen, corrijan y aprueben cambios de código",
-          "summary": "La nueva herramienta de Anthropic busca eliminar cuellos de botella en la aprobación de código generado por IA.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Claude",
-            "automatización",
-            "desarrollo"
-          ],
-          "what_changed": "Nueva funcionalidad para la revisión automática de código.",
-          "why_it_matters": "Facilita el desarrollo ágil y reduce la carga de trabajo en tareas rutinarias de revisión.",
-          "sector_impact": "Mejora la eficiencia en procesos de desarrollo de software."
-        },
-        {
-          "title": "AutoDFT: un marco multiagente para cálculos DFT autónomos",
-          "summary": "AutoDFT optimiza la teoría funcional de densidad (DFT) integrando razonamiento LLM en cada etapa del ciclo DFT.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2605.26179",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "automatización",
-            "marco",
-            "agentes"
-          ],
-          "what_changed": "Introducción de un ciclo de planificación y ejecución autónomos.",
-          "why_it_matters": "Reduce la intervención humana y mejora la confiabilidad en predicciones de propiedades.",
-          "sector_impact": "Aumenta la capacidad de transformación en la investigación de materiales."
-        },
-        {
-          "title": "R3D: Razonamiento Cuantitativo 3D para Dispositivos Wearables Egocéntricos",
-          "summary": "R3D introduce un marco para razonar sobre datos de video 3D egocéntricos, mejorando capacidades para asistentes portátiles.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2607.02921",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "herramienta",
-            "razonamiento"
-          ],
-          "what_changed": "Desarrollo de un nuevo marco de benchmarks para razonamiento espacial.",
-          "why_it_matters": "Mejora el rendimiento en tareas de razonamiento espacial crítico.",
-          "sector_impact": "Impulsa la tecnología de asistencia personal y dispositivos wearables."
-        },
-        {
-          "title": "Multi-Task Self-Evolving Harnesses con el Agente como su Propio Optimizador",
-          "summary": "Introducción a un marco donde los agentes pueden evolucionar sus propios arneses para mejorar el rendimiento en múltiples tareas.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2609.38372",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "modelo",
-            "auto-mejora"
-          ],
-          "what_changed": "Evolución autónoma de arneses para tareas variadas.",
-          "why_it_matters": "Mejora la adaptabilidad y eficiencia en el uso de modelos de IA.",
-          "sector_impact": "Transforma la manera en que los modelos se entrenan y optimizan."
-        },
-        {
-          "title": "FUSE: Un marco modular para evaluar capacidades peligrosas de LLMs",
-          "summary": "FUSE permite comparar las capacidades de riesgo entre diferentes LLMs de manera estructurada y modular.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2609.02168",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "marco",
-            "evaluación",
-            "risk"
-          ],
-          "what_changed": "Desarrollo de un perfil de capacidad de riesgo modular.",
-          "why_it_matters": "Ayuda a los reguladores a entender el riesgo asociado a diferentes modelos de IA.",
-          "sector_impact": "Impacta las normas y evaluaciones de seguridad en IA."
-        },
-        {
-          "title": "Razonamiento Cuantitativo en Egocentric Wearables con R3D-Bench",
-          "summary": "Benchmark innovador para la evaluación del razonamiento espacial en dispositivos portátiles, dirigido a mejorar la asistencia virtual.",
-          "category": "sector",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2607.02921",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "benchmark",
-            "desarrolladores",
-            "asistente"
-          ],
-          "what_changed": "Establecimiento de un nuevo estándar para evaluar razonamiento en 3D.",
-          "why_it_matters": "Aumenta la precisión en la asistencia a través de tecnologías emergentes.",
-          "sector_impact": "Potencial para revolucionar el sector de tecnología de consumo."
-        },
-        {
-          "title": "Evaluación de la Seguridad Personal en Agentes mediante Safe Personal RSI",
-          "summary": "Un componente de evaluación que asegura que nuevas instrucciones de un asistente personal no comprometan la seguridad.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.23651",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "herramienta",
-            "seguridad",
-            "agentes"
-          ],
-          "what_changed": "Establecimiento de un sistema para validar actualizaciones en asistentes personales.",
-          "why_it_matters": "Mejora la confianza en el uso de agentes personales para tareas críticas.",
-          "sector_impact": "Refuerza la seguridad en el diseño de asistentes de IA."
         }
       ]
     }

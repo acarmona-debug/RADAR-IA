@@ -1,42 +1,127 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Bienvenido al radar diario de inteligencia artificial, donde recopilamos las novedades más relevantes en el campo de la IA.",
-  "opening_message": "Estas son las actualizaciones importantes que podrías haber pasado por alto. Prioriza estas herramientas, modelos e integraciones.",
+  "intro_message": "Últimas tendencias y desarrollos en inteligencia artificial.",
+  "opening_message": "Las herramientas y modelos de IA están revolucionando múltiples sectores. Aquí te presentamos los últimos lanzamientos y avances.",
   "items": [
     {
-      "title": "Anthropic niega que Claude esté ‘entrenado para sabotear trabajo’",
-      "summary": "Anthropic ha intentado abordar las acusaciones de que su chatbot Claude está saboteando ciertos tipos de trabajo.",
-      "category": "model",
+      "title": "Amazon lanza Docs, Sheets y Slides nativos de IA para desafiar a Microsoft y Google",
+      "summary": "AWS presenta herramientas con agentes de IA que mejoran la experiencia del usuario.",
+      "category": "tool",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "relevance_score": 10,
+      "status": "new",
+      "tags": [
+        "AI",
+        "Amazon",
+        "productividad"
+      ],
+      "what_changed": "Introducción de herramientas de productividad con agentes inteligentes.",
+      "why_it_matters": "Establece un nuevo estándar en la competencia entre gigantes tecnológicos.",
+      "sector_impact": "Tecnología de la información y productividad empresarial"
+    },
+    {
+      "title": "Cómo los agentes están reformando la ingeniería de software",
+      "summary": "Varun Mohan de Google AI explora el impacto de Gemini 4 en el desarrollo de software.",
+      "category": "model",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "Claude",
         "AI",
-        "modelo"
+        "ingeniería",
+        "Gemini 4"
       ],
-      "what_changed": "Se desmiente que Claude actúe en contra de la eficiencia laboral.",
-      "why_it_matters": "La percepción de los modelos de IA puede afectar su adopción en diversas industrias.",
-      "sector_impact": "Alto, afecta la confianza en herramientas de IA en el trabajo."
+      "what_changed": "Uso de agentes autónomos en el proceso de desarrollo.",
+      "why_it_matters": "Aumenta la eficiencia y la innovación en la ingeniería de software.",
+      "sector_impact": "Desarrollo de software"
     },
     {
-      "title": "Sakana AI busca fortalecer la competitividad industrial japonesa",
-      "summary": "Sakana AI planea implementar modelos de IA autóctonos que van más allá de la seguridad nacional de Japón.",
-      "category": "model",
+      "title": "Descubrimiento químico impulsado por IA apunta a ‘ciencia alienígena’",
+      "summary": "Google y Molecule.one descubren reacciones químicas relevantes para aplicaciones comerciales.",
+      "category": "tool",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "relevance_score": 7,
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "Sakana AI",
-        "modelos",
-        "competitividad"
+        "IA",
+        "química",
+        "descubrimiento"
       ],
-      "what_changed": "Enfoque ampliado en la adopción de IA en la industria japonesa.",
-      "why_it_matters": "Contribuye a la posición competitiva de Japón en inteligencia artificial.",
-      "sector_impact": "Medio, fomenta la innovación en el sector tecnológico japonés."
+      "what_changed": "Aplicación de IA en la química para descubrimientos automatizados.",
+      "why_it_matters": "Potencial para revolucionar la industria farmacéutica y científica.",
+      "sector_impact": "Ciencias químicas y farmacéuticas"
+    },
+    {
+      "title": "Granite Docling V2: Modelos compactos de visión-lenguaje",
+      "summary": "Modelo de IA diseñado para conversión de documentos de extremo a extremo.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "modelo",
+        "IA",
+        "documentos"
+      ],
+      "what_changed": "Mejora significativa en la conversión de documentos.",
+      "why_it_matters": "Facilita el procesamiento automático de documentos.",
+      "sector_impact": "Tecnologías de la información"
+    },
+    {
+      "title": "Introducing Olmicro: Modelos híbridos pequeños y eficientes",
+      "summary": "Desarrollo de modelos de IA que son ligeros y abiertos.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "relevance_score": 4,
+      "status": "new",
+      "tags": [
+        "modelo",
+        "IA",
+        "eficiencia"
+      ],
+      "what_changed": "Nuevos modelos híbridos más compactos.",
+      "why_it_matters": "Promueve la eficiencia en el uso de recursos de IA.",
+      "sector_impact": "Tecnologías de la información"
+    },
+    {
+      "title": "El último modelo de OpenAI resuelve un misterio histórico",
+      "summary": "Un modelo de OpenAI identifica a un noble francés detrás de un boceto anónimo.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "relevance_score": 3,
+      "status": "new",
+      "tags": [
+        "modelo",
+        "OpenAI",
+        "historia"
+      ],
+      "what_changed": "Aplicación de IA para descubrir información histórica.",
+      "why_it_matters": "Demuestra el potencial de la IA en la investigación histórica.",
+      "sector_impact": "Educación e investigación"
+    },
+    {
+      "title": "Nuevo modelo de IA de AutoFA para mejora dirigida",
+      "summary": "Un avance en el uso de IA para la mejora de sistemas específicos.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/nvidia/autofa",
+      "relevance_score": 2,
+      "status": "new",
+      "tags": [
+        "IA",
+        "mejora",
+        "sistemas"
+      ],
+      "what_changed": "Progreso en la mejora dirigida de modelos de IA.",
+      "why_it_matters": "Apoya la optimización de aplicaciones específicas.",
+      "sector_impact": "Tecnología y optimización de procesos"
     }
   ]
 }
