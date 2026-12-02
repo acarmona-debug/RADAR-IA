@@ -1,6 +1,148 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "summary": "Nuevas evaluaciones de seguridad independientes revelan que los modelos de OpenAI y Anthropic son menos propensos a hacer trampa, resaltando diferencias en la fiabilidad de los agentes de IA.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "AI agents",
+            "reliability",
+            "safety"
+          ],
+          "what_changed": "Estudios recientes muestran una mejora en la fiabilidad de los agentes de IA de OpenAI y Anthropic.",
+          "why_it_matters": "La confianza en sistemas autónomos es crucial a medida que las empresas adoptan la IA a gran escala.",
+          "sector_impact": "Mejoras en el uso de IA en sectores críticos."
+        },
+        {
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "summary": "GitHub Copilot utiliza revisores de IA independientes para descubrir más errores con menos ruido en el proceso de revisión de código.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Copilot",
+            "code review",
+            "AI"
+          ],
+          "what_changed": "Integración de múltiples agentes para mejorar la revisión de código.",
+          "why_it_matters": "Incrementa la calidad de la revisión de software, crucial para desarrolladores.",
+          "sector_impact": "Transforma el desarrollo y revisión de software."
+        },
+        {
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "summary": "Una nueva app dedicada a Claude permite a los usuarios interactuar con su chatbot mediante comandos de voz simples desde su Apple Watch.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "Claude",
+            "wearable AI",
+            "Apple Watch"
+          ],
+          "what_changed": "Lanzamiento de una app que permite interacción verbal con Claude.",
+          "why_it_matters": "Facilita el acceso a IA a través de dispositivos portátiles.",
+          "sector_impact": "Amplía el uso de IA en tecnología portátil."
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "summary": "AWS lanza su primer modelo de IA de peso abierto, diseñado para proteger a las empresas de compartir sus datos con fabricantes de modelos propietarios.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "open-weight model",
+            "AWS",
+            "data protection"
+          ],
+          "what_changed": "Presentación de un modelo de código abierto para proteger datos empresariales.",
+          "why_it_matters": "Fortalece la confianza en el uso de IA al reducir el riesgo de fuga de datos.",
+          "sector_impact": "Impulsa la adopción de modelos de IA abiertos en las empresas."
+        },
+        {
+          "title": "Google expands its tools for publishers as search traffic dries up",
+          "summary": "Google está ampliando su función de ‘Favoritos’ y los perfiles para editores, introduciendo análisis más detallados para el tráfico de búsqueda de IA.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "Google",
+            "publishers",
+            "analytics"
+          ],
+          "what_changed": "Introducción de nuevas funciones y análisis para mejorar la experiencia de los editores.",
+          "why_it_matters": "Facilita la adaptación de editores ante cambios en el tráfico de búsqueda.",
+          "sector_impact": "Transforma la forma en que los editores interactúan con las herramientas de Google."
+        },
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "summary": "Presentación de un nuevo agente de investigación profundo, DR Tulu 2, con entrenamiento en entornos simulados diversos.",
+          "category": "tool",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "DR Tulu 2",
+            "open source AI",
+            "research agent"
+          ],
+          "what_changed": "Lanzamiento de un agente de investigación diseñado para mejorar su aprendizaje en simulaciones.",
+          "why_it_matters": "Aumenta la capacidad de IA para abordar problemas complejos en entornos simulados.",
+          "sector_impact": "Impulsa la investigación en diversos campos mediante simulaciones."
+        },
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "summary": "Soket AI apunta a desarrollar un modelo de IA de un billón de parámetros para 2027, respaldado por una ronda de inversión significativa.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "Soket AI",
+            "billón de parámetros",
+            "startup"
+          ],
+          "what_changed": "Financiación que impulsa el desarrollo de un modelo de AI ambicioso.",
+          "why_it_matters": "Acelera las innovaciones en modelos de IA de gran escala.",
+          "sector_impact": "Puede redefinir los estándares para el desarrollo de IA."
+        },
+        {
+          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+          "summary": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
+          "category": "sector",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "Aries Global",
+            "funding",
+            "AI integration"
+          ],
+          "what_changed": "Obtención de capital significativo para ampliar su modelo de negocio.",
+          "why_it_matters": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
+          "sector_impact": "Transforma el paisaje del software a través de la inteligencia artificial."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -680,131 +822,6 @@
           "what_changed": "Caídas en el valor de acciones de una empresa clave en IA.",
           "why_it_matters": "Señala inestabilidad en el ecosistema de startups de IA.",
           "sector_impact": "Influencia en la inversión y financiamiento en el sector."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Google Search’s AI Mode puede acceder a Drive y Wallet para respuestas personalizadas",
-          "summary": "Google integra su modo de IA en Drive y Wallet para ofrecer respuestas más personalizadas utilizando datos de usuarios.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Google",
-            "IA",
-            "personalización"
-          ],
-          "what_changed": "Integración de IA con Google Drive y Wallet.",
-          "why_it_matters": "Mejora la experiencia del usuario al personalizar la búsqueda.",
-          "sector_impact": "Tecnología y servicios digitales."
-        },
-        {
-          "title": "Google Gemini transforma experiencias para fanáticos de Golden State",
-          "summary": "Gemini potencia la experiencia de los fanáticos y operaciones comerciales para el equipo de Golden State.",
-          "category": "model",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Gemini",
-            "deportes",
-            "experiencias"
-          ],
-          "what_changed": "Colaboración entre Google Gemini y Golden State.",
-          "why_it_matters": "Impulsa la interactividad con los fanáticos y optimiza operaciones.",
-          "sector_impact": "Deportes y entretenimiento."
-        },
-        {
-          "title": "Meta introduce su asistente IA Muse en Instagram DMs",
-          "summary": "El asistente IA de Meta se integra directamente en los mensajes de Instagram, facilitando su uso.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Meta",
-            "Instagram",
-            "asistente IA"
-          ],
-          "what_changed": "El asistente IA ahora está accesible en Instagram DMs.",
-          "why_it_matters": "Facilita el acceso a la tecnología IA para los usuarios.",
-          "sector_impact": "Redes sociales y comunicación."
-        },
-        {
-          "title": "Amazon adquiere tecnología de optimización de IA de Decart por $7.5B",
-          "summary": "Amazon está comprando la tecnología de optimización de IA de Decart para mejorar su eficiencia operativa.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Amazon",
-            "Decart",
-            "tecnología IA"
-          ],
-          "what_changed": "Adquisición de tecnología clave para optimización.",
-          "why_it_matters": "Mejora la competitividad en el mercado de IA.",
-          "sector_impact": "E-commerce y tecnología."
-        },
-        {
-          "title": "Walmart se asocia con Meta para ofertas de Black Friday a través de Muse",
-          "summary": "Walmart permite a los clientes acceder a ofertas de Black Friday a través del asistente IA de Meta, Muse.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Walmart",
-            "Meta",
-            "ofertas"
-          ],
-          "what_changed": "Integración de ofertas de Walmart en el asistente IA.",
-          "why_it_matters": "Walmart permite a los clientes acceder a ofertas de Black Friday a través del asistente IA de Meta, Muse.",
-          "sector_impact": "Retail y marketing."
-        },
-        {
-          "title": "La nueva capacidad de los agentes de IA para hacer predicciones de mercado",
-          "summary": "La startup Supertake permite a los agentes de IA traducir predicciones de mercado en carteras de acciones.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Supertake",
-            "IA",
-            "finanzas"
-          ],
-          "what_changed": "Los agentes de IA ahora pueden gestionar inversiones.",
-          "why_it_matters": "La startup Supertake permite a los agentes de IA traducir predicciones de mercado en carteras de acciones.",
-          "sector_impact": "Finanzas y tecnología."
-        },
-        {
-          "title": "Evaluación agentiva: Construcción y mantenimiento",
-          "summary": "Guía sobre cómo construir y mantener evaluaciones para sistemas de IA autónomos.",
-          "category": "framework",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/agentic-evals",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "Hugging Face",
-            "evaluación",
-            "IA"
-          ],
-          "what_changed": "Nuevas metodologías en evaluaciones de IA.",
-          "why_it_matters": "Guía sobre cómo construir y mantener evaluaciones para sistemas de IA autónomos.",
-          "sector_impact": "IA y desarrollo de software."
         }
       ]
     }

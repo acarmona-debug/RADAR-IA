@@ -1,127 +1,144 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Últimas tendencias y desarrollos en inteligencia artificial.",
-  "opening_message": "Las herramientas y modelos de IA están revolucionando múltiples sectores. Aquí te presentamos los últimos lanzamientos y avances.",
+  "intro_message": "Lo último en herramientas, modelos y tecnologías de IA para desarrolladores.",
+  "opening_message": "Aquí tienes las actualizaciones más relevantes en el ámbito de la inteligencia artificial.",
   "items": [
     {
-      "title": "Amazon lanza Docs, Sheets y Slides nativos de IA para desafiar a Microsoft y Google",
-      "summary": "AWS presenta herramientas con agentes de IA que mejoran la experiencia del usuario.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "relevance_score": 10,
-      "status": "new",
-      "tags": [
-        "AI",
-        "Amazon",
-        "productividad"
-      ],
-      "what_changed": "Introducción de herramientas de productividad con agentes inteligentes.",
-      "why_it_matters": "Establece un nuevo estándar en la competencia entre gigantes tecnológicos.",
-      "sector_impact": "Tecnología de la información y productividad empresarial"
-    },
-    {
-      "title": "Cómo los agentes están reformando la ingeniería de software",
-      "summary": "Varun Mohan de Google AI explora el impacto de Gemini 4 en el desarrollo de software.",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "Nuevas evaluaciones de seguridad independientes revelan que los modelos de OpenAI y Anthropic son menos propensos a hacer trampa, resaltando diferencias en la fiabilidad de los agentes de IA.",
       "category": "model",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "relevance_score": 8,
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "AI",
-        "ingeniería",
-        "Gemini 4"
+        "AI agents",
+        "reliability",
+        "safety"
       ],
-      "what_changed": "Uso de agentes autónomos en el proceso de desarrollo.",
-      "why_it_matters": "Aumenta la eficiencia y la innovación en la ingeniería de software.",
-      "sector_impact": "Desarrollo de software"
+      "what_changed": "Estudios recientes muestran una mejora en la fiabilidad de los agentes de IA de OpenAI y Anthropic.",
+      "why_it_matters": "La confianza en sistemas autónomos es crucial a medida que las empresas adoptan la IA a gran escala.",
+      "sector_impact": "Mejoras en el uso de IA en sectores críticos."
     },
     {
-      "title": "Descubrimiento químico impulsado por IA apunta a ‘ciencia alienígena’",
-      "summary": "Google y Molecule.one descubren reacciones químicas relevantes para aplicaciones comerciales.",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "GitHub Copilot utiliza revisores de IA independientes para descubrir más errores con menos ruido en el proceso de revisión de código.",
       "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "IA",
-        "química",
-        "descubrimiento"
+        "Copilot",
+        "code review",
+        "AI"
       ],
-      "what_changed": "Aplicación de IA en la química para descubrimientos automatizados.",
-      "why_it_matters": "Potencial para revolucionar la industria farmacéutica y científica.",
-      "sector_impact": "Ciencias químicas y farmacéuticas"
+      "what_changed": "Integración de múltiples agentes para mejorar la revisión de código.",
+      "why_it_matters": "Incrementa la calidad de la revisión de software, crucial para desarrolladores.",
+      "sector_impact": "Transforma el desarrollo y revisión de software."
     },
     {
-      "title": "Granite Docling V2: Modelos compactos de visión-lenguaje",
-      "summary": "Modelo de IA diseñado para conversión de documentos de extremo a extremo.",
-      "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "Una nueva app dedicada a Claude permite a los usuarios interactuar con su chatbot mediante comandos de voz simples desde su Apple Watch.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "relevance_score": 5,
       "status": "new",
       "tags": [
-        "modelo",
-        "IA",
-        "documentos"
+        "Claude",
+        "wearable AI",
+        "Apple Watch"
       ],
-      "what_changed": "Mejora significativa en la conversión de documentos.",
-      "why_it_matters": "Facilita el procesamiento automático de documentos.",
-      "sector_impact": "Tecnologías de la información"
+      "what_changed": "Lanzamiento de una app que permite interacción verbal con Claude.",
+      "why_it_matters": "Facilita el acceso a IA a través de dispositivos portátiles.",
+      "sector_impact": "Amplía el uso de IA en tecnología portátil."
     },
     {
-      "title": "Introducing Olmicro: Modelos híbridos pequeños y eficientes",
-      "summary": "Desarrollo de modelos de IA que son ligeros y abiertos.",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS lanza su primer modelo de IA de peso abierto, diseñado para proteger a las empresas de compartir sus datos con fabricantes de modelos propietarios.",
       "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "open-weight model",
+        "AWS",
+        "data protection"
+      ],
+      "what_changed": "Presentación de un modelo de código abierto para proteger datos empresariales.",
+      "why_it_matters": "Fortalece la confianza en el uso de IA al reducir el riesgo de fuga de datos.",
+      "sector_impact": "Impulsa la adopción de modelos de IA abiertos en las empresas."
+    },
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "summary": "Google está ampliando su función de ‘Favoritos’ y los perfiles para editores, introduciendo análisis más detallados para el tráfico de búsqueda de IA.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "Google",
+        "publishers",
+        "analytics"
+      ],
+      "what_changed": "Introducción de nuevas funciones y análisis para mejorar la experiencia de los editores.",
+      "why_it_matters": "Facilita la adaptación de editores ante cambios en el tráfico de búsqueda.",
+      "sector_impact": "Transforma la forma en que los editores interactúan con las herramientas de Google."
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "Presentación de un nuevo agente de investigación profundo, DR Tulu 2, con entrenamiento en entornos simulados diversos.",
+      "category": "tool",
       "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "relevance_score": 4,
       "status": "new",
       "tags": [
-        "modelo",
-        "IA",
-        "eficiencia"
+        "DR Tulu 2",
+        "open source AI",
+        "research agent"
       ],
-      "what_changed": "Nuevos modelos híbridos más compactos.",
-      "why_it_matters": "Promueve la eficiencia en el uso de recursos de IA.",
-      "sector_impact": "Tecnologías de la información"
+      "what_changed": "Lanzamiento de un agente de investigación diseñado para mejorar su aprendizaje en simulaciones.",
+      "why_it_matters": "Aumenta la capacidad de IA para abordar problemas complejos en entornos simulados.",
+      "sector_impact": "Impulsa la investigación en diversos campos mediante simulaciones."
     },
     {
-      "title": "El último modelo de OpenAI resuelve un misterio histórico",
-      "summary": "Un modelo de OpenAI identifica a un noble francés detrás de un boceto anónimo.",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI apunta a desarrollar un modelo de IA de un billón de parámetros para 2027, respaldado por una ronda de inversión significativa.",
       "category": "model",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "relevance_score": 3,
+      "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "relevance_score": 4,
       "status": "new",
       "tags": [
-        "modelo",
-        "OpenAI",
-        "historia"
+        "Soket AI",
+        "billón de parámetros",
+        "startup"
       ],
-      "what_changed": "Aplicación de IA para descubrir información histórica.",
-      "why_it_matters": "Demuestra el potencial de la IA en la investigación histórica.",
-      "sector_impact": "Educación e investigación"
+      "what_changed": "Financiación que impulsa el desarrollo de un modelo de AI ambicioso.",
+      "why_it_matters": "Acelera las innovaciones en modelos de IA de gran escala.",
+      "sector_impact": "Puede redefinir los estándares para el desarrollo de IA."
     },
     {
-      "title": "Nuevo modelo de IA de AutoFA para mejora dirigida",
-      "summary": "Un avance en el uso de IA para la mejora de sistemas específicos.",
-      "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/nvidia/autofa",
-      "relevance_score": 2,
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "summary": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
+      "category": "sector",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "relevance_score": 4,
       "status": "new",
       "tags": [
-        "IA",
-        "mejora",
-        "sistemas"
+        "Aries Global",
+        "funding",
+        "AI integration"
       ],
-      "what_changed": "Progreso en la mejora dirigida de modelos de IA.",
-      "why_it_matters": "Apoya la optimización de aplicaciones específicas.",
-      "sector_impact": "Tecnología y optimización de procesos"
+      "what_changed": "Obtención de capital significativo para ampliar su modelo de negocio.",
+      "why_it_matters": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
+      "sector_impact": "Transforma el paisaje del software a través de la inteligencia artificial."
     }
   ]
 }
