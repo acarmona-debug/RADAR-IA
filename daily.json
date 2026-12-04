@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-02",
-  "executive_title": "Radar Diario de IA",
-  "intro_message": "Lo último en herramientas, modelos y tecnologías de IA para desarrolladores.",
-  "opening_message": "Aquí tienes las actualizaciones más relevantes en el ámbito de la inteligencia artificial.",
+  "date": "2026-12-04",
+  "executive_title": "Radar Diario de Innovaciones en IA",
+  "intro_message": "Resumimos los desarrollos más relevantes en herramientas, modelos y frameworks de IA que impactan diversos sectores.",
+  "opening_message": "Mantente al tanto de las últimas innovaciones en inteligencia artificial, con un enfoque en herramientas y modelos que impulsan la automatización y la integración de nuevas funcionalidades.",
   "items": [
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "summary": "Nuevas evaluaciones de seguridad independientes revelan que los modelos de OpenAI y Anthropic son menos propensos a hacer trampa, resaltando diferencias en la fiabilidad de los agentes de IA.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "title": "CortexCTI: Infraestructura de Conocimiento Nativa para Inteligencia de Amenazas Cibernéticas",
+      "summary": "Propone una infraestructura que mejora la precisión y eficiencia en investigaciones de amenazas cibernéticas mediante agentes específicos.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2608.18613",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "CortexCTI",
+        "inteligencia de amenazas",
+        "agentes"
+      ],
+      "what_changed": "Integración de fuentes heterogéneas de CTI en una base de datos compartida.",
+      "why_it_matters": "Facilita investigaciones más precisas y rápidas en un área crítica como la ciberseguridad.",
+      "sector_impact": "Ciberseguridad"
+    },
+    {
+      "title": "EVA-Reason: Adquisición Adaptativa de Evidencias para Razones de Neuroimagen",
+      "summary": "Un marco que mejora la resolución de preguntas complejas de neuroimagen mediante el aprendizaje adaptativo de evidencia.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.06066",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "EVA-Reason",
+        "neuroimagen",
+        "aprendizaje"
+      ],
+      "what_changed": "Desarrollo de trayectorias de búsqueda de evidencias que mejoran la precisión.",
+      "why_it_matters": "Aumenta la eficacia del diagnóstico en neurociencia potencialmente mejorando tratamientos.",
+      "sector_impact": "Salud"
+    },
+    {
+      "title": "PandaProbe: Agentes que Aprenden de sus Errores",
+      "summary": "Una plataforma que ayuda a los agentes a reflexionar sobre sus acciones y mejorar sus propias reglas operativas.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.05227",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "PandaProbe",
+        "aprendizaje automático",
+        "reflexión"
+      ],
+      "what_changed": "Implementación de un sistema que permite a los agentes aprender de errores previos.",
+      "why_it_matters": "Reducir errores en aplicaciones críticas como la salud y finanzas.",
+      "sector_impact": "Varios sectores"
+    },
+    {
+      "title": "ErosionBench: Evaluación de Decaimiento de Alineación en Sistemas Multi-Agente",
+      "summary": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2611.11266",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "ErosionBench",
+        "evaluación",
+        "multi-agente"
+      ],
+      "what_changed": "Introducción de un entorno para evaluar la estabilidad de acciones en sistemas multi-agente.",
+      "why_it_matters": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
+      "sector_impact": "Tecnología"
+    },
+    {
+      "title": "TraceMetis: Hacia la Comprensibilidad de Agentes",
+      "summary": "Reorganiza trazas de ejecución de agentes en un árbol de objetivos que facilita la comprensión de sus acciones.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.05953",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "AI agents",
-        "reliability",
-        "safety"
+        "TraceMetis",
+        "comprensibilidad",
+        "trazas"
       ],
-      "what_changed": "Estudios recientes muestran una mejora en la fiabilidad de los agentes de IA de OpenAI y Anthropic.",
-      "why_it_matters": "La confianza en sistemas autónomos es crucial a medida que las empresas adoptan la IA a gran escala.",
-      "sector_impact": "Mejoras en el uso de IA en sectores críticos."
+      "what_changed": "Transformación de logs en un formato más útil para el seguimiento y evaluación.",
+      "why_it_matters": "Aumenta la confianza en sistemas de IA al permitir análisis más profundos de su funcionamiento.",
+      "sector_impact": "Tecnología"
     },
     {
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "summary": "GitHub Copilot utiliza revisores de IA independientes para descubrir más errores con menos ruido en el proceso de revisión de código.",
+      "title": "BankerToolBench: Evaluación de Agentes en Flujos de Trabajo de Banca de Inversión",
+      "summary": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
       "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "relevance_score": 6,
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2604.11304",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "Copilot",
-        "code review",
-        "AI"
+        "BankerToolBench",
+        "banca",
+        "evaluación"
       ],
-      "what_changed": "Integración de múltiples agentes para mejorar la revisión de código.",
-      "why_it_matters": "Incrementa la calidad de la revisión de software, crucial para desarrolladores.",
-      "sector_impact": "Transforma el desarrollo y revisión de software."
+      "what_changed": "Modelo de evaluación diseñado específicamente para tareas de alto valor en finanzas.",
+      "why_it_matters": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
+      "sector_impact": "Finanzas"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "Una nueva app dedicada a Claude permite a los usuarios interactuar con su chatbot mediante comandos de voz simples desde su Apple Watch.",
+      "title": "MAAD: Orquestación Multi-Agente con Conocimiento Externo",
+      "summary": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2606.01385",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "MAAD",
+        "arquitectura",
+        "orquestación"
+      ],
+      "what_changed": "Uso de agentes para mejorar la exploración de estilos arquitectónicos alternativos.",
+      "why_it_matters": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
+      "sector_impact": "Tecnología"
+    },
+    {
+      "title": "USC AIHub: Infraestructura Compartida de IA Generativa para Educación Superior",
+      "summary": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
       "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "relevance_score": 5,
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.06141",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "Claude",
-        "wearable AI",
-        "Apple Watch"
+        "USC AIHub",
+        "educación",
+        "infraestructura"
       ],
-      "what_changed": "Lanzamiento de una app que permite interacción verbal con Claude.",
-      "why_it_matters": "Facilita el acceso a IA a través de dispositivos portátiles.",
-      "sector_impact": "Amplía el uso de IA en tecnología portátil."
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "AWS lanza su primer modelo de IA de peso abierto, diseñado para proteger a las empresas de compartir sus datos con fabricantes de modelos propietarios.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "open-weight model",
-        "AWS",
-        "data protection"
-      ],
-      "what_changed": "Presentación de un modelo de código abierto para proteger datos empresariales.",
-      "why_it_matters": "Fortalece la confianza en el uso de IA al reducir el riesgo de fuga de datos.",
-      "sector_impact": "Impulsa la adopción de modelos de IA abiertos en las empresas."
-    },
-    {
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "summary": "Google está ampliando su función de ‘Favoritos’ y los perfiles para editores, introduciendo análisis más detallados para el tráfico de búsqueda de IA.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "Google",
-        "publishers",
-        "analytics"
-      ],
-      "what_changed": "Introducción de nuevas funciones y análisis para mejorar la experiencia de los editores.",
-      "why_it_matters": "Facilita la adaptación de editores ante cambios en el tráfico de búsqueda.",
-      "sector_impact": "Transforma la forma en que los editores interactúan con las herramientas de Google."
-    },
-    {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "Presentación de un nuevo agente de investigación profundo, DR Tulu 2, con entrenamiento en entornos simulados diversos.",
-      "category": "tool",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "relevance_score": 4,
-      "status": "new",
-      "tags": [
-        "DR Tulu 2",
-        "open source AI",
-        "research agent"
-      ],
-      "what_changed": "Lanzamiento de un agente de investigación diseñado para mejorar su aprendizaje en simulaciones.",
-      "why_it_matters": "Aumenta la capacidad de IA para abordar problemas complejos en entornos simulados.",
-      "sector_impact": "Impulsa la investigación en diversos campos mediante simulaciones."
-    },
-    {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "summary": "Soket AI apunta a desarrollar un modelo de IA de un billón de parámetros para 2027, respaldado por una ronda de inversión significativa.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "relevance_score": 4,
-      "status": "new",
-      "tags": [
-        "Soket AI",
-        "billón de parámetros",
-        "startup"
-      ],
-      "what_changed": "Financiación que impulsa el desarrollo de un modelo de AI ambicioso.",
-      "why_it_matters": "Acelera las innovaciones en modelos de IA de gran escala.",
-      "sector_impact": "Puede redefinir los estándares para el desarrollo de IA."
-    },
-    {
-      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-      "summary": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
-      "category": "sector",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "relevance_score": 4,
-      "status": "new",
-      "tags": [
-        "Aries Global",
-        "funding",
-        "AI integration"
-      ],
-      "what_changed": "Obtención de capital significativo para ampliar su modelo de negocio.",
-      "why_it_matters": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
-      "sector_impact": "Transforma el paisaje del software a través de la inteligencia artificial."
+      "what_changed": "Implementación de un ambiente de IA generativa para soportar diferentes cargas de trabajo académicas.",
+      "why_it_matters": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
+      "sector_impact": "Educación"
     }
   ]
 }

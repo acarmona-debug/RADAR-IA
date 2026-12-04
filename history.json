@@ -1,6 +1,148 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "executive_title": "Radar Diario de Innovaciones en IA",
+      "items": [
+        {
+          "title": "CortexCTI: Infraestructura de Conocimiento Nativa para Inteligencia de Amenazas Cibernéticas",
+          "summary": "Propone una infraestructura que mejora la precisión y eficiencia en investigaciones de amenazas cibernéticas mediante agentes específicos.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2608.18613",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "CortexCTI",
+            "inteligencia de amenazas",
+            "agentes"
+          ],
+          "what_changed": "Integración de fuentes heterogéneas de CTI en una base de datos compartida.",
+          "why_it_matters": "Facilita investigaciones más precisas y rápidas en un área crítica como la ciberseguridad.",
+          "sector_impact": "Ciberseguridad"
+        },
+        {
+          "title": "EVA-Reason: Adquisición Adaptativa de Evidencias para Razones de Neuroimagen",
+          "summary": "Un marco que mejora la resolución de preguntas complejas de neuroimagen mediante el aprendizaje adaptativo de evidencia.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.06066",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "EVA-Reason",
+            "neuroimagen",
+            "aprendizaje"
+          ],
+          "what_changed": "Desarrollo de trayectorias de búsqueda de evidencias que mejoran la precisión.",
+          "why_it_matters": "Aumenta la eficacia del diagnóstico en neurociencia potencialmente mejorando tratamientos.",
+          "sector_impact": "Salud"
+        },
+        {
+          "title": "PandaProbe: Agentes que Aprenden de sus Errores",
+          "summary": "Una plataforma que ayuda a los agentes a reflexionar sobre sus acciones y mejorar sus propias reglas operativas.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.05227",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "PandaProbe",
+            "aprendizaje automático",
+            "reflexión"
+          ],
+          "what_changed": "Implementación de un sistema que permite a los agentes aprender de errores previos.",
+          "why_it_matters": "Reducir errores en aplicaciones críticas como la salud y finanzas.",
+          "sector_impact": "Varios sectores"
+        },
+        {
+          "title": "ErosionBench: Evaluación de Decaimiento de Alineación en Sistemas Multi-Agente",
+          "summary": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2611.11266",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "ErosionBench",
+            "evaluación",
+            "multi-agente"
+          ],
+          "what_changed": "Introducción de un entorno para evaluar la estabilidad de acciones en sistemas multi-agente.",
+          "why_it_matters": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "TraceMetis: Hacia la Comprensibilidad de Agentes",
+          "summary": "Reorganiza trazas de ejecución de agentes en un árbol de objetivos que facilita la comprensión de sus acciones.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.05953",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "TraceMetis",
+            "comprensibilidad",
+            "trazas"
+          ],
+          "what_changed": "Transformación de logs en un formato más útil para el seguimiento y evaluación.",
+          "why_it_matters": "Aumenta la confianza en sistemas de IA al permitir análisis más profundos de su funcionamiento.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "BankerToolBench: Evaluación de Agentes en Flujos de Trabajo de Banca de Inversión",
+          "summary": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2604.11304",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "BankerToolBench",
+            "banca",
+            "evaluación"
+          ],
+          "what_changed": "Modelo de evaluación diseñado específicamente para tareas de alto valor en finanzas.",
+          "why_it_matters": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
+          "sector_impact": "Finanzas"
+        },
+        {
+          "title": "MAAD: Orquestación Multi-Agente con Conocimiento Externo",
+          "summary": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2606.01385",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "MAAD",
+            "arquitectura",
+            "orquestación"
+          ],
+          "what_changed": "Uso de agentes para mejorar la exploración de estilos arquitectónicos alternativos.",
+          "why_it_matters": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "USC AIHub: Infraestructura Compartida de IA Generativa para Educación Superior",
+          "summary": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.06141",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "USC AIHub",
+            "educación",
+            "infraestructura"
+          ],
+          "what_changed": "Implementación de un ambiente de IA generativa para soportar diferentes cargas de trabajo académicas.",
+          "why_it_matters": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
+          "sector_impact": "Educación"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -685,143 +827,6 @@
           "what_changed": "Introducción de un marco para la evolución recursiva de agentes visuales.",
           "why_it_matters": "Mejora la capacidad de los agentes para realizar tareas complejas.",
           "sector_impact": "Desarrollo de inteligencia artificial multimodal."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "A more tailored Google Search that’s uniquely yours",
-          "summary": "Nuevas conexiones de Google Wallet, Drive y la app Gemini mejoran las respuestas de búsqueda personalizada en Modo Inteligente.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Google",
-            "IA",
-            "personalización"
-          ],
-          "what_changed": "Integración de servicios de Google para mejorar la búsqueda.",
-          "why_it_matters": "Aumenta la eficacia y personalización de las búsquedas en IA.",
-          "sector_impact": "Afecta a la experiencia de búsqueda y la interacción del usuario."
-        },
-        {
-          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "summary": "Se introduce un medidor de uso único para ChatGPT al fusionar las experiencias de Chat y Trabajo.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "OpenAI",
-            "ChatGPT"
-          ],
-          "what_changed": "Fusión de las experiencias de Chat y Trabajo en ChatGPT.",
-          "why_it_matters": "Aumenta la eficiencia en el uso de ChatGPT para tareas múltiples.",
-          "sector_impact": "Impacto en la productividad y las herramientas de trabajo."
-        },
-        {
-          "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-          "summary": "Ambas compañías discuten un posible acuerdo para levantar el bloqueo de Muse.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Amazon",
-            "Meta",
-            "Muse"
-          ],
-          "what_changed": "Posibles negociaciones para desbloquear el agente Muse.",
-          "why_it_matters": "Podría ampliar las capacidades de Muse en el ecosistema de IA.",
-          "sector_impact": "Afecta la competencia en el mercado de agentes de IA."
-        },
-        {
-          "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-          "summary": "Los centros de datos de IA enfrentan mayores dificultades en construcción y costos.",
-          "category": "framework",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "centros de datos",
-            "IA"
-          ],
-          "what_changed": "Dificultades en la construcción de centros de datos de IA.",
-          "why_it_matters": "Impacta en la escalabilidad y disponibilidad de servicios de IA.",
-          "sector_impact": "Afecta la infraestructura necesaria para el desarrollo de IA."
-        },
-        {
-          "title": "Where scientists draw the line on AI agents",
-          "summary": "",
-          "category": "tool",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "IA",
-            "investigación"
-          ],
-          "what_changed": "Nuevas perspectivas sobre los límites en el uso de agentes de IA.",
-          "why_it_matters": "Plantea debates éticos y límites de desarrollo en IA.",
-          "sector_impact": "Impacto en las regulaciones y futuras investigaciones en IA."
-        },
-        {
-          "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-          "summary": "El nuevo enfoque de Maple busca crear productos de IA que protejan la privacidad de los usuarios.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "privacidad",
-            "IA"
-          ],
-          "what_changed": "Innovación en arquitectura de IA centrada en la privacidad.",
-          "why_it_matters": "Responde a crecientes preocupaciones sobre la protección de datos.",
-          "sector_impact": "Transforma el enfoque hacia la privacidad en IA."
-        },
-        {
-          "title": "Even the best AI agents struggle with everyday life",
-          "summary": "Los asistentes de IA avanzados lidian con dificultades para completar tareas cotidianas con fiabilidad.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "IA",
-            "asistentes"
-          ],
-          "what_changed": "Establecimiento de un nuevo estándar para la fiabilidad de agentes de IA.",
-          "why_it_matters": "Afecta la percepción y confianza en los asistentes de IA.",
-          "sector_impact": "Desafíos en la adopción de tecnología de IA en la vida diaria."
-        },
-        {
-          "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-          "summary": "La caída de las acciones de Anthropic podría afectar las valoraciones de startups de IA.",
-          "category": "sector",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "startups",
-            "acciones",
-            "IA"
-          ],
-          "what_changed": "Caídas en el valor de acciones de una empresa clave en IA.",
-          "why_it_matters": "Señala inestabilidad en el ecosistema de startups de IA.",
-          "sector_impact": "Influencia en la inversión y financiamiento en el sector."
         }
       ]
     }
