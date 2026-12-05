@@ -1,6 +1,126 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "summary": "Actualiza instrucciones y herramientas en medio de la conversación, conservando tu caché de prompts.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Gemini",
+            "API",
+            "Herramientas"
+          ],
+          "what_changed": "Implementación de actualizaciones en medio de conversaciones.",
+          "why_it_matters": "Mejora la interactividad y flexibilidad de los sistemas de IA.",
+          "sector_impact": "Aumenta la efectividad de aplicaciones que utilizan IA conversacional."
+        },
+        {
+          "title": "Dew’s new web browser is an Arc alternative with AI agents",
+          "summary": "Navegador Dew, alternativa a Arc, que incluye agentes de IA, disponible inicialmente en Mac.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Navegador",
+            "Agentes de IA"
+          ],
+          "what_changed": "Lanzamiento de un nuevo navegador con soporte para agentes de IA.",
+          "why_it_matters": "Facilita la integración de IA en el uso cotidiano del navegador.",
+          "sector_impact": "Impulsa la competencia en el desarrollo de navegadores con tecnología de IA."
+        },
+        {
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "summary": "OpenAI decide no abandonar Cursor tras un nuevo acuerdo con SpaceX.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Cursor",
+            "OpenAI"
+          ],
+          "what_changed": "Reversión de la decisión de descontinuar Cursor.",
+          "why_it_matters": "Mantiene la continuidad de una herramienta importante para desarrolladores.",
+          "sector_impact": "Refuerza el ecosistema de desarrollo de IA integrado."
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "summary": "GitHub explora cómo combinar análisis de seguridad estática con AI, garantizando la seguridad en la construcción de código.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Seguridad",
+            "Desarrollo"
+          ],
+          "what_changed": "Propuesta de nuevas estrategias de seguridad en el desarrollo con IA.",
+          "why_it_matters": "Asegura que el uso de IA en el desarrollo no comprometa la seguridad.",
+          "sector_impact": "Establece estándares de seguridad más altos en la programación asistida por IA."
+        },
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "summary": "Modelo de IA física diseñado para el edge, optimizando el rendimiento y la funcionalidad.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "Modelo",
+            "IA Física"
+          ],
+          "what_changed": "Introducción de un nuevo modelo de IA física para aplicaciones de edge.",
+          "why_it_matters": "Aumenta la capacidad de procesamiento en ubicaciones cercanas al usuario final.",
+          "sector_impact": "Transforma aplicaciones requeridas para respuesta en tiempo real."
+        },
+        {
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "summary": "Desarrollo de un modelo de visión-lenguaje que integra comprensión 3D.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/allenai/molmo3",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "Modelo",
+            "Visión-Lenguaje"
+          ],
+          "what_changed": "Innovación en la comprensión de modelos de visión-lenguaje.",
+          "why_it_matters": "Facilita el entendimiento de entornos 3D para aplicaciones de IA.",
+          "sector_impact": "Expande el uso de IA en áreas de realidad aumentada y virtual."
+        },
+        {
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "YouTube dejará de pagar por música generada completamente por IA.",
+          "category": "sector",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "YouTube",
+            "IA",
+            "Música"
+          ],
+          "what_changed": "Decisión de no monetizar completamente la música generada por IA.",
+          "why_it_matters": "Afecta a creadores y a la monetización de contenidos basados en IA.",
+          "sector_impact": "Modifica dinámicas en la industria musical frente a la IA."
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "executive_title": "Radar Diario de Innovaciones en IA",
       "items": [
@@ -685,148 +805,6 @@
           "what_changed": "Introduce un conjunto de tareas de investigación abiertas para evaluar el rendimiento de los agentes de IA.",
           "why_it_matters": "Proporciona un marco para medir la mejora en la resolución de problemas científicos.",
           "sector_impact": "Investigación científica"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "AutoXRD: Autonomous Large Language Model Agents",
-          "summary": "Se propone un marco de agentes LLM autónomos para el análisis de difracción de rayos X en polvo, organizando el análisis en etapas de refinamiento.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2609.00070",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "agentes",
-            "análisis",
-            "materiales"
-          ],
-          "what_changed": "Introducción de un marco para el análisis en etapas.",
-          "why_it_matters": "Facilita el análisis estructural en ciencia de materiales.",
-          "sector_impact": "Materiales y ciencias aplicadas."
-        },
-        {
-          "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization",
-          "summary": "Presenta un marco de meta-aprendizaje para optimizar la generación de programas en paralelo usando LLMs.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.33119",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "metaprender",
-            "programación",
-            "optimización"
-          ],
-          "what_changed": "Optimización de instrucciones para la generación de programas.",
-          "why_it_matters": "Mejora la eficiencia y calidad en la generación de código paralelo.",
-          "sector_impact": "Desarrollo de software y computación paralela."
-        },
-        {
-          "title": "LimoBench: Evaluación de Modelos de Lenguaje sobre Consultas de Localización",
-          "summary": "Presenta un estándar para evaluar la conciencia de localización en modelos de lenguaje mediante 82 consultas naturales.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.31682",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "geolocalización",
-            "evaluación",
-            "LLMs"
-          ],
-          "what_changed": "Introducción de un benchmark para modelar consultas geoespaciales.",
-          "why_it_matters": "Mejora la interpretación y precisión en aplicaciones de geolocalización.",
-          "sector_impact": "Tecnologías geoespaciales y servicios basados en ubicación."
-        },
-        {
-          "title": "Benchmarking Open-Ended Multi-Agent Coordination",
-          "summary": "Introduce un benchmark para evaluar la coordinación de múltiples agentes LLM en tareas abiertas e interactivas.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2606.08340",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "coordinación",
-            "multi-agente",
-            "evaluación"
-          ],
-          "what_changed": "Se establecen nuevos estándares para evaluar la coordinación entre agentes.",
-          "why_it_matters": "Facilita la mejora de agentes en tareas interactivas complejas.",
-          "sector_impact": "Inteligencia artificial y automatización."
-        },
-        {
-          "title": "Marketing-Bench: Evaluación de Capacidades de Marketing de Modelos de IA",
-          "summary": "Se introduce un benchmark para evaluar capacidades de marketing en modelos de IA y agentes de marketing.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.32012",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "marketing",
-            "evaluación",
-            "IA"
-          ],
-          "what_changed": "Implementación de un marco abierto para evaluar capacidades de marketing.",
-          "why_it_matters": "Establece una base sólida para el desarrollo de modelos de marketing.",
-          "sector_impact": "Marketing digital y publicidad."
-        },
-        {
-          "title": "CAPTA: Identifying LLMs Behind AI Agents",
-          "summary": "Se presenta un método para identificar LLMs detrás de agentes de IA a través de pruebas de preferencia automatizadas.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.32686",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "identificación",
-            "agentes",
-            "seguridad"
-          ],
-          "what_changed": "Introducción de un método de identificación de modelos.",
-          "why_it_matters": "Mejora la seguridad al detectar y diferenciar modelos de IA.",
-          "sector_impact": "Ciberseguridad y control de riesgos."
-        },
-        {
-          "title": "ShellBench: Evaluación de Agentes de IA en Tareas Cotidianas",
-          "summary": "Introduce un benchmark para evaluar el desempeño de agentes de IA en tareas del día a día.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.32946",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "benchmarks",
-            "agentes",
-            "evaluación"
-          ],
-          "what_changed": "Evaluación de agentes en un entorno realista con tareas del día a día.",
-          "why_it_matters": "Ayuda a entender qué configuraciones son más efectivas para los usuarios.",
-          "sector_impact": "Interacción usuario-agente."
-        },
-        {
-          "title": "EvoViM: Evolución Recursiva de Agentes Visuales",
-          "summary": "Propone un marco de agentes visuales que evolucionan sus habilidades y memoria a partir de la experiencia.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.28574",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "multimodal",
-            "agentes",
-            "evaluación"
-          ],
-          "what_changed": "Introducción de un marco para la evolución recursiva de agentes visuales.",
-          "why_it_matters": "Mejora la capacidad de los agentes para realizar tareas complejas.",
-          "sector_impact": "Desarrollo de inteligencia artificial multimodal."
         }
       ]
     }

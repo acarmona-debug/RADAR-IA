@@ -1,144 +1,122 @@
 {
-  "date": "2026-12-04",
-  "executive_title": "Radar Diario de Innovaciones en IA",
-  "intro_message": "Resumimos los desarrollos más relevantes en herramientas, modelos y frameworks de IA que impactan diversos sectores.",
-  "opening_message": "Mantente al tanto de las últimas innovaciones en inteligencia artificial, con un enfoque en herramientas y modelos que impulsan la automatización y la integración de nuevas funcionalidades.",
+  "date": "2026-12-05",
+  "executive_title": "Radar Diario de IA",
+  "intro_message": "Actualizaciones relevantes sobre herramientas, modelos y frameworks de IA.",
+  "opening_message": "Aquí están las noticias más relevantes en el ámbito de la inteligencia artificial, priorizando herramientas y modelos clave que impactan el desarrollo.",
   "items": [
     {
-      "title": "CortexCTI: Infraestructura de Conocimiento Nativa para Inteligencia de Amenazas Cibernéticas",
-      "summary": "Propone una infraestructura que mejora la precisión y eficiencia en investigaciones de amenazas cibernéticas mediante agentes específicos.",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Actualiza instrucciones y herramientas en medio de la conversación, conservando tu caché de prompts.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2608.18613",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "CortexCTI",
-        "inteligencia de amenazas",
-        "agentes"
+        "Gemini",
+        "API",
+        "Herramientas"
       ],
-      "what_changed": "Integración de fuentes heterogéneas de CTI en una base de datos compartida.",
-      "why_it_matters": "Facilita investigaciones más precisas y rápidas en un área crítica como la ciberseguridad.",
-      "sector_impact": "Ciberseguridad"
+      "what_changed": "Implementación de actualizaciones en medio de conversaciones.",
+      "why_it_matters": "Mejora la interactividad y flexibilidad de los sistemas de IA.",
+      "sector_impact": "Aumenta la efectividad de aplicaciones que utilizan IA conversacional."
     },
     {
-      "title": "EVA-Reason: Adquisición Adaptativa de Evidencias para Razones de Neuroimagen",
-      "summary": "Un marco que mejora la resolución de preguntas complejas de neuroimagen mediante el aprendizaje adaptativo de evidencia.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.06066",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "EVA-Reason",
-        "neuroimagen",
-        "aprendizaje"
-      ],
-      "what_changed": "Desarrollo de trayectorias de búsqueda de evidencias que mejoran la precisión.",
-      "why_it_matters": "Aumenta la eficacia del diagnóstico en neurociencia potencialmente mejorando tratamientos.",
-      "sector_impact": "Salud"
-    },
-    {
-      "title": "PandaProbe: Agentes que Aprenden de sus Errores",
-      "summary": "Una plataforma que ayuda a los agentes a reflexionar sobre sus acciones y mejorar sus propias reglas operativas.",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "summary": "Navegador Dew, alternativa a Arc, que incluye agentes de IA, disponible inicialmente en Mac.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.05227",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "PandaProbe",
-        "aprendizaje automático",
-        "reflexión"
-      ],
-      "what_changed": "Implementación de un sistema que permite a los agentes aprender de errores previos.",
-      "why_it_matters": "Reducir errores en aplicaciones críticas como la salud y finanzas.",
-      "sector_impact": "Varios sectores"
-    },
-    {
-      "title": "ErosionBench: Evaluación de Decaimiento de Alineación en Sistemas Multi-Agente",
-      "summary": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.11266",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "ErosionBench",
-        "evaluación",
-        "multi-agente"
-      ],
-      "what_changed": "Introducción de un entorno para evaluar la estabilidad de acciones en sistemas multi-agente.",
-      "why_it_matters": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
-      "sector_impact": "Tecnología"
-    },
-    {
-      "title": "TraceMetis: Hacia la Comprensibilidad de Agentes",
-      "summary": "Reorganiza trazas de ejecución de agentes en un árbol de objetivos que facilita la comprensión de sus acciones.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.05953",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "TraceMetis",
-        "comprensibilidad",
-        "trazas"
+        "Navegador",
+        "Agentes de IA"
       ],
-      "what_changed": "Transformación de logs en un formato más útil para el seguimiento y evaluación.",
-      "why_it_matters": "Aumenta la confianza en sistemas de IA al permitir análisis más profundos de su funcionamiento.",
-      "sector_impact": "Tecnología"
+      "what_changed": "Lanzamiento de un nuevo navegador con soporte para agentes de IA.",
+      "why_it_matters": "Facilita la integración de IA en el uso cotidiano del navegador.",
+      "sector_impact": "Impulsa la competencia en el desarrollo de navegadores con tecnología de IA."
     },
     {
-      "title": "BankerToolBench: Evaluación de Agentes en Flujos de Trabajo de Banca de Inversión",
-      "summary": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "OpenAI decide no abandonar Cursor tras un nuevo acuerdo con SpaceX.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2604.11304",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "BankerToolBench",
-        "banca",
-        "evaluación"
+        "Cursor",
+        "OpenAI"
       ],
-      "what_changed": "Modelo de evaluación diseñado específicamente para tareas de alto valor en finanzas.",
-      "why_it_matters": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
-      "sector_impact": "Finanzas"
+      "what_changed": "Reversión de la decisión de descontinuar Cursor.",
+      "why_it_matters": "Mantiene la continuidad de una herramienta importante para desarrolladores.",
+      "sector_impact": "Refuerza el ecosistema de desarrollo de IA integrado."
     },
     {
-      "title": "MAAD: Orquestación Multi-Agente con Conocimiento Externo",
-      "summary": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2606.01385",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "MAAD",
-        "arquitectura",
-        "orquestación"
-      ],
-      "what_changed": "Uso de agentes para mejorar la exploración de estilos arquitectónicos alternativos.",
-      "why_it_matters": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
-      "sector_impact": "Tecnología"
-    },
-    {
-      "title": "USC AIHub: Infraestructura Compartida de IA Generativa para Educación Superior",
-      "summary": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "GitHub explora cómo combinar análisis de seguridad estática con AI, garantizando la seguridad en la construcción de código.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.06141",
-      "relevance_score": 7,
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "USC AIHub",
-        "educación",
-        "infraestructura"
+        "Seguridad",
+        "Desarrollo"
       ],
-      "what_changed": "Implementación de un ambiente de IA generativa para soportar diferentes cargas de trabajo académicas.",
-      "why_it_matters": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
-      "sector_impact": "Educación"
+      "what_changed": "Propuesta de nuevas estrategias de seguridad en el desarrollo con IA.",
+      "why_it_matters": "Asegura que el uso de IA en el desarrollo no comprometa la seguridad.",
+      "sector_impact": "Establece estándares de seguridad más altos en la programación asistida por IA."
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "Modelo de IA física diseñado para el edge, optimizando el rendimiento y la funcionalidad.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "Modelo",
+        "IA Física"
+      ],
+      "what_changed": "Introducción de un nuevo modelo de IA física para aplicaciones de edge.",
+      "why_it_matters": "Aumenta la capacidad de procesamiento en ubicaciones cercanas al usuario final.",
+      "sector_impact": "Transforma aplicaciones requeridas para respuesta en tiempo real."
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "Desarrollo de un modelo de visión-lenguaje que integra comprensión 3D.",
+      "category": "model",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "Modelo",
+        "Visión-Lenguaje"
+      ],
+      "what_changed": "Innovación en la comprensión de modelos de visión-lenguaje.",
+      "why_it_matters": "Facilita el entendimiento de entornos 3D para aplicaciones de IA.",
+      "sector_impact": "Expande el uso de IA en áreas de realidad aumentada y virtual."
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube dejará de pagar por música generada completamente por IA.",
+      "category": "sector",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "relevance_score": 4,
+      "status": "new",
+      "tags": [
+        "YouTube",
+        "IA",
+        "Música"
+      ],
+      "what_changed": "Decisión de no monetizar completamente la música generada por IA.",
+      "why_it_matters": "Afecta a creadores y a la monetización de contenidos basados en IA.",
+      "sector_impact": "Modifica dinámicas en la industria musical frente a la IA."
     }
   ]
 }
