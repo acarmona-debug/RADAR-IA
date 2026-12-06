@@ -1,122 +1,110 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Actualizaciones relevantes sobre herramientas, modelos y frameworks de IA.",
-  "opening_message": "Aquí están las noticias más relevantes en el ámbito de la inteligencia artificial, priorizando herramientas y modelos clave que impactan el desarrollo.",
+  "intro_message": "Actualizaciones resaltantes sobre herramientas y modelos de IA.",
+  "opening_message": "Aquí están las novedades más importantes en el ámbito de la inteligencia artificial que no te puedes perder.",
   "items": [
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Actualiza instrucciones y herramientas en medio de la conversación, conservando tu caché de prompts.",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "Descubre las tendencias de Gemini para las compras navideñas de 2026, planes de viaje y cambios en la cocina, con sugerencias de uso.",
       "category": "tool",
       "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
         "Gemini",
-        "API",
-        "Herramientas"
+        "tendencias",
+        "Navidad"
       ],
-      "what_changed": "Implementación de actualizaciones en medio de conversaciones.",
-      "why_it_matters": "Mejora la interactividad y flexibilidad de los sistemas de IA.",
-      "sector_impact": "Aumenta la efectividad de aplicaciones que utilizan IA conversacional."
+      "what_changed": "Nuevas tendencias y sugerencias de uso para Gemini.",
+      "why_it_matters": "Ayuda a los usuarios a prepararse para las festividades con herramientas de IA.",
+      "sector_impact": "Impacto significativo en el comercio minorista y el marketing."
     },
     {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "summary": "Navegador Dew, alternativa a Arc, que incluye agentes de IA, disponible inicialmente en Mac.",
-      "category": "tool",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "Ambas compañías discuten vulnerabilidades en criptografía que han alarmado a agencias de seguridad.",
+      "category": "model",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "Navegador",
-        "Agentes de IA"
+        "OpenAI",
+        "Anthropic",
+        "criptografía",
+        "vulnerabilidades"
       ],
-      "what_changed": "Lanzamiento de un nuevo navegador con soporte para agentes de IA.",
-      "why_it_matters": "Facilita la integración de IA en el uso cotidiano del navegador.",
-      "sector_impact": "Impulsa la competencia en el desarrollo de navegadores con tecnología de IA."
+      "what_changed": "Declaraciones sobre vulnerabilidades recientes.",
+      "why_it_matters": "Aborda preocupaciones de seguridad críticas en IA.",
+      "sector_impact": "Relevante para el sector de ciberseguridad."
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "OpenAI decide no abandonar Cursor tras un nuevo acuerdo con SpaceX.",
-      "category": "tool",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Se reporta que los ingresos de OpenAI se mantienen en torno a $50B, con problemas de facturación en nuevos modelos.",
+      "category": "model",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "Cursor",
-        "OpenAI"
-      ],
-      "what_changed": "Reversión de la decisión de descontinuar Cursor.",
-      "why_it_matters": "Mantiene la continuidad de una herramienta importante para desarrolladores.",
-      "sector_impact": "Refuerza el ecosistema de desarrollo de IA integrado."
-    },
-    {
-      "title": "How do you build securely when AI is writing more of the code?",
-      "summary": "GitHub explora cómo combinar análisis de seguridad estática con AI, garantizando la seguridad en la construcción de código.",
-      "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "Seguridad",
-        "Desarrollo"
+        "OpenAI",
+        "ingresos",
+        "modelos"
       ],
-      "what_changed": "Propuesta de nuevas estrategias de seguridad en el desarrollo con IA.",
-      "why_it_matters": "Asegura que el uso de IA en el desarrollo no comprometa la seguridad.",
-      "sector_impact": "Establece estándares de seguridad más altos en la programación asistida por IA."
+      "what_changed": "Informes de ingresos anuales estancados.",
+      "why_it_matters": "Muestra la estabilidad financiera de OpenAI en el contexto de la IA.",
+      "sector_impact": "Influencia en el mercado de IA y desarrollo de modelos."
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "Modelo de IA física diseñado para el edge, optimizando el rendimiento y la funcionalidad.",
-      "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "relevance_score": 5,
+      "title": "Google’s latest AI updates from November 2026",
+      "summary": "Actualizaciones sobre las nuevas capacidades y herramientas de IA de Google.",
+      "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "Modelo",
-        "IA Física"
+        "Google",
+        "actualizaciones",
+        "IA"
       ],
-      "what_changed": "Introducción de un nuevo modelo de IA física para aplicaciones de edge.",
-      "why_it_matters": "Aumenta la capacidad de procesamiento en ubicaciones cercanas al usuario final.",
-      "sector_impact": "Transforma aplicaciones requeridas para respuesta en tiempo real."
+      "what_changed": "Nuevas herramientas y capacidades han sido anunciadas.",
+      "why_it_matters": "Mantiene a los desarrolladores al tanto de las últimas capacidades de Google.",
+      "sector_impact": "Impulsa el desarrollo en el ecosistema de IA."
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Desarrollo de un modelo de visión-lenguaje que integra comprensión 3D.",
-      "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/allenai/molmo3",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "Modelo",
-        "Visión-Lenguaje"
-      ],
-      "what_changed": "Innovación en la comprensión de modelos de visión-lenguaje.",
-      "why_it_matters": "Facilita el entendimiento de entornos 3D para aplicaciones de IA.",
-      "sector_impact": "Expande el uso de IA en áreas de realidad aumentada y virtual."
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube dejará de pagar por música generada completamente por IA.",
-      "category": "sector",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "Se destaca la dificultad de obtener y pagar por la potencia de computación necesaria para el crecimiento de IA.",
+      "category": "framework",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "relevance_score": 4,
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "YouTube",
         "IA",
-        "Música"
+        "potencia de computación"
       ],
-      "what_changed": "Decisión de no monetizar completamente la música generada por IA.",
-      "why_it_matters": "Afecta a creadores y a la monetización de contenidos basados en IA.",
-      "sector_impact": "Modifica dinámicas en la industria musical frente a la IA."
+      "what_changed": "Identificación de un obstáculo clave en el desarrollo de IA.",
+      "why_it_matters": "Entender este problema es crucial para el avance de IA.",
+      "sector_impact": "Impacto en la inversión y planeación estratégica en IA."
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Startups que integran anuncios de Google en plataformas de codificación de IA para atraer usuarios.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "startups",
+        "publicidad",
+        "IA"
+      ],
+      "what_changed": "Flujo de nuevas metodologías de ingresos.",
+      "why_it_matters": "Refleja un cambio en las estrategias de monetización en IA.",
+      "sector_impact": "Cambia la forma en que se desarrollan y financian las startups."
     }
   ]
 }

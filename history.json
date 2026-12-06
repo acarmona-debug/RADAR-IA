@@ -1,6 +1,114 @@
 {
   "days": [
     {
+      "date": "2026-12-06",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "summary": "Descubre las tendencias de Gemini para las compras navideñas de 2026, planes de viaje y cambios en la cocina, con sugerencias de uso.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Gemini",
+            "tendencias",
+            "Navidad"
+          ],
+          "what_changed": "Nuevas tendencias y sugerencias de uso para Gemini.",
+          "why_it_matters": "Ayuda a los usuarios a prepararse para las festividades con herramientas de IA.",
+          "sector_impact": "Impacto significativo en el comercio minorista y el marketing."
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "Ambas compañías discuten vulnerabilidades en criptografía que han alarmado a agencias de seguridad.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "OpenAI",
+            "Anthropic",
+            "criptografía",
+            "vulnerabilidades"
+          ],
+          "what_changed": "Declaraciones sobre vulnerabilidades recientes.",
+          "why_it_matters": "Aborda preocupaciones de seguridad críticas en IA.",
+          "sector_impact": "Relevante para el sector de ciberseguridad."
+        },
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Se reporta que los ingresos de OpenAI se mantienen en torno a $50B, con problemas de facturación en nuevos modelos.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "OpenAI",
+            "ingresos",
+            "modelos"
+          ],
+          "what_changed": "Informes de ingresos anuales estancados.",
+          "why_it_matters": "Muestra la estabilidad financiera de OpenAI en el contexto de la IA.",
+          "sector_impact": "Influencia en el mercado de IA y desarrollo de modelos."
+        },
+        {
+          "title": "Google’s latest AI updates from November 2026",
+          "summary": "Actualizaciones sobre las nuevas capacidades y herramientas de IA de Google.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Google",
+            "actualizaciones",
+            "IA"
+          ],
+          "what_changed": "Nuevas herramientas y capacidades han sido anunciadas.",
+          "why_it_matters": "Mantiene a los desarrolladores al tanto de las últimas capacidades de Google.",
+          "sector_impact": "Impulsa el desarrollo en el ecosistema de IA."
+        },
+        {
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "summary": "Se destaca la dificultad de obtener y pagar por la potencia de computación necesaria para el crecimiento de IA.",
+          "category": "framework",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "IA",
+            "potencia de computación"
+          ],
+          "what_changed": "Identificación de un obstáculo clave en el desarrollo de IA.",
+          "why_it_matters": "Entender este problema es crucial para el avance de IA.",
+          "sector_impact": "Impacto en la inversión y planeación estratégica en IA."
+        },
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "summary": "Startups que integran anuncios de Google en plataformas de codificación de IA para atraer usuarios.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "startups",
+            "publicidad",
+            "IA"
+          ],
+          "what_changed": "Flujo de nuevas metodologías de ingresos.",
+          "why_it_matters": "Refleja un cambio en las estrategias de monetización en IA.",
+          "sector_impact": "Cambia la forma en que se desarrollan y financian las startups."
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -687,124 +795,6 @@
           "what_changed": "Nuevas herramientas para la automatización de tareas.",
           "why_it_matters": "Aumenta la eficiencia laboral al reducir la carga de tareas manuales.",
           "sector_impact": "Empresas"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
-          "summary": "Un enfoque para mejorar la selección de herramientas en agentes de razonamiento médico mediante el uso de memoria de interacciones pasadas.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.33897",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "herramientas",
-            "razonamiento médico"
-          ],
-          "what_changed": "Desarrolla una memoria para mejorar la selección de herramientas.",
-          "why_it_matters": "Facilita el manejo de situaciones clínicas complejas mediante mejores decisiones automatizadas.",
-          "sector_impact": "Salud"
-        },
-        {
-          "title": "ML-Tool-Bench: Tool-Augmented Planning for ML Tasks",
-          "summary": "Un nuevo benchmark para evaluar agentes de ML que utilizan enfoques aumentados por herramientas en una variedad de tareas de ML.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2512.00672",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "agentes",
-            "machine learning"
-          ],
-          "what_changed": "Introduce un conjunto curado de herramientas para evaluar la planificación de agentes.",
-          "why_it_matters": "Permite una evaluación más efectiva de los agentes que manejan flujos de trabajo de ML complejos.",
-          "sector_impact": "Tecnologías de la información"
-        },
-        {
-          "title": "ExtractBench Pro: The Long Tail of Document Extraction",
-          "summary": "Benchmark para evaluar sistemas de extracción de documentos en seis modos desafiantes y no representados previamente.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.33791",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "extracción de datos",
-            "documentación"
-          ],
-          "what_changed": "Mejora la visibilidad en el rendimiento de sistemas de extracción de documentos.",
-          "why_it_matters": "Asegura que los sistemas de extracción mejoren su eficiencia y precisión.",
-          "sector_impact": "Servicios de información"
-        },
-        {
-          "title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
-          "summary": "Marco basado en agentes para optimizar la predicción de dosis en radioterapia.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.33821",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "radioterapia",
-            "optimización"
-          ],
-          "what_changed": "Introduce una forma iterativa de ajustar los pesos de planificación en tratamientos.",
-          "why_it_matters": "Aumenta la efectividad de los planes de tratamiento al optimizar la dosis administrada.",
-          "sector_impact": "Cuidado de la salud"
-        },
-        {
-          "title": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
-          "summary": "Un marco de entrenamiento que mejora la recuperación contextual a través de la generación de prefijos.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.34366",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "recuperación de información",
-            "entrenamiento"
-          ],
-          "what_changed": "Implementa un generador de prefijos ligero basado en aprendizaje por refuerzo.",
-          "why_it_matters": "Facilita la indexación sin sacrificar calidad en la búsqueda de información.",
-          "sector_impact": "Tecnologías de la información"
-        },
-        {
-          "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-          "summary": "Marco para la generación automatizada de hipótesis científicas mediante colaboración de múltiples agentes.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.33563",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "colaboración",
-            "ciencia"
-          ],
-          "what_changed": "Mejoras en la representación del conocimiento y en la colaboración entre roles especializados.",
-          "why_it_matters": "Facilita la innovación en la ciencia mediante el trabajo colaborativo de agentes.",
-          "sector_impact": "Investigación científica"
-        },
-        {
-          "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-          "summary": "Evaluación de la capacidad de los agentes de IA para resolver problemas de investigación científica de manera autónoma.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.34646",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "evaluación",
-            "investigación"
-          ],
-          "what_changed": "Introduce un conjunto de tareas de investigación abiertas para evaluar el rendimiento de los agentes de IA.",
-          "why_it_matters": "Proporciona un marco para medir la mejora en la resolución de problemas científicos.",
-          "sector_impact": "Investigación científica"
         }
       ]
     }
