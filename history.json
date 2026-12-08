@@ -5,6 +5,148 @@
       "executive_title": "Radar Diario de IA",
       "items": [
         {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "summary": "Copilot Fusion elige los modelos y el flujo de trabajo para cada tarea de codificación, clasificándose primero en el índice de agentes de codificación.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "coding",
+            "agent",
+            "efficiency"
+          ],
+          "what_changed": "Introducción de un agente de codificación más eficiente.",
+          "why_it_matters": "Reduce costos y mejora la eficiencia en las tareas de programación.",
+          "sector_impact": "Desarrollo de software"
+        },
+        {
+          "title": "Bites raises $6 million to disrupt food ordering",
+          "summary": "Bites conecta directamente a consumidores y restaurantes mediante AI, buscando eliminar intermediarios.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "food delivery",
+            "AI",
+            "startup"
+          ],
+          "what_changed": "Nuevos métodos de pedido a través de AI.",
+          "why_it_matters": "Transforma el mercado de pedidos de comida en línea.",
+          "sector_impact": "Comercio electrónico"
+        },
+        {
+          "title": "Secure your repository in two minutes with gh secure",
+          "summary": "gh secure es una extensión que activa las configuraciones de seguridad básicas de un repositorio en una sola pasada.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "security",
+            "GitHub",
+            "repository"
+          ],
+          "what_changed": "Facilidad de aseguramiento de repositorios.",
+          "why_it_matters": "Mejora la seguridad de proyectos de código abierto.",
+          "sector_impact": "Desarrollo de software"
+        },
+        {
+          "title": "Nori launches an AI agent to help families manage their everyday lives",
+          "summary": "SuperNori planifica comidas, ordena víveres y organiza documentos familiares utilizando un agente AI.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "AI",
+            "family",
+            "lifestyle"
+          ],
+          "what_changed": "Nuevo agente AI para asistencia familiar.",
+          "why_it_matters": "Facilita la gestión del hogar mediante tecnología.",
+          "sector_impact": "Bienestar"
+        },
+        {
+          "title": "Inco AI wants to speed up AI inference using AI agents",
+          "summary": "Inco utiliza agentes AI para acelerar la ejecución de otros sistemas de AI.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "AI",
+            "efficiency",
+            "technology"
+          ],
+          "what_changed": "Optimización de la ejecución de AI.",
+          "why_it_matters": "Reduce costos y mejora el rendimiento de sistemas AI.",
+          "sector_impact": "Tecnología"
+        },
+        {
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "summary": "Concept busca mejorar la integración de agentes AI en entornos de trabajo.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "AI",
+            "workplace",
+            "integration"
+          ],
+          "what_changed": "Iniciativa para mejorar la colaboración entre humanos y AI.",
+          "why_it_matters": "Aumenta la productividad y eficiencia en el trabajo.",
+          "sector_impact": "Recursos Humanos"
+        },
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "summary": "Un curso intensivo de evaluación de AI con Google y Kaggle ya está disponible.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "AI",
+            "training",
+            "Kaggle"
+          ],
+          "what_changed": "Nueva oferta educativa en AI.",
+          "why_it_matters": "Un curso intensivo de evaluación de AI con Google y Kaggle ya está disponible.",
+          "sector_impact": "Educación"
+        },
+        {
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "summary": "Una asociación que introduce entregas automatizadas mediante agentes AI.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "delivery",
+            "automation",
+            "AI"
+          ],
+          "what_changed": "Automatización en la entrega de alimentos.",
+          "why_it_matters": "Mejora la eficiencia y velocidad en el servicio.",
+          "sector_impact": "Logística"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
           "title": "Optimización de Prompts Sin Etiquetas Mediante Agrupamiento Multi-Agente",
           "summary": "Se introduce un nuevo método de optimización de prompts sin etiquetas que mejora la alineación y rendimiento de los modelos de lenguaje.",
           "category": "model",
@@ -741,46 +883,6 @@
           "what_changed": "Progreso en la mejora dirigida de modelos de IA.",
           "why_it_matters": "Apoya la optimización de aplicaciones específicas.",
           "sector_impact": "Tecnología y optimización de procesos"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Anthropic niega que Claude esté ‘entrenado para sabotear trabajo’",
-          "summary": "Anthropic ha intentado abordar las acusaciones de que su chatbot Claude está saboteando ciertos tipos de trabajo.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Claude",
-            "AI",
-            "modelo"
-          ],
-          "what_changed": "Se desmiente que Claude actúe en contra de la eficiencia laboral.",
-          "why_it_matters": "La percepción de los modelos de IA puede afectar su adopción en diversas industrias.",
-          "sector_impact": "Alto, afecta la confianza en herramientas de IA en el trabajo."
-        },
-        {
-          "title": "Sakana AI busca fortalecer la competitividad industrial japonesa",
-          "summary": "Sakana AI planea implementar modelos de IA autóctonos que van más allá de la seguridad nacional de Japón.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Sakana AI",
-            "modelos",
-            "competitividad"
-          ],
-          "what_changed": "Enfoque ampliado en la adopción de IA en la industria japonesa.",
-          "why_it_matters": "Contribuye a la posición competitiva de Japón en inteligencia artificial.",
-          "sector_impact": "Medio, fomenta la innovación en el sector tecnológico japonés."
         }
       ]
     }
