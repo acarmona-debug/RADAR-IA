@@ -1,110 +1,109 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Actualizaciones resaltantes sobre herramientas y modelos de IA.",
-  "opening_message": "Aquí están las novedades más importantes en el ámbito de la inteligencia artificial que no te puedes perder.",
+  "intro_message": "Aquí está la última información relevante en el mundo de la inteligencia artificial, centrada en herramientas, modelos, e integraciones que impactan el sector.",
+  "opening_message": "A continuación, se presentan los desarrollos más recientes que son esenciales para los profesionales en el ámbito de la IA.",
   "items": [
     {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "Descubre las tendencias de Gemini para las compras navideñas de 2026, planes de viaje y cambios en la cocina, con sugerencias de uso.",
-      "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "title": "Optimización de Prompts Sin Etiquetas Mediante Agrupamiento Multi-Agente",
+      "summary": "Se introduce un nuevo método de optimización de prompts sin etiquetas que mejora la alineación y rendimiento de los modelos de lenguaje.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.06387",
+      "relevance_score": 9,
+      "status": "new",
+      "tags": [
+        "optimización",
+        "multi-agente",
+        "modelos de lenguaje"
+      ],
+      "what_changed": "El enfoque evita la necesidad de etiquetar muestras individualmente.",
+      "why_it_matters": "Permite una escalabilidad mejorada en la supervisión de tareas de modelos de lenguaje.",
+      "sector_impact": "Aumentará la eficacia de los sistemas que dependen de la alineación de tareas con los LLMs."
+    },
+    {
+      "title": "LoopLab: Evaluación de Agentes de Codificación Adaptativos",
+      "summary": "LoopLab analiza cómo los agentes codificadores locales se comparan con modelos de vanguardia en tareas científicas.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.06859",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "Gemini",
-        "tendencias",
-        "Navidad"
+        "agentes",
+        "ciencia de datos"
       ],
-      "what_changed": "Nuevas tendencias y sugerencias de uso para Gemini.",
-      "why_it_matters": "Ayuda a los usuarios a prepararse para las festividades con herramientas de IA.",
-      "sector_impact": "Impacto significativo en el comercio minorista y el marketing."
+      "what_changed": "Se introdujo un sistema de evaluación que mide la efectividad de los agentes adaptativos.",
+      "why_it_matters": "Ayuda a cerrar la brecha de rendimiento entre modelos locales y de frontera.",
+      "sector_impact": "Mejorará la calidad del código en entornos científicos."
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "Ambas compañías discuten vulnerabilidades en criptografía que han alarmado a agencias de seguridad.",
+      "title": "ReviewBench-M: Evaluación de Agentes de Mantenimiento de Código",
+      "summary": "Nueva herramienta para evaluar la mantenibilidad en la codificación que aborda problemas no medidos en los modelos.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.07307",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "mantenibilidad",
+        "evaluación",
+        "modelos de lenguaje"
+      ],
+      "what_changed": "Incorpora la evaluación de mantenibilidad como un criterio clave en revisiones de código.",
+      "why_it_matters": "Permite un enfoque más holístico a la calidad del código más allá de las pruebas unitarias.",
+      "sector_impact": "Impactará en la calidad y la sostenibilidad del código en proyectos de software."
+    },
+    {
+      "title": "Apsis: Analizador de Seguridad para Flujos de Trabajo Agentes",
+      "summary": "Arranca un analizador estático que detecta errores en flujos de trabajo de IA antes de su despliegue.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2611.28469",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "seguridad",
+        "flujos de trabajo",
+        "análisis estático"
+      ],
+      "what_changed": "Presenta un análisis antes de implementación, algo ausente actualmente en el mercado.",
+      "why_it_matters": "Asegura que las integraciones sean seguras antes de su uso en producción.",
+      "sector_impact": "Minimizará los errores en la lógica del flujo de trabajo, protegiendo los sistemas de despliegue."
+    },
+    {
+      "title": "Banca Segura: Benchmarking de Agentes Móviles",
+      "summary": "Un nuevo marco de evaluación para medir la seguridad y la conformidad de agentes móviles.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.07271",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "evaluación",
+        "agentes móviles",
+        "seguridad"
+      ],
+      "what_changed": "Proporciona una evaluación completa que considera la usabilidad y la seguridad.",
+      "why_it_matters": "Es crucial a medida que aumentan las interacciones de IA con datos sensibles.",
+      "sector_impact": "Aumentará la confianza en aplicaciones comerciales que emplean agentes automatizados."
+    },
+    {
+      "title": "Investigación sobre la Recuperación de Conocimientos en Agentes LLM",
+      "summary": "Nomi-Mem introduce un marco para la autoorganización de la memoria en agentes LLM.",
       "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.06375",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "OpenAI",
-        "Anthropic",
-        "criptografía",
-        "vulnerabilidades"
+        "memoria",
+        "organización",
+        "agentes"
       ],
-      "what_changed": "Declaraciones sobre vulnerabilidades recientes.",
-      "why_it_matters": "Aborda preocupaciones de seguridad críticas en IA.",
-      "sector_impact": "Relevante para el sector de ciberseguridad."
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Se reporta que los ingresos de OpenAI se mantienen en torno a $50B, con problemas de facturación en nuevos modelos.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "OpenAI",
-        "ingresos",
-        "modelos"
-      ],
-      "what_changed": "Informes de ingresos anuales estancados.",
-      "why_it_matters": "Muestra la estabilidad financiera de OpenAI en el contexto de la IA.",
-      "sector_impact": "Influencia en el mercado de IA y desarrollo de modelos."
-    },
-    {
-      "title": "Google’s latest AI updates from November 2026",
-      "summary": "Actualizaciones sobre las nuevas capacidades y herramientas de IA de Google.",
-      "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "Google",
-        "actualizaciones",
-        "IA"
-      ],
-      "what_changed": "Nuevas herramientas y capacidades han sido anunciadas.",
-      "why_it_matters": "Mantiene a los desarrolladores al tanto de las últimas capacidades de Google.",
-      "sector_impact": "Impulsa el desarrollo en el ecosistema de IA."
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "Se destaca la dificultad de obtener y pagar por la potencia de computación necesaria para el crecimiento de IA.",
-      "category": "framework",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "IA",
-        "potencia de computación"
-      ],
-      "what_changed": "Identificación de un obstáculo clave en el desarrollo de IA.",
-      "why_it_matters": "Entender este problema es crucial para el avance de IA.",
-      "sector_impact": "Impacto en la inversión y planeación estratégica en IA."
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary": "Startups que integran anuncios de Google en plataformas de codificación de IA para atraer usuarios.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "startups",
-        "publicidad",
-        "IA"
-      ],
-      "what_changed": "Flujo de nuevas metodologías de ingresos.",
-      "why_it_matters": "Refleja un cambio en las estrategias de monetización en IA.",
-      "sector_impact": "Cambia la forma en que se desarrollan y financian las startups."
+      "what_changed": "Implementa un sistema de memoria que mejora el acceso y la recuperación de información.",
+      "why_it_matters": "Permite que los agentes LLM manejen interacciones más largas de manera más efectiva.",
+      "sector_impact": "Impulsará la capacidad de los agentes para mantener contextos en conversaciones complejas."
     }
   ]
 }

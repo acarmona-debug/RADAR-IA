@@ -1,6 +1,113 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Optimización de Prompts Sin Etiquetas Mediante Agrupamiento Multi-Agente",
+          "summary": "Se introduce un nuevo método de optimización de prompts sin etiquetas que mejora la alineación y rendimiento de los modelos de lenguaje.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.06387",
+          "relevance_score": 9,
+          "status": "new",
+          "tags": [
+            "optimización",
+            "multi-agente",
+            "modelos de lenguaje"
+          ],
+          "what_changed": "El enfoque evita la necesidad de etiquetar muestras individualmente.",
+          "why_it_matters": "Permite una escalabilidad mejorada en la supervisión de tareas de modelos de lenguaje.",
+          "sector_impact": "Aumentará la eficacia de los sistemas que dependen de la alineación de tareas con los LLMs."
+        },
+        {
+          "title": "LoopLab: Evaluación de Agentes de Codificación Adaptativos",
+          "summary": "LoopLab analiza cómo los agentes codificadores locales se comparan con modelos de vanguardia en tareas científicas.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.06859",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "agentes",
+            "ciencia de datos"
+          ],
+          "what_changed": "Se introdujo un sistema de evaluación que mide la efectividad de los agentes adaptativos.",
+          "why_it_matters": "Ayuda a cerrar la brecha de rendimiento entre modelos locales y de frontera.",
+          "sector_impact": "Mejorará la calidad del código en entornos científicos."
+        },
+        {
+          "title": "ReviewBench-M: Evaluación de Agentes de Mantenimiento de Código",
+          "summary": "Nueva herramienta para evaluar la mantenibilidad en la codificación que aborda problemas no medidos en los modelos.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.07307",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "mantenibilidad",
+            "evaluación",
+            "modelos de lenguaje"
+          ],
+          "what_changed": "Incorpora la evaluación de mantenibilidad como un criterio clave en revisiones de código.",
+          "why_it_matters": "Permite un enfoque más holístico a la calidad del código más allá de las pruebas unitarias.",
+          "sector_impact": "Impactará en la calidad y la sostenibilidad del código en proyectos de software."
+        },
+        {
+          "title": "Apsis: Analizador de Seguridad para Flujos de Trabajo Agentes",
+          "summary": "Arranca un analizador estático que detecta errores en flujos de trabajo de IA antes de su despliegue.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2611.28469",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "seguridad",
+            "flujos de trabajo",
+            "análisis estático"
+          ],
+          "what_changed": "Presenta un análisis antes de implementación, algo ausente actualmente en el mercado.",
+          "why_it_matters": "Asegura que las integraciones sean seguras antes de su uso en producción.",
+          "sector_impact": "Minimizará los errores en la lógica del flujo de trabajo, protegiendo los sistemas de despliegue."
+        },
+        {
+          "title": "Banca Segura: Benchmarking de Agentes Móviles",
+          "summary": "Un nuevo marco de evaluación para medir la seguridad y la conformidad de agentes móviles.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.07271",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "evaluación",
+            "agentes móviles",
+            "seguridad"
+          ],
+          "what_changed": "Proporciona una evaluación completa que considera la usabilidad y la seguridad.",
+          "why_it_matters": "Es crucial a medida que aumentan las interacciones de IA con datos sensibles.",
+          "sector_impact": "Aumentará la confianza en aplicaciones comerciales que emplean agentes automatizados."
+        },
+        {
+          "title": "Investigación sobre la Recuperación de Conocimientos en Agentes LLM",
+          "summary": "Nomi-Mem introduce un marco para la autoorganización de la memoria en agentes LLM.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.06375",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "memoria",
+            "organización",
+            "agentes"
+          ],
+          "what_changed": "Implementa un sistema de memoria que mejora el acceso y la recuperación de información.",
+          "why_it_matters": "Permite que los agentes LLM manejen interacciones más largas de manera más efectiva.",
+          "sector_impact": "Impulsará la capacidad de los agentes para mantener contextos en conversaciones complejas."
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -674,127 +781,6 @@
           "what_changed": "Enfoque ampliado en la adopción de IA en la industria japonesa.",
           "why_it_matters": "Contribuye a la posición competitiva de Japón en inteligencia artificial.",
           "sector_impact": "Medio, fomenta la innovación en el sector tecnológico japonés."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-          "summary": "Un artículo detallado sobre la construcción y evaluación de sistemas multi-agente.",
-          "category": "framework",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/training-swarms",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "multi-agent",
-            "framework",
-            "IA"
-          ],
-          "what_changed": "Presentación de un nuevo enfoque para la evaluación de sistemas multi-agente.",
-          "why_it_matters": "Permite a los desarrolladores crear sistemas más eficientes y cooperativos.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "summary": "Innovaciones en la generación de videos utilizando el modelo LTX-2.5.",
-          "category": "model",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/video-trainium3",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "video",
-            "modelo",
-            "IA"
-          ],
-          "what_changed": "Introducción de capacidades de generación de video mejoradas.",
-          "why_it_matters": "Amplía las aplicaciones de IA en medios y entretenimiento.",
-          "sector_impact": "Entretenimiento"
-        },
-        {
-          "title": "An Indic Voice Agent with CUGA",
-          "summary": "Desarrollo de un agente de voz enfocado en la lengua india utilizando CUGA.",
-          "category": "model",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "voz",
-            "modelo",
-            "IA"
-          ],
-          "what_changed": "Implementación de un agente de voz culturalmente relevante.",
-          "why_it_matters": "Promueve la inclusión y diversidad en tecnología de voz.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "summary": "OpenAI responde a una demanda de Apple con una contrademanda.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "legales",
-            "IA"
-          ],
-          "what_changed": "Conflicto legal significativo entre OpenAI y Apple.",
-          "why_it_matters": "Puede impactar las relaciones comerciales en el ecosistema de IA.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "summary": "Nvidia detiene envíos de chips a varios países del sudeste asiático por restricciones de EE. UU.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "chips",
-            "IA"
-          ],
-          "what_changed": "Interrupción de la cadena de suministro por razones legales.",
-          "why_it_matters": "Puede afectar el desarrollo tecnológico en la región.",
-          "sector_impact": "Hardware"
-        },
-        {
-          "title": "New AI integration in ChatGPT for improved user interaction",
-          "summary": "ChatGPT presenta nuevas integraciones de IA que mejoran la interacción con el usuario.",
-          "category": "tool",
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/blog/chatgpt-integrations/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "integración",
-            "ChatGPT"
-          ],
-          "what_changed": "Mejoras significativas en la interfaz de usuario.",
-          "why_it_matters": "Optimiza la experiencia del usuario en plataformas de IA.",
-          "sector_impact": "Servicios"
-        },
-        {
-          "title": "Enhanced automation features in Claude 3",
-          "summary": "Claude 3 introduce características avanzadas de automatización para facilitar tareas repetitivas.",
-          "category": "tool",
-          "source_name": "Anthropic",
-          "source_url": "https://www.anthropic.com/blog/claude-3-features/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "automatización",
-            "Claude"
-          ],
-          "what_changed": "Nuevas herramientas para la automatización de tareas.",
-          "why_it_matters": "Aumenta la eficiencia laboral al reducir la carga de tareas manuales.",
-          "sector_impact": "Empresas"
         }
       ]
     }
