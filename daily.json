@@ -1,144 +1,120 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Estas son las novedades más relevantes en el ámbito de la inteligencia artificial.",
-  "opening_message": "Mantente al tanto de las herramientas, modelos y avances que están transformando el panorama tecnológico.",
+  "intro_message": "Bienvenidos al Radar Diario de IA, donde recopilamos las noticias más relevantes sobre herramientas, modelos y tecnologías emergentes en el campo de la inteligencia artificial.",
+  "opening_message": "A continuación, encontrará las herramientas y modelos más destacados que están impactando el sector de la inteligencia artificial.",
   "items": [
     {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Copilot Fusion elige los modelos y el flujo de trabajo para cada tarea de codificación, clasificándose primero en el índice de agentes de codificación.",
-      "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "coding",
-        "agent",
-        "efficiency"
-      ],
-      "what_changed": "Introducción de un agente de codificación más eficiente.",
-      "why_it_matters": "Reduce costos y mejora la eficiencia en las tareas de programación.",
-      "sector_impact": "Desarrollo de software"
-    },
-    {
-      "title": "Bites raises $6 million to disrupt food ordering",
-      "summary": "Bites conecta directamente a consumidores y restaurantes mediante AI, buscando eliminar intermediarios.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "title": "Orthogonal Scaling in Agentic AI",
+      "summary": "Comparativa de un modelo de 0.8B en la plataforma YPipe que supera a modelos de hasta 671B en métricas de seguridad.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.11826",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "food delivery",
-        "AI",
-        "startup"
+        "seguridad",
+        "modelos"
       ],
-      "what_changed": "Nuevos métodos de pedido a través de AI.",
-      "why_it_matters": "Transforma el mercado de pedidos de comida en línea.",
-      "sector_impact": "Comercio electrónico"
+      "what_changed": "Se han demostrado mejoras en guardrails de seguridad al comparar diferentes escalas de modelos.",
+      "why_it_matters": "Este avance mejora la confiabilidad de los modelos de IA en aplicaciones críticas.",
+      "sector_impact": "Significativo en modelos de IA para tareas de alto riesgo."
     },
     {
-      "title": "Secure your repository in two minutes with gh secure",
-      "summary": "gh secure es una extensión que activa las configuraciones de seguridad básicas de un repositorio en una sola pasada.",
+      "title": "WebOperator: Action-Aware Tree Search",
+      "summary": "Introducción de un marco de búsqueda de árboles para mejorar la navegación de agentes autónomos en entornos web.",
       "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2512.12692",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "security",
-        "GitHub",
-        "repository"
+        "agentes",
+        "navegación"
       ],
-      "what_changed": "Facilidad de aseguramiento de repositorios.",
-      "why_it_matters": "Mejora la seguridad de proyectos de código abierto.",
-      "sector_impact": "Desarrollo de software"
+      "what_changed": "Incorporación de verificación de retroceso para corregir errores en tiempo real.",
+      "why_it_matters": "Mejora la capacidad de los agentes para operar de manera más eficiente en entornos complejos.",
+      "sector_impact": "Aumenta la efectividad de los agentes en aplicaciones comerciales y de búsqueda."
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori planifica comidas, ordena víveres y organiza documentos familiares utilizando un agente AI.",
+      "title": "Trustworthy LLMs for Healthcare",
+      "summary": "Presentamos un marco de evaluación dual para medir la seguridad clínica y la empatía en LLMs en salud.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.11759",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "salud",
+        "evaluación"
+      ],
+      "what_changed": "Se añade una nueva métrica para medir la eficacia de modelos en entornos clínicos.",
+      "why_it_matters": "Garantiza la implementación segura de LLMs en aplicaciones de salud.",
+      "sector_impact": "Crucial para la adopción de IA en la atención médica."
+    },
+    {
+      "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+      "summary": "Lanzamos un nuevo benchmark con tareas de software biomédico para evaluar modelos de IA.",
       "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.01540",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "AI",
-        "family",
-        "lifestyle"
+        "biomedicina",
+        "benchmark"
       ],
-      "what_changed": "Nuevo agente AI para asistencia familiar.",
-      "why_it_matters": "Facilita la gestión del hogar mediante tecnología.",
-      "sector_impact": "Bienestar"
+      "what_changed": "Proporciona un conjunto de 81 tareas de evaluación en 33 repositorios.",
+      "why_it_matters": "Permite evaluar la eficacia de los agentes en el software biomédico.",
+      "sector_impact": "Mejora el desarrollo y la implementación de aplicaciones biomédicas."
     },
     {
-      "title": "Inco AI wants to speed up AI inference using AI agents",
-      "summary": "Inco utiliza agentes AI para acelerar la ejecución de otros sistemas de AI.",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness",
+      "summary": "Un sistema de optimización de pruebas de Lean 4 que reduce costos en la elaboración de pruebas.",
       "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.07926",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "AI",
-        "efficiency",
-        "technology"
+        "optimización",
+        "herramientas"
       ],
-      "what_changed": "Optimización de la ejecución de AI.",
-      "why_it_matters": "Reduce costos y mejora el rendimiento de sistemas AI.",
-      "sector_impact": "Tecnología"
+      "what_changed": "Se implementan estrategias que reducen drásticamente el costo de elaboración.",
+      "why_it_matters": "Ofrece un enfoque más económico para la validación de pruebas en Lean.",
+      "sector_impact": "Incrementa la eficiencia en el desarrollo de software."
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "Concept busca mejorar la integración de agentes AI en entornos de trabajo.",
+      "title": "AGIBenchmark: Evaluating General-Purpose AI Agents",
+      "summary": "Un nuevo marco de evaluación para agentes de IA en entornos dinámicos y con estado.",
       "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2611.40700",
       "relevance_score": 5,
       "status": "new",
       "tags": [
-        "AI",
-        "workplace",
-        "integration"
+        "agentes",
+        "evaluación"
       ],
-      "what_changed": "Iniciativa para mejorar la colaboración entre humanos y AI.",
-      "why_it_matters": "Aumenta la productividad y eficiencia en el trabajo.",
-      "sector_impact": "Recursos Humanos"
+      "what_changed": "Se introducen nuevas tareas y configuraciones para evaluar agentes en diferentes escenarios.",
+      "why_it_matters": "Permite una comprensión más clara de las capacidades de los agentes en entornos dinámicos.",
+      "sector_impact": "Fundamental para el desarrollo de agentes robóticos y autónomos."
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Un curso intensivo de evaluación de AI con Google y Kaggle ya está disponible.",
-      "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "The Automated but Risky Game: Agent-Based Negotiations",
+      "summary": "Estudio sobre la negociación automatizada mediante agentes LLM en mercados de consumidores.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2506.00073",
       "relevance_score": 5,
       "status": "new",
       "tags": [
-        "AI",
-        "training",
-        "Kaggle"
+        "negociación",
+        "agentes"
       ],
-      "what_changed": "Nueva oferta educativa en AI.",
-      "why_it_matters": "Un curso intensivo de evaluación de AI con Google y Kaggle ya está disponible.",
-      "sector_impact": "Educación"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Una asociación que introduce entregas automatizadas mediante agentes AI.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "delivery",
-        "automation",
-        "AI"
-      ],
-      "what_changed": "Automatización en la entrega de alimentos.",
-      "why_it_matters": "Mejora la eficiencia y velocidad en el servicio.",
-      "sector_impact": "Logística"
+      "what_changed": "Revelación de riesgos inherentes a la automatización en negociación.",
+      "why_it_matters": "Estudio sobre la negociación automatizada mediante agentes LLM en mercados de consumidores.",
+      "sector_impact": "Importante para el comercio electrónico y las aplicaciones de negociación."
     }
   ]
 }
