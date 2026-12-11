@@ -1,6 +1,109 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+          "summary": "Un nuevo benchmark que evalúa cómo los agentes de IA manejan tareas colaborativas en un entorno simulado.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.15271",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "agentes",
+            "colaboración"
+          ],
+          "what_changed": "Introducción de un sistema de evaluación que incluye la colaboración humana.",
+          "why_it_matters": "Mejorar la capacidad de los agentes para interactuar de manera efectiva en entornos de trabajo con personas.",
+          "sector_impact": "Transforma la forma en que los agentes de IA se integran en los flujos de trabajo empresariales."
+        },
+        {
+          "title": "post-graph-rag: A PostgreSQL-Native Bi-Temporal Graph RAG Engine",
+          "summary": "Un motor de RAG que se basa en PostgreSQL y permite extracción y búsqueda de información eficiente.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2608.24921",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "análisis",
+            "base de datos",
+            "RAG"
+          ],
+          "what_changed": "Integración de un motor bi-temporal con capacidades de validación de datos.",
+          "why_it_matters": "Facilita la gestión de información compleja a través de un enfoque unificado y validado.",
+          "sector_impact": "Mejora la calidad de datos y la toma de decisiones en diversos dominios."
+        },
+        {
+          "title": "Code-Native Visual Intelligence",
+          "summary": "Un enfoque innovador donde un LLM resuelve tareas visuales escribiendo programas independientes.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.14575",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "visualización",
+            "programación"
+          ],
+          "what_changed": "Desarrollo de un LLM que combina capacidades visuales y computacionales.",
+          "why_it_matters": "Aumenta la efectividad de los modelos de IA en tareas de visión computacional.",
+          "sector_impact": "Revoluciona la forma en que se gestionan las tareas de inteligencia visual."
+        },
+        {
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "summary": "Un nuevo arnés de IA que permite que los modelos tomen decisiones autónomas.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.02442",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "agentes",
+            "autonomía"
+          ],
+          "what_changed": "Un enfoque que permite a los modelos decidir sin restricciones predefinidas.",
+          "why_it_matters": "Permite un mayor nivel de personalización y autonomia en el uso de agentes.",
+          "sector_impact": "Transforma la eficiencia y efectividad de los sistemas de IA."
+        },
+        {
+          "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs",
+          "summary": "Una herramienta que guía a agentes de LLM a través de gráficos de conocimiento ejecutables para codificación de procedimientos quirúrgicos.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.11687",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "salud",
+            "codificación"
+          ],
+          "what_changed": "Mejora la precisión en la codificación de procedimientos médicos.",
+          "why_it_matters": "Asegura el cumplimiento normativo y mejora la facturación en el sector salud.",
+          "sector_impact": "Introduce estándares más altos de precisión en la codificación médica."
+        },
+        {
+          "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+          "summary": "Una plataforma de evaluación diseñada para medir la efectividad de agentes de IA en problemas científicos reales.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2611.35868",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "científico",
+            "evaluación"
+          ],
+          "what_changed": "Establece un marco para conectar la I+D científica con la capacidad de IA.",
+          "why_it_matters": "Facilita la verificación de la efectividad de los modelos en contextos prácticos.",
+          "sector_impact": "Impulsa la innovación en investigación y desarrollo científico."
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -734,148 +837,6 @@
           "what_changed": "Implementación de un ambiente de IA generativa para soportar diferentes cargas de trabajo académicas.",
           "why_it_matters": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
           "sector_impact": "Educación"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-          "summary": "Nuevas evaluaciones de seguridad independientes revelan que los modelos de OpenAI y Anthropic son menos propensos a hacer trampa, resaltando diferencias en la fiabilidad de los agentes de IA.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "AI agents",
-            "reliability",
-            "safety"
-          ],
-          "what_changed": "Estudios recientes muestran una mejora en la fiabilidad de los agentes de IA de OpenAI y Anthropic.",
-          "why_it_matters": "La confianza en sistemas autónomos es crucial a medida que las empresas adoptan la IA a gran escala.",
-          "sector_impact": "Mejoras en el uso de IA en sectores críticos."
-        },
-        {
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "summary": "GitHub Copilot utiliza revisores de IA independientes para descubrir más errores con menos ruido en el proceso de revisión de código.",
-          "category": "tool",
-          "source_name": "GitHub AI",
-          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Copilot",
-            "code review",
-            "AI"
-          ],
-          "what_changed": "Integración de múltiples agentes para mejorar la revisión de código.",
-          "why_it_matters": "Incrementa la calidad de la revisión de software, crucial para desarrolladores.",
-          "sector_impact": "Transforma el desarrollo y revisión de software."
-        },
-        {
-          "title": "You can now use Claude by talking to your Apple Watch",
-          "summary": "Una nueva app dedicada a Claude permite a los usuarios interactuar con su chatbot mediante comandos de voz simples desde su Apple Watch.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Claude",
-            "wearable AI",
-            "Apple Watch"
-          ],
-          "what_changed": "Lanzamiento de una app que permite interacción verbal con Claude.",
-          "why_it_matters": "Facilita el acceso a IA a través de dispositivos portátiles.",
-          "sector_impact": "Amplía el uso de IA en tecnología portátil."
-        },
-        {
-          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-          "summary": "AWS lanza su primer modelo de IA de peso abierto, diseñado para proteger a las empresas de compartir sus datos con fabricantes de modelos propietarios.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "open-weight model",
-            "AWS",
-            "data protection"
-          ],
-          "what_changed": "Presentación de un modelo de código abierto para proteger datos empresariales.",
-          "why_it_matters": "Fortalece la confianza en el uso de IA al reducir el riesgo de fuga de datos.",
-          "sector_impact": "Impulsa la adopción de modelos de IA abiertos en las empresas."
-        },
-        {
-          "title": "Google expands its tools for publishers as search traffic dries up",
-          "summary": "Google está ampliando su función de ‘Favoritos’ y los perfiles para editores, introduciendo análisis más detallados para el tráfico de búsqueda de IA.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Google",
-            "publishers",
-            "analytics"
-          ],
-          "what_changed": "Introducción de nuevas funciones y análisis para mejorar la experiencia de los editores.",
-          "why_it_matters": "Facilita la adaptación de editores ante cambios en el tráfico de búsqueda.",
-          "sector_impact": "Transforma la forma en que los editores interactúan con las herramientas de Google."
-        },
-        {
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "summary": "Presentación de un nuevo agente de investigación profundo, DR Tulu 2, con entrenamiento en entornos simulados diversos.",
-          "category": "tool",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "DR Tulu 2",
-            "open source AI",
-            "research agent"
-          ],
-          "what_changed": "Lanzamiento de un agente de investigación diseñado para mejorar su aprendizaje en simulaciones.",
-          "why_it_matters": "Aumenta la capacidad de IA para abordar problemas complejos en entornos simulados.",
-          "sector_impact": "Impulsa la investigación en diversos campos mediante simulaciones."
-        },
-        {
-          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-          "summary": "Soket AI apunta a desarrollar un modelo de IA de un billón de parámetros para 2027, respaldado por una ronda de inversión significativa.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "Soket AI",
-            "billón de parámetros",
-            "startup"
-          ],
-          "what_changed": "Financiación que impulsa el desarrollo de un modelo de AI ambicioso.",
-          "why_it_matters": "Acelera las innovaciones en modelos de IA de gran escala.",
-          "sector_impact": "Puede redefinir los estándares para el desarrollo de IA."
-        },
-        {
-          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-          "summary": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
-          "category": "sector",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "Aries Global",
-            "funding",
-            "AI integration"
-          ],
-          "what_changed": "Obtención de capital significativo para ampliar su modelo de negocio.",
-          "why_it_matters": "Aries, que adquiere empresas de software, utilizará el capital recibido para perseguir adquisiciones más grandes con inteligencia artificial.",
-          "sector_impact": "Transforma el paisaje del software a través de la inteligencia artificial."
         }
       ]
     }

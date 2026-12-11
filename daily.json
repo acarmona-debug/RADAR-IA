@@ -1,120 +1,105 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Bienvenidos al Radar Diario de IA, donde recopilamos las noticias más relevantes sobre herramientas, modelos y tecnologías emergentes en el campo de la inteligencia artificial.",
-  "opening_message": "A continuación, encontrará las herramientas y modelos más destacados que están impactando el sector de la inteligencia artificial.",
+  "intro_message": "Las últimas novedades en herramientas, modelos y características de IA.",
+  "opening_message": "Presentamos un resumen de las innovaciones más relevantes en el campo de la inteligencia artificial.",
   "items": [
     {
-      "title": "Orthogonal Scaling in Agentic AI",
-      "summary": "Comparativa de un modelo de 0.8B en la plataforma YPipe que supera a modelos de hasta 671B en métricas de seguridad.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.11826",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "seguridad",
-        "modelos"
-      ],
-      "what_changed": "Se han demostrado mejoras en guardrails de seguridad al comparar diferentes escalas de modelos.",
-      "why_it_matters": "Este avance mejora la confiabilidad de los modelos de IA en aplicaciones críticas.",
-      "sector_impact": "Significativo en modelos de IA para tareas de alto riesgo."
-    },
-    {
-      "title": "WebOperator: Action-Aware Tree Search",
-      "summary": "Introducción de un marco de búsqueda de árboles para mejorar la navegación de agentes autónomos en entornos web.",
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "summary": "Un nuevo benchmark que evalúa cómo los agentes de IA manejan tareas colaborativas en un entorno simulado.",
       "category": "tool",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2512.12692",
+      "source_url": "https://arxiv.org/abs/2612.15271",
       "relevance_score": 7,
       "status": "new",
       "tags": [
         "agentes",
-        "navegación"
+        "colaboración"
       ],
-      "what_changed": "Incorporación de verificación de retroceso para corregir errores en tiempo real.",
-      "why_it_matters": "Mejora la capacidad de los agentes para operar de manera más eficiente en entornos complejos.",
-      "sector_impact": "Aumenta la efectividad de los agentes en aplicaciones comerciales y de búsqueda."
+      "what_changed": "Introducción de un sistema de evaluación que incluye la colaboración humana.",
+      "why_it_matters": "Mejorar la capacidad de los agentes para interactuar de manera efectiva en entornos de trabajo con personas.",
+      "sector_impact": "Transforma la forma en que los agentes de IA se integran en los flujos de trabajo empresariales."
     },
     {
-      "title": "Trustworthy LLMs for Healthcare",
-      "summary": "Presentamos un marco de evaluación dual para medir la seguridad clínica y la empatía en LLMs en salud.",
+      "title": "post-graph-rag: A PostgreSQL-Native Bi-Temporal Graph RAG Engine",
+      "summary": "Un motor de RAG que se basa en PostgreSQL y permite extracción y búsqueda de información eficiente.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2608.24921",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "análisis",
+        "base de datos",
+        "RAG"
+      ],
+      "what_changed": "Integración de un motor bi-temporal con capacidades de validación de datos.",
+      "why_it_matters": "Facilita la gestión de información compleja a través de un enfoque unificado y validado.",
+      "sector_impact": "Mejora la calidad de datos y la toma de decisiones en diversos dominios."
+    },
+    {
+      "title": "Code-Native Visual Intelligence",
+      "summary": "Un enfoque innovador donde un LLM resuelve tareas visuales escribiendo programas independientes.",
       "category": "model",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.11759",
+      "source_url": "https://arxiv.org/abs/2612.14575",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "visualización",
+        "programación"
+      ],
+      "what_changed": "Desarrollo de un LLM que combina capacidades visuales y computacionales.",
+      "why_it_matters": "Aumenta la efectividad de los modelos de IA en tareas de visión computacional.",
+      "sector_impact": "Revoluciona la forma en que se gestionan las tareas de inteligencia visual."
+    },
+    {
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "Un nuevo arnés de IA que permite que los modelos tomen decisiones autónomas.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.02442",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "agentes",
+        "autonomía"
+      ],
+      "what_changed": "Un enfoque que permite a los modelos decidir sin restricciones predefinidas.",
+      "why_it_matters": "Permite un mayor nivel de personalización y autonomia en el uso de agentes.",
+      "sector_impact": "Transforma la eficiencia y efectividad de los sistemas de IA."
+    },
+    {
+      "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs",
+      "summary": "Una herramienta que guía a agentes de LLM a través de gráficos de conocimiento ejecutables para codificación de procedimientos quirúrgicos.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.11687",
       "relevance_score": 7,
       "status": "new",
       "tags": [
         "salud",
+        "codificación"
+      ],
+      "what_changed": "Mejora la precisión en la codificación de procedimientos médicos.",
+      "why_it_matters": "Asegura el cumplimiento normativo y mejora la facturación en el sector salud.",
+      "sector_impact": "Introduce estándares más altos de precisión en la codificación médica."
+    },
+    {
+      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+      "summary": "Una plataforma de evaluación diseñada para medir la efectividad de agentes de IA en problemas científicos reales.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2611.35868",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "científico",
         "evaluación"
       ],
-      "what_changed": "Se añade una nueva métrica para medir la eficacia de modelos en entornos clínicos.",
-      "why_it_matters": "Garantiza la implementación segura de LLMs en aplicaciones de salud.",
-      "sector_impact": "Crucial para la adopción de IA en la atención médica."
-    },
-    {
-      "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-      "summary": "Lanzamos un nuevo benchmark con tareas de software biomédico para evaluar modelos de IA.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.01540",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "biomedicina",
-        "benchmark"
-      ],
-      "what_changed": "Proporciona un conjunto de 81 tareas de evaluación en 33 repositorios.",
-      "why_it_matters": "Permite evaluar la eficacia de los agentes en el software biomédico.",
-      "sector_impact": "Mejora el desarrollo y la implementación de aplicaciones biomédicas."
-    },
-    {
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness",
-      "summary": "Un sistema de optimización de pruebas de Lean 4 que reduce costos en la elaboración de pruebas.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.07926",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "optimización",
-        "herramientas"
-      ],
-      "what_changed": "Se implementan estrategias que reducen drásticamente el costo de elaboración.",
-      "why_it_matters": "Ofrece un enfoque más económico para la validación de pruebas en Lean.",
-      "sector_impact": "Incrementa la eficiencia en el desarrollo de software."
-    },
-    {
-      "title": "AGIBenchmark: Evaluating General-Purpose AI Agents",
-      "summary": "Un nuevo marco de evaluación para agentes de IA en entornos dinámicos y con estado.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.40700",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "agentes",
-        "evaluación"
-      ],
-      "what_changed": "Se introducen nuevas tareas y configuraciones para evaluar agentes en diferentes escenarios.",
-      "why_it_matters": "Permite una comprensión más clara de las capacidades de los agentes en entornos dinámicos.",
-      "sector_impact": "Fundamental para el desarrollo de agentes robóticos y autónomos."
-    },
-    {
-      "title": "The Automated but Risky Game: Agent-Based Negotiations",
-      "summary": "Estudio sobre la negociación automatizada mediante agentes LLM en mercados de consumidores.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2506.00073",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "negociación",
-        "agentes"
-      ],
-      "what_changed": "Revelación de riesgos inherentes a la automatización en negociación.",
-      "why_it_matters": "Estudio sobre la negociación automatizada mediante agentes LLM en mercados de consumidores.",
-      "sector_impact": "Importante para el comercio electrónico y las aplicaciones de negociación."
+      "what_changed": "Establece un marco para conectar la I+D científica con la capacidad de IA.",
+      "why_it_matters": "Facilita la verificación de la efectividad de los modelos en contextos prácticos.",
+      "sector_impact": "Impulsa la innovación en investigación y desarrollo científico."
     }
   ]
 }
