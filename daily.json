@@ -1,105 +1,127 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Las últimas novedades en herramientas, modelos y características de IA.",
-  "opening_message": "Presentamos un resumen de las innovaciones más relevantes en el campo de la inteligencia artificial.",
+  "intro_message": "Resumen de avances recientes en herramientas y tecnologías de inteligencia artificial, enfocándose en modelos y frameworks relevantes.",
+  "opening_message": "Aquí se presentan las últimas innovaciones en el campo de la inteligencia artificial que impactan en el desarrollo y la automatización.",
   "items": [
     {
-      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
-      "summary": "Un nuevo benchmark que evalúa cómo los agentes de IA manejan tareas colaborativas en un entorno simulado.",
-      "category": "tool",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "summary": "Se presenta una arquitectura JEV que mejora la planificación en agentes que llaman herramientas, aumentando la certeza en tareas simples con menos recursos.",
+      "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.15271",
-      "relevance_score": 7,
+      "source_url": "https://arxiv.org/abs/2612.17231",
+      "relevance_score": 8,
       "status": "new",
       "tags": [
+        "planificación",
         "agentes",
-        "colaboración"
+        "verificación"
       ],
-      "what_changed": "Introducción de un sistema de evaluación que incluye la colaboración humana.",
-      "why_it_matters": "Mejorar la capacidad de los agentes para interactuar de manera efectiva en entornos de trabajo con personas.",
-      "sector_impact": "Transforma la forma en que los agentes de IA se integran en los flujos de trabajo empresariales."
+      "what_changed": "Introducción de un enfoque más eficiente para la validación de planes en agentes.",
+      "why_it_matters": "Aumenta la eficiencia de los agentes en entornos de baja complejidad, reduciendo el costo computacional.",
+      "sector_impact": "Impacta en la automatización y la implementación de IA en asistentes virtuales."
     },
     {
-      "title": "post-graph-rag: A PostgreSQL-Native Bi-Temporal Graph RAG Engine",
-      "summary": "Un motor de RAG que se basa en PostgreSQL y permite extracción y búsqueda de información eficiente.",
+      "title": "Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents",
+      "summary": "Se introduce un marco que organiza la ejecución de agentes LLM a largo plazo, enfocándose en la gestión de evidencia crítica para respuestas confiables.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2602.07092",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "organización",
+        "evidencia",
+        "agentes"
+      ],
+      "what_changed": "Desarrollo de un controlador que mejora la organización de la ejecución de trabajos complejos.",
+      "why_it_matters": "Contribuye a la efectividad en la labor de investigación y respuesta de LLMs en contextos complejos.",
+      "sector_impact": "Relevante para la automatización en investigación y procesos industriales."
+    },
+    {
+      "title": "DVBench-v1.0: End-to-End Benchmark for Real-World UVM Design Verification Agents",
+      "summary": "Se propone DVBench, un benchmark integral para evaluar agentes de verificación de diseños en UVM, cubriendo 95 tareas en múltiples dominios funcionales.",
       "category": "tool",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2608.24921",
+      "source_url": "https://arxiv.org/abs/2611.25066",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "análisis",
-        "base de datos",
-        "RAG"
+        "verificación",
+        "benchmark",
+        "UVM"
       ],
-      "what_changed": "Integración de un motor bi-temporal con capacidades de validación de datos.",
-      "why_it_matters": "Facilita la gestión de información compleja a través de un enfoque unificado y validado.",
-      "sector_impact": "Mejora la calidad de datos y la toma de decisiones en diversos dominios."
+      "what_changed": "Implementación de un marco de referencia para evaluar la completitud del flujo de trabajo de verificación.",
+      "why_it_matters": "Ayuda a identificar mejoras en la automatización de procesos de verificación en hardware.",
+      "sector_impact": "Importante para el desarrollo de hardware y la integración de IA en verificación."
     },
     {
-      "title": "Code-Native Visual Intelligence",
-      "summary": "Un enfoque innovador donde un LLM resuelve tareas visuales escribiendo programas independientes.",
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+      "summary": "AgentOpt propone una optimización rentable para sistemas de agentes LLM, mejorando la evaluación de configuraciones con recomendaciones pareto.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.17228",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "optimización",
+        "costos",
+        "agentes"
+      ],
+      "what_changed": "Integración de recomendaciones frente a costos y calidad en configuraciones de agentes.",
+      "why_it_matters": "Brinda a los desarrolladores herramientas efectivas para optimizar recursos en implementación de IA.",
+      "sector_impact": "Aumenta la eficiencia operativa en implementación de sistemas de IA en diversas industrias."
+    },
+    {
+      "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "summary": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
       "category": "model",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.14575",
-      "relevance_score": 7,
+      "source_url": "https://arxiv.org/abs/2612.17067",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "visualización",
-        "programación"
+        "matemáticas",
+        "descubrimiento",
+        "protocolos"
       ],
-      "what_changed": "Desarrollo de un LLM que combina capacidades visuales y computacionales.",
-      "why_it_matters": "Aumenta la efectividad de los modelos de IA en tareas de visión computacional.",
-      "sector_impact": "Revoluciona la forma en que se gestionan las tareas de inteligencia visual."
+      "what_changed": "Creación de un marco que permite la orquestación de agentes para razonamiento profundo.",
+      "why_it_matters": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
+      "sector_impact": "Impacta la educación y el desarrollo de herramientas automatizadas de análisis matemático."
     },
     {
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "summary": "Un nuevo arnés de IA que permite que los modelos tomen decisiones autónomas.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.02442",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "agentes",
-        "autonomía"
-      ],
-      "what_changed": "Un enfoque que permite a los modelos decidir sin restricciones predefinidas.",
-      "why_it_matters": "Permite un mayor nivel de personalización y autonomia en el uso de agentes.",
-      "sector_impact": "Transforma la eficiencia y efectividad de los sistemas de IA."
-    },
-    {
-      "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs",
-      "summary": "Una herramienta que guía a agentes de LLM a través de gráficos de conocimiento ejecutables para codificación de procedimientos quirúrgicos.",
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "summary": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
       "category": "tool",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.11687",
-      "relevance_score": 7,
+      "source_url": "https://arxiv.org/abs/2612.16892",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "salud",
-        "codificación"
+        "memoria",
+        "control",
+        "usuarios"
       ],
-      "what_changed": "Mejora la precisión en la codificación de procedimientos médicos.",
-      "why_it_matters": "Asegura el cumplimiento normativo y mejora la facturación en el sector salud.",
-      "sector_impact": "Introduce estándares más altos de precisión en la codificación médica."
+      "what_changed": "Se estableció un sistema de evaluación que prueba el control de la memoria por parte del usuario.",
+      "why_it_matters": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
+      "sector_impact": "Relevante para la privacidad y la personalización en aplicaciones de IA."
     },
     {
-      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-      "summary": "Una plataforma de evaluación diseñada para medir la efectividad de agentes de IA en problemas científicos reales.",
+      "title": "Knowledge-Context Protocol for Chemistry",
+      "summary": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
       "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.35868",
-      "relevance_score": 7,
+      "source_url": "https://arxiv.org/abs/2612.16751",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "científico",
-        "evaluación"
+        "química",
+        "protocolos",
+        "verificación"
       ],
-      "what_changed": "Establece un marco para conectar la I+D científica con la capacidad de IA.",
-      "why_it_matters": "Facilita la verificación de la efectividad de los modelos en contextos prácticos.",
-      "sector_impact": "Impulsa la innovación en investigación y desarrollo científico."
+      "what_changed": "Desarrollo de un protocolo que combina búsqueda, consulta y herramientas de razonamiento.",
+      "why_it_matters": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
+      "sector_impact": "Impacto en el ámbito académico y la investigación científica."
     }
   ]
 }

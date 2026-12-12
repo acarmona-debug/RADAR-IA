@@ -1,6 +1,131 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+          "summary": "Se presenta una arquitectura JEV que mejora la planificación en agentes que llaman herramientas, aumentando la certeza en tareas simples con menos recursos.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.17231",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "planificación",
+            "agentes",
+            "verificación"
+          ],
+          "what_changed": "Introducción de un enfoque más eficiente para la validación de planes en agentes.",
+          "why_it_matters": "Aumenta la eficiencia de los agentes en entornos de baja complejidad, reduciendo el costo computacional.",
+          "sector_impact": "Impacta en la automatización y la implementación de IA en asistentes virtuales."
+        },
+        {
+          "title": "Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents",
+          "summary": "Se introduce un marco que organiza la ejecución de agentes LLM a largo plazo, enfocándose en la gestión de evidencia crítica para respuestas confiables.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2602.07092",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "organización",
+            "evidencia",
+            "agentes"
+          ],
+          "what_changed": "Desarrollo de un controlador que mejora la organización de la ejecución de trabajos complejos.",
+          "why_it_matters": "Contribuye a la efectividad en la labor de investigación y respuesta de LLMs en contextos complejos.",
+          "sector_impact": "Relevante para la automatización en investigación y procesos industriales."
+        },
+        {
+          "title": "DVBench-v1.0: End-to-End Benchmark for Real-World UVM Design Verification Agents",
+          "summary": "Se propone DVBench, un benchmark integral para evaluar agentes de verificación de diseños en UVM, cubriendo 95 tareas en múltiples dominios funcionales.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2611.25066",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "verificación",
+            "benchmark",
+            "UVM"
+          ],
+          "what_changed": "Implementación de un marco de referencia para evaluar la completitud del flujo de trabajo de verificación.",
+          "why_it_matters": "Ayuda a identificar mejoras en la automatización de procesos de verificación en hardware.",
+          "sector_impact": "Importante para el desarrollo de hardware y la integración de IA en verificación."
+        },
+        {
+          "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+          "summary": "AgentOpt propone una optimización rentable para sistemas de agentes LLM, mejorando la evaluación de configuraciones con recomendaciones pareto.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.17228",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "optimización",
+            "costos",
+            "agentes"
+          ],
+          "what_changed": "Integración de recomendaciones frente a costos y calidad en configuraciones de agentes.",
+          "why_it_matters": "Brinda a los desarrolladores herramientas efectivas para optimizar recursos en implementación de IA.",
+          "sector_impact": "Aumenta la eficiencia operativa en implementación de sistemas de IA en diversas industrias."
+        },
+        {
+          "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+          "summary": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.17067",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "matemáticas",
+            "descubrimiento",
+            "protocolos"
+          ],
+          "what_changed": "Creación de un marco que permite la orquestación de agentes para razonamiento profundo.",
+          "why_it_matters": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
+          "sector_impact": "Impacta la educación y el desarrollo de herramientas automatizadas de análisis matemático."
+        },
+        {
+          "title": "MemCtrl: Do users have control over their agent's memory?",
+          "summary": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.16892",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "memoria",
+            "control",
+            "usuarios"
+          ],
+          "what_changed": "Se estableció un sistema de evaluación que prueba el control de la memoria por parte del usuario.",
+          "why_it_matters": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
+          "sector_impact": "Relevante para la privacidad y la personalización en aplicaciones de IA."
+        },
+        {
+          "title": "Knowledge-Context Protocol for Chemistry",
+          "summary": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.16751",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "química",
+            "protocolos",
+            "verificación"
+          ],
+          "what_changed": "Desarrollo de un protocolo que combina búsqueda, consulta y herramientas de razonamiento.",
+          "why_it_matters": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
+          "sector_impact": "Impacto en el ámbito académico y la investigación científica."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -695,148 +820,6 @@
           "what_changed": "Decisión de no monetizar completamente la música generada por IA.",
           "why_it_matters": "Afecta a creadores y a la monetización de contenidos basados en IA.",
           "sector_impact": "Modifica dinámicas en la industria musical frente a la IA."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "executive_title": "Radar Diario de Innovaciones en IA",
-      "items": [
-        {
-          "title": "CortexCTI: Infraestructura de Conocimiento Nativa para Inteligencia de Amenazas Cibernéticas",
-          "summary": "Propone una infraestructura que mejora la precisión y eficiencia en investigaciones de amenazas cibernéticas mediante agentes específicos.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2608.18613",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "CortexCTI",
-            "inteligencia de amenazas",
-            "agentes"
-          ],
-          "what_changed": "Integración de fuentes heterogéneas de CTI en una base de datos compartida.",
-          "why_it_matters": "Facilita investigaciones más precisas y rápidas en un área crítica como la ciberseguridad.",
-          "sector_impact": "Ciberseguridad"
-        },
-        {
-          "title": "EVA-Reason: Adquisición Adaptativa de Evidencias para Razones de Neuroimagen",
-          "summary": "Un marco que mejora la resolución de preguntas complejas de neuroimagen mediante el aprendizaje adaptativo de evidencia.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.06066",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "EVA-Reason",
-            "neuroimagen",
-            "aprendizaje"
-          ],
-          "what_changed": "Desarrollo de trayectorias de búsqueda de evidencias que mejoran la precisión.",
-          "why_it_matters": "Aumenta la eficacia del diagnóstico en neurociencia potencialmente mejorando tratamientos.",
-          "sector_impact": "Salud"
-        },
-        {
-          "title": "PandaProbe: Agentes que Aprenden de sus Errores",
-          "summary": "Una plataforma que ayuda a los agentes a reflexionar sobre sus acciones y mejorar sus propias reglas operativas.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.05227",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "PandaProbe",
-            "aprendizaje automático",
-            "reflexión"
-          ],
-          "what_changed": "Implementación de un sistema que permite a los agentes aprender de errores previos.",
-          "why_it_matters": "Reducir errores en aplicaciones críticas como la salud y finanzas.",
-          "sector_impact": "Varios sectores"
-        },
-        {
-          "title": "ErosionBench: Evaluación de Decaimiento de Alineación en Sistemas Multi-Agente",
-          "summary": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.11266",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "ErosionBench",
-            "evaluación",
-            "multi-agente"
-          ],
-          "what_changed": "Introducción de un entorno para evaluar la estabilidad de acciones en sistemas multi-agente.",
-          "why_it_matters": "Un banco de pruebas que evalúa el deterioro de la alineación en sistemas de IA multi-agente mediante ataques simulados.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "TraceMetis: Hacia la Comprensibilidad de Agentes",
-          "summary": "Reorganiza trazas de ejecución de agentes en un árbol de objetivos que facilita la comprensión de sus acciones.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.05953",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "TraceMetis",
-            "comprensibilidad",
-            "trazas"
-          ],
-          "what_changed": "Transformación de logs en un formato más útil para el seguimiento y evaluación.",
-          "why_it_matters": "Aumenta la confianza en sistemas de IA al permitir análisis más profundos de su funcionamiento.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "BankerToolBench: Evaluación de Agentes en Flujos de Trabajo de Banca de Inversión",
-          "summary": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2604.11304",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "BankerToolBench",
-            "banca",
-            "evaluación"
-          ],
-          "what_changed": "Modelo de evaluación diseñado específicamente para tareas de alto valor en finanzas.",
-          "why_it_matters": "Benchmark para evaluar el rendimiento de modelos de IA en tareas típicas de banca de inversión.",
-          "sector_impact": "Finanzas"
-        },
-        {
-          "title": "MAAD: Orquestación Multi-Agente con Conocimiento Externo",
-          "summary": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2606.01385",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "MAAD",
-            "arquitectura",
-            "orquestación"
-          ],
-          "what_changed": "Uso de agentes para mejorar la exploración de estilos arquitectónicos alternativos.",
-          "why_it_matters": "Un marco que transforma especificaciones de requisitos en modelos arquitectónicos mediante cuatro agentes especializados.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "USC AIHub: Infraestructura Compartida de IA Generativa para Educación Superior",
-          "summary": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.06141",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "USC AIHub",
-            "educación",
-            "infraestructura"
-          ],
-          "what_changed": "Implementación de un ambiente de IA generativa para soportar diferentes cargas de trabajo académicas.",
-          "why_it_matters": "Servicio que integra múltiples herramientas de IA generativa en un entorno universitario para mejorar el aprendizaje.",
-          "sector_impact": "Educación"
         }
       ]
     }
