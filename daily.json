@@ -1,127 +1,144 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Resumen de avances recientes en herramientas y tecnologías de inteligencia artificial, enfocándose en modelos y frameworks relevantes.",
-  "opening_message": "Aquí se presentan las últimas innovaciones en el campo de la inteligencia artificial que impactan en el desarrollo y la automatización.",
+  "intro_message": "Descubre las últimas novedades en herramientas, modelos y automatización de IA.",
+  "opening_message": "Aquí tienes un resumen de los lanzamientos y actualizaciones más relevantes en el mundo de la inteligencia artificial.",
   "items": [
     {
-      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
-      "summary": "Se presenta una arquitectura JEV que mejora la planificación en agentes que llaman herramientas, aumentando la certeza en tareas simples con menos recursos.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.17231",
+      "title": "Prueba tu Google AI Ultra plan en agentes de codificación elegibles",
+      "summary": "Usa tu plan Google AI Ultra con Gemini 4 en Amp, fx de Vercel, y otros.",
+      "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "planificación",
-        "agentes",
-        "verificación"
+        "Google AI",
+        "Gemini",
+        "plan"
       ],
-      "what_changed": "Introducción de un enfoque más eficiente para la validación de planes en agentes.",
-      "why_it_matters": "Aumenta la eficiencia de los agentes en entornos de baja complejidad, reduciendo el costo computacional.",
-      "sector_impact": "Impacta en la automatización y la implementación de IA en asistentes virtuales."
+      "what_changed": "Lanzamiento de Google AI Ultra para agentes de codificación.",
+      "why_it_matters": "Facilita la integración de herramientas de IA en proyectos de desarrollo.",
+      "sector_impact": "Transforma la forma en que los desarrolladores utilizan IA en el desarrollo de software."
     },
     {
-      "title": "Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents",
-      "summary": "Se introduce un marco que organiza la ejecución de agentes LLM a largo plazo, enfocándose en la gestión de evidencia crítica para respuestas confiables.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2602.07092",
+      "title": "Nuevas actualizaciones al SynthID Detector",
+      "summary": "Actualización del SynthID Detector para verificar credenciales C2PA y lanzamiento de la API Verificar AI.",
+      "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "SynthID",
+        "IA",
+        "verificación"
+      ],
+      "what_changed": "Incorporación de nuevas capacidades de verificación.",
+      "why_it_matters": "Ayuda a potenciar la confianza y la seguridad en contenidos generados por IA.",
+      "sector_impact": "Impacto significativo en la confianza del contenido digital."
+    },
+    {
+      "title": "Gemini en Chrome puede aplicar automáticamente habilidades de IA guardadas",
+      "summary": "Ahora Chrome aplica automáticamente habilidades, permitiendo crear e implementar habilidades con Gemini.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "organización",
-        "evidencia",
-        "agentes"
+        "Gemini",
+        "Chrome",
+        "IA"
       ],
-      "what_changed": "Desarrollo de un controlador que mejora la organización de la ejecución de trabajos complejos.",
-      "why_it_matters": "Contribuye a la efectividad en la labor de investigación y respuesta de LLMs en contextos complejos.",
-      "sector_impact": "Relevante para la automatización en investigación y procesos industriales."
+      "what_changed": "Actualización de Chrome con integración de Gemini.",
+      "why_it_matters": "Facilita el uso de IA en la experiencia del navegador.",
+      "sector_impact": "Acelera la adopción de IA en herramientas de productividad."
     },
     {
-      "title": "DVBench-v1.0: End-to-End Benchmark for Real-World UVM Design Verification Agents",
-      "summary": "Se propone DVBench, un benchmark integral para evaluar agentes de verificación de diseños en UVM, cubriendo 95 tareas en múltiples dominios funcionales.",
+      "title": "Instinct lleva su agente de IA a Google Messages con soporte RCS",
+      "summary": "El asistente de IA se expande a través de una asociación con Google, permitiendo interacciones sin app adicional.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.25066",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "verificación",
-        "benchmark",
-        "UVM"
+        "Instinct",
+        "Google Messages",
+        "RCS"
       ],
-      "what_changed": "Implementación de un marco de referencia para evaluar la completitud del flujo de trabajo de verificación.",
-      "why_it_matters": "Ayuda a identificar mejoras en la automatización de procesos de verificación en hardware.",
-      "sector_impact": "Importante para el desarrollo de hardware y la integración de IA en verificación."
+      "what_changed": "Expansión de funcionalidades del agente de IA a Google Messages.",
+      "why_it_matters": "Aumenta la accesibilidad de interactuar con IA en plataformas comunes.",
+      "sector_impact": "Mejora la interacción de usuarios con asistentes virtuales."
     },
     {
-      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
-      "summary": "AgentOpt propone una optimización rentable para sistemas de agentes LLM, mejorando la evaluación de configuraciones con recomendaciones pareto.",
+      "title": "Muse ahora se integra con Adobe, HubSpot y otras plataformas",
+      "summary": "Muse se conecta a numerosas aplicaciones populares de negocios como Shopify y Slack, ahora incluye Adobe y más.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.17228",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "optimización",
-        "costos",
-        "agentes"
+        "Muse",
+        "integraciones",
+        "Business Apps"
       ],
-      "what_changed": "Integración de recomendaciones frente a costos y calidad en configuraciones de agentes.",
-      "why_it_matters": "Brinda a los desarrolladores herramientas efectivas para optimizar recursos en implementación de IA.",
-      "sector_impact": "Aumenta la eficiencia operativa en implementación de sistemas de IA en diversas industrias."
+      "what_changed": "Nuevas integraciones con plataformas populares.",
+      "why_it_matters": "Facilita a los usuarios la incorporación de IA en sus flujos de trabajo.",
+      "sector_impact": "Impulsa la automatización y eficiencia en entornos empresariales."
     },
     {
-      "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
-      "summary": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.17067",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "matemáticas",
-        "descubrimiento",
-        "protocolos"
-      ],
-      "what_changed": "Creación de un marco que permite la orquestación de agentes para razonamiento profundo.",
-      "why_it_matters": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
-      "sector_impact": "Impacta la educación y el desarrollo de herramientas automatizadas de análisis matemático."
-    },
-    {
-      "title": "MemCtrl: Do users have control over their agent's memory?",
-      "summary": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
+      "title": "Playground se expande a más países e idiomas",
+      "summary": "Google Playground expande su alcance a más de 30 países y 40 idiomas, permitiendo construir juegos sin código.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.16892",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "memoria",
-        "control",
-        "usuarios"
+        "Playground",
+        "desarrollo",
+        "IA"
       ],
-      "what_changed": "Se estableció un sistema de evaluación que prueba el control de la memoria por parte del usuario.",
-      "why_it_matters": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
-      "sector_impact": "Relevante para la privacidad y la personalización en aplicaciones de IA."
+      "what_changed": "Expansión geográfica y lingüística del Playground.",
+      "why_it_matters": "Promueve el acceso a herramientas de IA para más desarrolladores.",
+      "sector_impact": "Fomenta la creatividad y desarrollo en nuevos mercados."
     },
     {
-      "title": "Knowledge-Context Protocol for Chemistry",
-      "summary": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.16751",
+      "title": "Search Live añade nuevas respuestas visuales",
+      "summary": "Google Search Live ahora entrega respuestas visuales para soportar conversaciones por voz.",
+      "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "química",
-        "protocolos",
-        "verificación"
+        "Search Live",
+        "IA",
+        "conversaciones"
       ],
-      "what_changed": "Desarrollo de un protocolo que combina búsqueda, consulta y herramientas de razonamiento.",
-      "why_it_matters": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
-      "sector_impact": "Impacto en el ámbito académico y la investigación científica."
+      "what_changed": "Mejoras en las respuestas visuales de Search Live.",
+      "why_it_matters": "Mejora la experiencia de usuario en interacciones por voz.",
+      "sector_impact": "Impacto en la usabilidad de tecnologías de búsqueda."
+    },
+    {
+      "title": "Actualización sobre el incidente de seguridad de GitHub de mayo de 2026",
+      "summary": "Revisión del incidente de seguridad de GitHub, compartiendo causas y cambios en respuesta.",
+      "category": "tool",
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "GitHub",
+        "seguridad",
+        "incidente"
+      ],
+      "what_changed": "Publicación de los hallazgos y medidas implementadas.",
+      "why_it_matters": "Aumenta la transparencia y confianza en la plataforma.",
+      "sector_impact": "Refuerza la seguridad en entornos de desarrollo de software."
     }
   ]
 }

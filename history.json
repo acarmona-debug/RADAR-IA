@@ -1,6 +1,148 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Prueba tu Google AI Ultra plan en agentes de codificación elegibles",
+          "summary": "Usa tu plan Google AI Ultra con Gemini 4 en Amp, fx de Vercel, y otros.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Google AI",
+            "Gemini",
+            "plan"
+          ],
+          "what_changed": "Lanzamiento de Google AI Ultra para agentes de codificación.",
+          "why_it_matters": "Facilita la integración de herramientas de IA en proyectos de desarrollo.",
+          "sector_impact": "Transforma la forma en que los desarrolladores utilizan IA en el desarrollo de software."
+        },
+        {
+          "title": "Nuevas actualizaciones al SynthID Detector",
+          "summary": "Actualización del SynthID Detector para verificar credenciales C2PA y lanzamiento de la API Verificar AI.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "SynthID",
+            "IA",
+            "verificación"
+          ],
+          "what_changed": "Incorporación de nuevas capacidades de verificación.",
+          "why_it_matters": "Ayuda a potenciar la confianza y la seguridad en contenidos generados por IA.",
+          "sector_impact": "Impacto significativo en la confianza del contenido digital."
+        },
+        {
+          "title": "Gemini en Chrome puede aplicar automáticamente habilidades de IA guardadas",
+          "summary": "Ahora Chrome aplica automáticamente habilidades, permitiendo crear e implementar habilidades con Gemini.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Gemini",
+            "Chrome",
+            "IA"
+          ],
+          "what_changed": "Actualización de Chrome con integración de Gemini.",
+          "why_it_matters": "Facilita el uso de IA en la experiencia del navegador.",
+          "sector_impact": "Acelera la adopción de IA en herramientas de productividad."
+        },
+        {
+          "title": "Instinct lleva su agente de IA a Google Messages con soporte RCS",
+          "summary": "El asistente de IA se expande a través de una asociación con Google, permitiendo interacciones sin app adicional.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Instinct",
+            "Google Messages",
+            "RCS"
+          ],
+          "what_changed": "Expansión de funcionalidades del agente de IA a Google Messages.",
+          "why_it_matters": "Aumenta la accesibilidad de interactuar con IA en plataformas comunes.",
+          "sector_impact": "Mejora la interacción de usuarios con asistentes virtuales."
+        },
+        {
+          "title": "Muse ahora se integra con Adobe, HubSpot y otras plataformas",
+          "summary": "Muse se conecta a numerosas aplicaciones populares de negocios como Shopify y Slack, ahora incluye Adobe y más.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Muse",
+            "integraciones",
+            "Business Apps"
+          ],
+          "what_changed": "Nuevas integraciones con plataformas populares.",
+          "why_it_matters": "Facilita a los usuarios la incorporación de IA en sus flujos de trabajo.",
+          "sector_impact": "Impulsa la automatización y eficiencia en entornos empresariales."
+        },
+        {
+          "title": "Playground se expande a más países e idiomas",
+          "summary": "Google Playground expande su alcance a más de 30 países y 40 idiomas, permitiendo construir juegos sin código.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Playground",
+            "desarrollo",
+            "IA"
+          ],
+          "what_changed": "Expansión geográfica y lingüística del Playground.",
+          "why_it_matters": "Promueve el acceso a herramientas de IA para más desarrolladores.",
+          "sector_impact": "Fomenta la creatividad y desarrollo en nuevos mercados."
+        },
+        {
+          "title": "Search Live añade nuevas respuestas visuales",
+          "summary": "Google Search Live ahora entrega respuestas visuales para soportar conversaciones por voz.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Search Live",
+            "IA",
+            "conversaciones"
+          ],
+          "what_changed": "Mejoras en las respuestas visuales de Search Live.",
+          "why_it_matters": "Mejora la experiencia de usuario en interacciones por voz.",
+          "sector_impact": "Impacto en la usabilidad de tecnologías de búsqueda."
+        },
+        {
+          "title": "Actualización sobre el incidente de seguridad de GitHub de mayo de 2026",
+          "summary": "Revisión del incidente de seguridad de GitHub, compartiendo causas y cambios en respuesta.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "GitHub",
+            "seguridad",
+            "incidente"
+          ],
+          "what_changed": "Publicación de los hallazgos y medidas implementadas.",
+          "why_it_matters": "Aumenta la transparencia y confianza en la plataforma.",
+          "sector_impact": "Refuerza la seguridad en entornos de desarrollo de software."
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -700,126 +842,6 @@
           "what_changed": "Flujo de nuevas metodologías de ingresos.",
           "why_it_matters": "Refleja un cambio en las estrategias de monetización en IA.",
           "sector_impact": "Cambia la forma en que se desarrollan y financian las startups."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "summary": "Actualiza instrucciones y herramientas en medio de la conversación, conservando tu caché de prompts.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Gemini",
-            "API",
-            "Herramientas"
-          ],
-          "what_changed": "Implementación de actualizaciones en medio de conversaciones.",
-          "why_it_matters": "Mejora la interactividad y flexibilidad de los sistemas de IA.",
-          "sector_impact": "Aumenta la efectividad de aplicaciones que utilizan IA conversacional."
-        },
-        {
-          "title": "Dew’s new web browser is an Arc alternative with AI agents",
-          "summary": "Navegador Dew, alternativa a Arc, que incluye agentes de IA, disponible inicialmente en Mac.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Navegador",
-            "Agentes de IA"
-          ],
-          "what_changed": "Lanzamiento de un nuevo navegador con soporte para agentes de IA.",
-          "why_it_matters": "Facilita la integración de IA en el uso cotidiano del navegador.",
-          "sector_impact": "Impulsa la competencia en el desarrollo de navegadores con tecnología de IA."
-        },
-        {
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "summary": "OpenAI decide no abandonar Cursor tras un nuevo acuerdo con SpaceX.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Cursor",
-            "OpenAI"
-          ],
-          "what_changed": "Reversión de la decisión de descontinuar Cursor.",
-          "why_it_matters": "Mantiene la continuidad de una herramienta importante para desarrolladores.",
-          "sector_impact": "Refuerza el ecosistema de desarrollo de IA integrado."
-        },
-        {
-          "title": "How do you build securely when AI is writing more of the code?",
-          "summary": "GitHub explora cómo combinar análisis de seguridad estática con AI, garantizando la seguridad en la construcción de código.",
-          "category": "tool",
-          "source_name": "GitHub AI",
-          "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Seguridad",
-            "Desarrollo"
-          ],
-          "what_changed": "Propuesta de nuevas estrategias de seguridad en el desarrollo con IA.",
-          "why_it_matters": "Asegura que el uso de IA en el desarrollo no comprometa la seguridad.",
-          "sector_impact": "Establece estándares de seguridad más altos en la programación asistida por IA."
-        },
-        {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "summary": "Modelo de IA física diseñado para el edge, optimizando el rendimiento y la funcionalidad.",
-          "category": "model",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Modelo",
-            "IA Física"
-          ],
-          "what_changed": "Introducción de un nuevo modelo de IA física para aplicaciones de edge.",
-          "why_it_matters": "Aumenta la capacidad de procesamiento en ubicaciones cercanas al usuario final.",
-          "sector_impact": "Transforma aplicaciones requeridas para respuesta en tiempo real."
-        },
-        {
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "summary": "Desarrollo de un modelo de visión-lenguaje que integra comprensión 3D.",
-          "category": "model",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/allenai/molmo3",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Modelo",
-            "Visión-Lenguaje"
-          ],
-          "what_changed": "Innovación en la comprensión de modelos de visión-lenguaje.",
-          "why_it_matters": "Facilita el entendimiento de entornos 3D para aplicaciones de IA.",
-          "sector_impact": "Expande el uso de IA en áreas de realidad aumentada y virtual."
-        },
-        {
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "summary": "YouTube dejará de pagar por música generada completamente por IA.",
-          "category": "sector",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "YouTube",
-            "IA",
-            "Música"
-          ],
-          "what_changed": "Decisión de no monetizar completamente la música generada por IA.",
-          "why_it_matters": "Afecta a creadores y a la monetización de contenidos basados en IA.",
-          "sector_impact": "Modifica dinámicas en la industria musical frente a la IA."
         }
       ]
     }
