@@ -1,6 +1,148 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "summary": "Instinct lanza su propia app mientras se ve obligado a salir de WhatsApp, señalando un cambio en la estrategia de agentes de IA.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "AI",
+            "agent",
+            "app"
+          ],
+          "what_changed": "Instinct ahora tiene una app independiente.",
+          "why_it_matters": "Esto refleja la evolución del uso de agentes de IA fuera de plataformas tradicionales.",
+          "sector_impact": "Impulsa la autonomía de los agentes en el mercado."
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Usuarios de Claude destacan la importancia de la seguridad en IA, lo que puede influir en futuras características de producto.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Claude",
+            "AI",
+            "safety"
+          ],
+          "what_changed": "Incremento en la demanda de herramientas de seguridad en IA.",
+          "why_it_matters": "La seguridad es clave para la confianza del usuario en tecnologías de IA.",
+          "sector_impact": "Todo el sector de IA se beneficiará de mejoras en la seguridad."
+        },
+        {
+          "title": "The Open Data Behind Nemotron Models",
+          "summary": "",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Nemotron",
+            "data",
+            "model"
+          ],
+          "what_changed": "Se ha publicado una nueva línea de datos abierta para los modelos Nemotron.",
+          "why_it_matters": "Una mayor accesibilidad a datos puede acelerar el desarrollo de modelos en IA.",
+          "sector_impact": "Fomenta la colaboración abierta en la investigación de IA."
+        },
+        {
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "summary": "Jeff Klingner renuncia a Google en protesta por la aceleración en el desarrollo de IA.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Google",
+            "AI",
+            "ethics"
+          ],
+          "what_changed": "Una notable preocupación ética surge en torno al desarrollo de IA.",
+          "why_it_matters": "La presión sobre el desarrollo responsable es cada vez más crítica.",
+          "sector_impact": "Puede llevar a un debate sobre la regulación y prácticas éticas en el sector."
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Investigadores identifican un nuevo enfoque para combatir ciberataques utilizando videojuegos.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "AI",
+            "cybersecurity",
+            "games"
+          ],
+          "what_changed": "Descubrimiento de una técnica innovadora en la defensa ante ataques.",
+          "why_it_matters": "Las estrategias no convencionales pueden revolucionar la ciberseguridad en el contexto de IA.",
+          "sector_impact": "Aumenta la capacidad de defensa contra amenazas emergentes."
+        },
+        {
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Apple se prepara para una serie de lanzamientos de productos este año, incluyendo artículos relacionados con IA.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "Apple",
+            "smart glasses",
+            "AI"
+          ],
+          "what_changed": "Nuevos productos de Apple incluirán integración avanzada de IA.",
+          "why_it_matters": "Los dispositivos de Apple podrían redefinir la interacción del usuario con tecnologías de IA.",
+          "sector_impact": "Acelera la adopción de IA en tecnología de consumo."
+        },
+        {
+          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+          "summary": "Sunflower presenta una aplicación de correo basada en IA para mejorar la gestión de inbox.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "Sunflower",
+            "email",
+            "AI"
+          ],
+          "what_changed": "Lanzamiento de una app para personalizar la experiencia de email con IA.",
+          "why_it_matters": "Propone mejorar la productividad reduciendo el desorden digital.",
+          "sector_impact": "Impacto en la eficiencia laboral y gestión de tiempo."
+        },
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "summary": "SpaceX construirá una pared de 64 pies para mitigar quejas sobre sus centros de datos.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "SpaceX",
+            "data",
+            "centers"
+          ],
+          "what_changed": "Cambio en la estrategia de infraestructura para abordar quejas.",
+          "why_it_matters": "SpaceX construirá una pared de 64 pies para mitigar quejas sobre sus centros de datos.",
+          "sector_impact": "Refuerza la importancia de la gestión de infraestructura en entornos de IA."
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -734,114 +876,6 @@
           "what_changed": "Implementa un sistema de memoria que mejora el acceso y la recuperación de información.",
           "why_it_matters": "Permite que los agentes LLM manejen interacciones más largas de manera más efectiva.",
           "sector_impact": "Impulsará la capacidad de los agentes para mantener contextos en conversaciones complejas."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "3 Gemini holiday trends — and prompts to try",
-          "summary": "Descubre las tendencias de Gemini para las compras navideñas de 2026, planes de viaje y cambios en la cocina, con sugerencias de uso.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Gemini",
-            "tendencias",
-            "Navidad"
-          ],
-          "what_changed": "Nuevas tendencias y sugerencias de uso para Gemini.",
-          "why_it_matters": "Ayuda a los usuarios a prepararse para las festividades con herramientas de IA.",
-          "sector_impact": "Impacto significativo en el comercio minorista y el marketing."
-        },
-        {
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "summary": "Ambas compañías discuten vulnerabilidades en criptografía que han alarmado a agencias de seguridad.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "OpenAI",
-            "Anthropic",
-            "criptografía",
-            "vulnerabilidades"
-          ],
-          "what_changed": "Declaraciones sobre vulnerabilidades recientes.",
-          "why_it_matters": "Aborda preocupaciones de seguridad críticas en IA.",
-          "sector_impact": "Relevante para el sector de ciberseguridad."
-        },
-        {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "summary": "Se reporta que los ingresos de OpenAI se mantienen en torno a $50B, con problemas de facturación en nuevos modelos.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "OpenAI",
-            "ingresos",
-            "modelos"
-          ],
-          "what_changed": "Informes de ingresos anuales estancados.",
-          "why_it_matters": "Muestra la estabilidad financiera de OpenAI en el contexto de la IA.",
-          "sector_impact": "Influencia en el mercado de IA y desarrollo de modelos."
-        },
-        {
-          "title": "Google’s latest AI updates from November 2026",
-          "summary": "Actualizaciones sobre las nuevas capacidades y herramientas de IA de Google.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Google",
-            "actualizaciones",
-            "IA"
-          ],
-          "what_changed": "Nuevas herramientas y capacidades han sido anunciadas.",
-          "why_it_matters": "Mantiene a los desarrolladores al tanto de las últimas capacidades de Google.",
-          "sector_impact": "Impulsa el desarrollo en el ecosistema de IA."
-        },
-        {
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "summary": "Se destaca la dificultad de obtener y pagar por la potencia de computación necesaria para el crecimiento de IA.",
-          "category": "framework",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "IA",
-            "potencia de computación"
-          ],
-          "what_changed": "Identificación de un obstáculo clave en el desarrollo de IA.",
-          "why_it_matters": "Entender este problema es crucial para el avance de IA.",
-          "sector_impact": "Impacto en la inversión y planeación estratégica en IA."
-        },
-        {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "summary": "Startups que integran anuncios de Google en plataformas de codificación de IA para atraer usuarios.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "startups",
-            "publicidad",
-            "IA"
-          ],
-          "what_changed": "Flujo de nuevas metodologías de ingresos.",
-          "why_it_matters": "Refleja un cambio en las estrategias de monetización en IA.",
-          "sector_impact": "Cambia la forma en que se desarrollan y financian las startups."
         }
       ]
     }
