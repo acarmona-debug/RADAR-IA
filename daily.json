@@ -1,125 +1,144 @@
 {
   "date": "2026-12-16",
-  "executive_title": "Radar Diario de IA",
-  "intro_message": "Estas son las últimas novedades en herramientas, modelos y características de IA que impactan el sector.",
-  "opening_message": "Mantente al tanto de las innovaciones que están transformando el paisaje de la inteligencia artificial.",
+  "executive_title": "Radar Diario de IA - Innovaciones y Avances",
+  "intro_message": "Explora las últimas herramientas y modelos de IA que están revolucionando el campo.",
+  "opening_message": "Este resumen destaca los desarrollos más recientes en tecnología de IA, con un enfoque en herramientas, modelos y marcos relevantes.",
   "items": [
     {
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent entra en vista previa experimental para AI Ultra, facilitando la creación de videos a partir de ideas en un solo espacio de trabajo.",
+      "title": "Marketing-Bench: Evaluando Capacidades de Marketing de Modelos y Agentes",
+      "summary": "Una nueva herramienta, Marketing-Bench, permite evaluar modelos de IA en aplicaciones de marketing, introduciendo una evaluación verificada de tareas generativas y discriminativas.",
       "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "relevance_score": 11,
-      "status": "new",
-      "tags": [
-        "Google Flow",
-        "AI Ultra",
-        "creatividad"
-      ],
-      "what_changed": "Introducción de un nuevo agente creativo en Google Flow.",
-      "why_it_matters": "Facilita la producción de contenido visual, optimizando el proceso creativo.",
-      "sector_impact": "Mejora en la eficiencia de creación de contenido multimedia."
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Gemini 4 y Google Antigravity están acelerando el descubrimiento en física cuántica y biología de proteínas.",
-      "category": "model",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2611.32012",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "Gemini 4",
-        "investigación científica",
-        "aceleración"
+        "marketing",
+        "benchmark",
+        "evaluación"
       ],
-      "what_changed": "Mejoras en la capacidad de descubrimiento científico.",
-      "why_it_matters": "Acelera la investigación, impactando áreas críticas de la ciencia.",
-      "sector_impact": "Avance significativo en la investigación científica."
+      "what_changed": "Presenta un conjunto de evaluación para medir capacidades de marketing con modelos de IA.",
+      "why_it_matters": "Ofrece un marco objetivo para evaluar y mejorar el rendimiento de modelos de marketing en el mundo real.",
+      "sector_impact": "Elevado; crucial para mejorar las estrategias de marketing impulsadas por IA."
     },
     {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude permite que los usuarios describan widgets y los cree en dispositivos móviles.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "title": "AdaExplore: Generación de Kernels Eficiente a Través de Adaptación Basada en Fallos",
+      "summary": "AdaExplore mejora la generación de código kernel mediante un enfoque de adaptación impulsada por la retroalimentación de ejecución y búsqueda de diversidad.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2604.16625",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "auto-mejora",
+        "kernels",
+        "adaptación"
+      ],
+      "what_changed": "Introduce un marco que permite la adaptación de código en tiempo real.",
+      "why_it_matters": "Maximiza la eficiencia en la generación de kernels al aprender de los errores previos.",
+      "sector_impact": "Moderado a alto; relevante para el desarrollo de software y computación de alto rendimiento."
+    },
+    {
+      "title": "FoamRSI: Evolución Dual para Simulación de CFD",
+      "summary": "FoamRSI permite la auto-mejora en simulaciones de dinámica de fluidos, optimizando la generación de tareas en un marco recursivo.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.23954",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "Claude",
-        "widgets",
-        "móviles"
+        "CFD",
+        "simulación",
+        "auto-mejora"
       ],
-      "what_changed": "Introducción de una funcionalidad de creación de widgets.",
-      "why_it_matters": "Facilita personalización y funcionalidad en dispositivos móviles.",
-      "sector_impact": "Mejora en la experiencia del usuario en aplicaciones móviles."
+      "what_changed": "Introduce técnicas de auto-mejora para facilitar tareas complejas en dinámica de fluidos.",
+      "why_it_matters": "Reduce la necesidad de intervención manual y mejora la precisión en simulaciones complejas.",
+      "sector_impact": "Alto; esencial para la ingeniería y la investigación científica."
     },
     {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "summary": "Copilot Fusion utiliza un 41% menos de energía que otros competidores en tareas de codificación.",
+      "title": "Scraping with Jev: Extracción Híbrida de Datos Web",
+      "summary": "Una nueva metodología para mejorar la extracción de datos web usando un modelo de decisiones estructuradas que optimiza el rendimiento.",
       "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "relevance_score": 10,
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.23053",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "GitHub",
-        "Copilot Fusion",
-        "eficiencia energética"
+        "scraping",
+        "extracción de datos",
+        "optimización"
       ],
-      "what_changed": "Análisis de energía utilizada por Copilot Fusion.",
-      "why_it_matters": "Reducción en el consumo energético mejora sostenibilidad.",
-      "sector_impact": "Impacto positivo en prácticas de desarrollo sostenible."
+      "what_changed": "Proporciona un enfoque híbrido que combina modelos determinístas con LLMs para una extracción de datos más eficiente.",
+      "why_it_matters": "Disminuye costos y mejora la precisión en los datos extraídos.",
+      "sector_impact": "Moderado; significativo para marketing, investigación y análisis de datos."
     },
     {
-      "title": "Google's new AI tools for automated video editing",
-      "summary": "Herramientas de IA de Google automatizan el proceso de edición de video, mejorando la eficiencia.",
+      "title": "DataAmbigBench: Evaluando el Razonamiento Conciente de Ambigüedad en Análisis de Datos",
+      "summary": "DataAmbigBench es un nuevo banco de pruebas que permite evaluar modelos de IA en su capacidad de manejar consultas ambiguas en análisis de datos.",
       "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/tools/video-editing-ai/",
-      "relevance_score": 9,
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.24662",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "automatización",
-        "edición de video"
+        "análisis de datos",
+        "benchmark",
+        "razonamiento"
       ],
-      "what_changed": "Introducción de herramientas para edición automatizada.",
-      "why_it_matters": "Optimiza la producción de contenido visual.",
-      "sector_impact": "Revoluciona el sector de la producción de medios."
+      "what_changed": "Introduce métricas para medir la precisión de los modelos en condiciones ambiguas.",
+      "why_it_matters": "Ayuda a los desarrolladores a construir soluciones más robustas para el análisis de datos del mundo real.",
+      "sector_impact": "Alto; crítico para la ciencia de datos y la toma de decisiones informadas."
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model",
-      "summary": "Modelo de predicción de lenguaje tabular de NVIDIA trae aprendizaje en contexto a LLMs.",
-      "category": "model",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "relevance_score": 4,
-      "status": "new",
-      "tags": [
-        "NVIDIA",
-        "modelos de lenguaje",
-        "aprendizaje en contexto"
-      ],
-      "what_changed": "Desarrollo de un nuevo modelo de lenguaje para aprendizaje tabular.",
-      "why_it_matters": "Aumenta la eficacia en la integración de datos tabulares.",
-      "sector_impact": "Mejora en el procesamiento de datos estructurados."
-    },
-    {
-      "title": "GitHub Copilot ahora permite auditar procesos de codificación",
-      "summary": "Nueva funcionalidad de auditoría en GitHub Copilot mejora la calidad del código.",
+      "title": "PhysAgentGym: Evaluadores de Leyes Físicas para Entrenamiento de Agentes de Razonamiento de Código",
+      "summary": "PhysAgentGym propone un entorno para entrenar agentes de IA en simulaciones físicas, utilizando leyes físicas como verificación automática.",
       "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/audit-features/",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.23406",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "auditoría",
-        "calidad de código"
+        "simulación",
+        "entrenamiento",
+        "física"
       ],
-      "what_changed": "Integración de capacidades de auditoría en la plataforma.",
-      "why_it_matters": "Asegura estándares de calidad en software.",
-      "sector_impact": "Impacto en la garantía de calidad en desarrollo de software."
+      "what_changed": "Utiliza verificadores basados en principios físicos para garantizar la correcta ejecución de trayectorias.",
+      "why_it_matters": "Reduce la dependencia de anotaciones humanas en el entrenamiento de modelos de razonamiento de código.",
+      "sector_impact": "Moderado; útil para la educación y aplicaciones en ingeniería."
+    },
+    {
+      "title": "Code2World: Generación de Código Visual para Modelos de Mundo Interactivo",
+      "summary": "Code2World es un innovador modelo que mejora la predicción de interfaces de usuario a través de la generación de código renderizable.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2602.09856",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "interacción de usuario",
+        "generación de código",
+        "AI"
+      ],
+      "what_changed": "Facilita una predicción más precisa del estado UI mediante la generación de código basado en contexto visual.",
+      "why_it_matters": "Code2World es un innovador modelo que mejora la predicción de interfaces de usuario a través de la generación de código renderizable.",
+      "sector_impact": "Alto; relevante para el desarrollo de aplicaciones y diseño de interfaces."
+    },
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework for Auditable Mechanical Design",
+      "summary": "Propuesta de un nuevo marco que permite la auditoría en el diseño mecánico a través de agentes de IA con verificación de bucles cerrados.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.22966",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "diseño mecánico",
+        "auditoría",
+        "verificación"
+      ],
+      "what_changed": "Introduce mecanismos de auditoría y verificación automáticos para el diseño mecánico.",
+      "why_it_matters": "Propuesta de un nuevo marco que permite la auditoría en el diseño mecánico a través de agentes de IA con verificación de bucles cerrados.",
+      "sector_impact": "Moderado; esencial en ingenierías y desarrollo de productos."
     }
   ]
 }
