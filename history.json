@@ -1,6 +1,129 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "A more helpful creative agent in Google Flow",
+          "summary": "Google Flow agent entra en vista previa experimental para AI Ultra, facilitando la creación de videos a partir de ideas en un solo espacio de trabajo.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "relevance_score": 11,
+          "status": "new",
+          "tags": [
+            "Google Flow",
+            "AI Ultra",
+            "creatividad"
+          ],
+          "what_changed": "Introducción de un nuevo agente creativo en Google Flow.",
+          "why_it_matters": "Facilita la producción de contenido visual, optimizando el proceso creativo.",
+          "sector_impact": "Mejora en la eficiencia de creación de contenido multimedia."
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "summary": "Gemini 4 y Google Antigravity están acelerando el descubrimiento en física cuántica y biología de proteínas.",
+          "category": "model",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Gemini 4",
+            "investigación científica",
+            "aceleración"
+          ],
+          "what_changed": "Mejoras en la capacidad de descubrimiento científico.",
+          "why_it_matters": "Acelera la investigación, impactando áreas críticas de la ciencia.",
+          "sector_impact": "Avance significativo en la investigación científica."
+        },
+        {
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "summary": "Claude permite que los usuarios describan widgets y los cree en dispositivos móviles.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Claude",
+            "widgets",
+            "móviles"
+          ],
+          "what_changed": "Introducción de una funcionalidad de creación de widgets.",
+          "why_it_matters": "Facilita personalización y funcionalidad en dispositivos móviles.",
+          "sector_impact": "Mejora en la experiencia del usuario en aplicaciones móviles."
+        },
+        {
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "summary": "Copilot Fusion utiliza un 41% menos de energía que otros competidores en tareas de codificación.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "relevance_score": 10,
+          "status": "new",
+          "tags": [
+            "GitHub",
+            "Copilot Fusion",
+            "eficiencia energética"
+          ],
+          "what_changed": "Análisis de energía utilizada por Copilot Fusion.",
+          "why_it_matters": "Reducción en el consumo energético mejora sostenibilidad.",
+          "sector_impact": "Impacto positivo en prácticas de desarrollo sostenible."
+        },
+        {
+          "title": "Google's new AI tools for automated video editing",
+          "summary": "Herramientas de IA de Google automatizan el proceso de edición de video, mejorando la eficiencia.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/tools/video-editing-ai/",
+          "relevance_score": 9,
+          "status": "new",
+          "tags": [
+            "automatización",
+            "edición de video"
+          ],
+          "what_changed": "Introducción de herramientas para edición automatizada.",
+          "why_it_matters": "Optimiza la producción de contenido visual.",
+          "sector_impact": "Revoluciona el sector de la producción de medios."
+        },
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model",
+          "summary": "Modelo de predicción de lenguaje tabular de NVIDIA trae aprendizaje en contexto a LLMs.",
+          "category": "model",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "NVIDIA",
+            "modelos de lenguaje",
+            "aprendizaje en contexto"
+          ],
+          "what_changed": "Desarrollo de un nuevo modelo de lenguaje para aprendizaje tabular.",
+          "why_it_matters": "Aumenta la eficacia en la integración de datos tabulares.",
+          "sector_impact": "Mejora en el procesamiento de datos estructurados."
+        },
+        {
+          "title": "GitHub Copilot ahora permite auditar procesos de codificación",
+          "summary": "Nueva funcionalidad de auditoría en GitHub Copilot mejora la calidad del código.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/audit-features/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "auditoría",
+            "calidad de código"
+          ],
+          "what_changed": "Integración de capacidades de auditoría en la plataforma.",
+          "why_it_matters": "Asegura estándares de calidad en software.",
+          "sector_impact": "Impacto en la garantía de calidad en desarrollo de software."
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -684,148 +807,6 @@
           "what_changed": "Revelación de riesgos inherentes a la automatización en negociación.",
           "why_it_matters": "Estudio sobre la negociación automatizada mediante agentes LLM en mercados de consumidores.",
           "sector_impact": "Importante para el comercio electrónico y las aplicaciones de negociación."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "summary": "Copilot Fusion elige los modelos y el flujo de trabajo para cada tarea de codificación, clasificándose primero en el índice de agentes de codificación.",
-          "category": "tool",
-          "source_name": "GitHub AI",
-          "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "coding",
-            "agent",
-            "efficiency"
-          ],
-          "what_changed": "Introducción de un agente de codificación más eficiente.",
-          "why_it_matters": "Reduce costos y mejora la eficiencia en las tareas de programación.",
-          "sector_impact": "Desarrollo de software"
-        },
-        {
-          "title": "Bites raises $6 million to disrupt food ordering",
-          "summary": "Bites conecta directamente a consumidores y restaurantes mediante AI, buscando eliminar intermediarios.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "food delivery",
-            "AI",
-            "startup"
-          ],
-          "what_changed": "Nuevos métodos de pedido a través de AI.",
-          "why_it_matters": "Transforma el mercado de pedidos de comida en línea.",
-          "sector_impact": "Comercio electrónico"
-        },
-        {
-          "title": "Secure your repository in two minutes with gh secure",
-          "summary": "gh secure es una extensión que activa las configuraciones de seguridad básicas de un repositorio en una sola pasada.",
-          "category": "tool",
-          "source_name": "GitHub AI",
-          "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "security",
-            "GitHub",
-            "repository"
-          ],
-          "what_changed": "Facilidad de aseguramiento de repositorios.",
-          "why_it_matters": "Mejora la seguridad de proyectos de código abierto.",
-          "sector_impact": "Desarrollo de software"
-        },
-        {
-          "title": "Nori launches an AI agent to help families manage their everyday lives",
-          "summary": "SuperNori planifica comidas, ordena víveres y organiza documentos familiares utilizando un agente AI.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "AI",
-            "family",
-            "lifestyle"
-          ],
-          "what_changed": "Nuevo agente AI para asistencia familiar.",
-          "why_it_matters": "Facilita la gestión del hogar mediante tecnología.",
-          "sector_impact": "Bienestar"
-        },
-        {
-          "title": "Inco AI wants to speed up AI inference using AI agents",
-          "summary": "Inco utiliza agentes AI para acelerar la ejecución de otros sistemas de AI.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "AI",
-            "efficiency",
-            "technology"
-          ],
-          "what_changed": "Optimización de la ejecución de AI.",
-          "why_it_matters": "Reduce costos y mejora el rendimiento de sistemas AI.",
-          "sector_impact": "Tecnología"
-        },
-        {
-          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-          "summary": "Concept busca mejorar la integración de agentes AI en entornos de trabajo.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "AI",
-            "workplace",
-            "integration"
-          ],
-          "what_changed": "Iniciativa para mejorar la colaboración entre humanos y AI.",
-          "why_it_matters": "Aumenta la productividad y eficiencia en el trabajo.",
-          "sector_impact": "Recursos Humanos"
-        },
-        {
-          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-          "summary": "Un curso intensivo de evaluación de AI con Google y Kaggle ya está disponible.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "AI",
-            "training",
-            "Kaggle"
-          ],
-          "what_changed": "Nueva oferta educativa en AI.",
-          "why_it_matters": "Un curso intensivo de evaluación de AI con Google y Kaggle ya está disponible.",
-          "sector_impact": "Educación"
-        },
-        {
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
-          "summary": "Una asociación que introduce entregas automatizadas mediante agentes AI.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "delivery",
-            "automation",
-            "AI"
-          ],
-          "what_changed": "Automatización en la entrega de alimentos.",
-          "why_it_matters": "Mejora la eficiencia y velocidad en el servicio.",
-          "sector_impact": "Logística"
         }
       ]
     }
