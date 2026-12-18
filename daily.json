@@ -1,144 +1,120 @@
 {
-  "date": "2026-12-16",
-  "executive_title": "Radar Diario de IA - Innovaciones y Avances",
-  "intro_message": "Explora las últimas herramientas y modelos de IA que están revolucionando el campo.",
-  "opening_message": "Este resumen destaca los desarrollos más recientes en tecnología de IA, con un enfoque en herramientas, modelos y marcos relevantes.",
+  "date": "2026-12-18",
+  "executive_title": "Radar Diario de IA - Actualizaciones y Desarrollos",
+  "intro_message": "Bienvenido al radar diario de IA, donde te presentamos las últimas innovaciones y herramientas del sector. Aquí encontrarás lo más relevante para desarrolladores y entusiastas de la inteligencia artificial.",
+  "opening_message": "A continuación, destacamos las herramientas y frameworks más interesantes que están marcando la pauta en el ámbito de la IA. Explora las novedades que pueden revolucionar tu trabajo y procesos.",
   "items": [
     {
-      "title": "Marketing-Bench: Evaluando Capacidades de Marketing de Modelos y Agentes",
-      "summary": "Una nueva herramienta, Marketing-Bench, permite evaluar modelos de IA en aplicaciones de marketing, introduciendo una evaluación verificada de tareas generativas y discriminativas.",
-      "category": "tool",
+      "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+      "summary": "Introducción de Tool Primitives que permite una comunicación más natural entre herramientas y modelos de lenguaje, mejorando la eficiencia y reducción de costos API.",
+      "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2611.32012",
+      "source_url": "https://arxiv.org/abs/2609.01736",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "marketing",
-        "benchmark",
-        "evaluación"
+        "tool",
+        "automation"
       ],
-      "what_changed": "Presenta un conjunto de evaluación para medir capacidades de marketing con modelos de IA.",
-      "why_it_matters": "Ofrece un marco objetivo para evaluar y mejorar el rendimiento de modelos de marketing en el mundo real.",
-      "sector_impact": "Elevado; crucial para mejorar las estrategias de marketing impulsadas por IA."
+      "what_changed": "Se propone una arquitectura que mejora la invocación de herramientas mediante lenguaje natural.",
+      "why_it_matters": "Facilita la integración de diversas herramientas, haciendo el proceso más intuitivo y eficiente.",
+      "sector_impact": "Transforma el uso de modelos de lenguaje en aplicaciones del mundo real."
     },
     {
-      "title": "AdaExplore: Generación de Kernels Eficiente a Través de Adaptación Basada en Fallos",
-      "summary": "AdaExplore mejora la generación de código kernel mediante un enfoque de adaptación impulsada por la retroalimentación de ejecución y búsqueda de diversidad.",
+      "title": "Project Alicization Technical Report: Building ALICE",
+      "summary": "ALICE es un compañero de IA modulable que gestiona la interacción de voz de manera efectiva y ha alcanzado puntuaciones altas en pruebas de diálogo en vivo.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.28911",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "voice agent",
+        "automation"
+      ],
+      "what_changed": "Implementación de un runtime de voz que permite una interacción más natural y efectiva.",
+      "why_it_matters": "Mejora significativamente la experiencia del usuario en interacciones con agentes de voz.",
+      "sector_impact": "Aumenta la eficacia en aplicaciones de voz en diversas industrias."
+    },
+    {
+      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+      "summary": "PRISM-DS permite alinear las elecciones de modelado con características específicas de datos, mejorando la extracción de habilidades relevantes para la ciencia de datos.",
       "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2604.16625",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "auto-mejora",
-        "kernels",
-        "adaptación"
-      ],
-      "what_changed": "Introduce un marco que permite la adaptación de código en tiempo real.",
-      "why_it_matters": "Maximiza la eficiencia en la generación de kernels al aprender de los errores previos.",
-      "sector_impact": "Moderado a alto; relevante para el desarrollo de software y computación de alto rendimiento."
-    },
-    {
-      "title": "FoamRSI: Evolución Dual para Simulación de CFD",
-      "summary": "FoamRSI permite la auto-mejora en simulaciones de dinámica de fluidos, optimizando la generación de tareas en un marco recursivo.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.23954",
+      "source_url": "https://arxiv.org/abs/2612.27692",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "CFD",
-        "simulación",
-        "auto-mejora"
+        "data science",
+        "tool"
       ],
-      "what_changed": "Introduce técnicas de auto-mejora para facilitar tareas complejas en dinámica de fluidos.",
-      "why_it_matters": "Reduce la necesidad de intervención manual y mejora la precisión en simulaciones complejas.",
-      "sector_impact": "Alto; esencial para la ingeniería y la investigación científica."
+      "what_changed": "Cierre del bucle entre perfilado y recuperación de habilidades en el flujo de trabajo.",
+      "why_it_matters": "Optimiza la eficiencia en la ingeniería de datos y mejora los resultados de los modelos.",
+      "sector_impact": "Revoluciona los procesos de ciencia de datos mediante una mayor precisión y eficiencia."
     },
     {
-      "title": "Scraping with Jev: Extracción Híbrida de Datos Web",
-      "summary": "Una nueva metodología para mejorar la extracción de datos web usando un modelo de decisiones estructuradas que optimiza el rendimiento.",
+      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+      "summary": "SWELSP integra el Protocolo de Servidor de Lenguaje a los flujos de trabajo existentes de los agentes, optimizando la navegación y reduciendo costos de API.",
       "category": "tool",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.23053",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "scraping",
-        "extracción de datos",
-        "optimización"
-      ],
-      "what_changed": "Proporciona un enfoque híbrido que combina modelos determinístas con LLMs para una extracción de datos más eficiente.",
-      "why_it_matters": "Disminuye costos y mejora la precisión en los datos extraídos.",
-      "sector_impact": "Moderado; significativo para marketing, investigación y análisis de datos."
-    },
-    {
-      "title": "DataAmbigBench: Evaluando el Razonamiento Conciente de Ambigüedad en Análisis de Datos",
-      "summary": "DataAmbigBench es un nuevo banco de pruebas que permite evaluar modelos de IA en su capacidad de manejar consultas ambiguas en análisis de datos.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.24662",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "análisis de datos",
-        "benchmark",
-        "razonamiento"
-      ],
-      "what_changed": "Introduce métricas para medir la precisión de los modelos en condiciones ambiguas.",
-      "why_it_matters": "Ayuda a los desarrolladores a construir soluciones más robustas para el análisis de datos del mundo real.",
-      "sector_impact": "Alto; crítico para la ciencia de datos y la toma de decisiones informadas."
-    },
-    {
-      "title": "PhysAgentGym: Evaluadores de Leyes Físicas para Entrenamiento de Agentes de Razonamiento de Código",
-      "summary": "PhysAgentGym propone un entorno para entrenar agentes de IA en simulaciones físicas, utilizando leyes físicas como verificación automática.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.23406",
+      "source_url": "https://arxiv.org/abs/2612.29124",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "simulación",
-        "entrenamiento",
-        "física"
+        "coding",
+        "navigation"
       ],
-      "what_changed": "Utiliza verificadores basados en principios físicos para garantizar la correcta ejecución de trayectorias.",
-      "why_it_matters": "Reduce la dependencia de anotaciones humanas en el entrenamiento de modelos de razonamiento de código.",
-      "sector_impact": "Moderado; útil para la educación y aplicaciones en ingeniería."
+      "what_changed": "Se presenta una interfaz de navegación indexada por símbolos para mejorar la exploración de código.",
+      "why_it_matters": "Aumenta la eficiencia en la codificación y reduce los costos operativos.",
+      "sector_impact": "Impacta en el desarrollo de software al optimizar la búsqueda y recuperación de información."
     },
     {
-      "title": "Code2World: Generación de Código Visual para Modelos de Mundo Interactivo",
-      "summary": "Code2World es un innovador modelo que mejora la predicción de interfaces de usuario a través de la generación de código renderizable.",
-      "category": "model",
+      "title": "Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents",
+      "summary": "AHA propone un método de investigación automática para descubrir vulnerabilidades en agentes de producción mediante un enfoque de red de conceptos de vulnerabilidad.",
+      "category": "tool",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2602.09856",
+      "source_url": "https://arxiv.org/abs/2607.11698",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "interacción de usuario",
-        "generación de código",
-        "AI"
+        "security",
+        "automation"
       ],
-      "what_changed": "Facilita una predicción más precisa del estado UI mediante la generación de código basado en contexto visual.",
-      "why_it_matters": "Code2World es un innovador modelo que mejora la predicción de interfaces de usuario a través de la generación de código renderizable.",
-      "sector_impact": "Alto; relevante para el desarrollo de aplicaciones y diseño de interfaces."
+      "what_changed": "Introducción de un loop de autoresearch que registra conceptos de vulnerabilidad.",
+      "why_it_matters": "Mejora la seguridad y robustez de los modelos en producción.",
+      "sector_impact": "Aumenta la confiabilidad en la implementación de IA en entornos críticos."
     },
     {
-      "title": "An Evidence-Constrained Multi-Agent Framework for Auditable Mechanical Design",
-      "summary": "Propuesta de un nuevo marco que permite la auditoría en el diseño mecánico a través de agentes de IA con verificación de bucles cerrados.",
-      "category": "framework",
+      "title": "Long-Horizon Analog Design Bench",
+      "summary": "Se introduce un benchmark para evaluar agentes en diseño de circuitos analógicos, mejorando la medición de resultados en tareas extendidas.",
+      "category": "sector",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.22966",
-      "relevance_score": 6,
+      "source_url": "https://arxiv.org/abs/2609.33356",
+      "relevance_score": 5,
       "status": "new",
       "tags": [
-        "diseño mecánico",
-        "auditoría",
-        "verificación"
+        "engineering",
+        "benchmarking"
       ],
-      "what_changed": "Introduce mecanismos de auditoría y verificación automáticos para el diseño mecánico.",
-      "why_it_matters": "Propuesta de un nuevo marco que permite la auditoría en el diseño mecánico a través de agentes de IA con verificación de bucles cerrados.",
-      "sector_impact": "Moderado; esencial en ingenierías y desarrollo de productos."
+      "what_changed": "Se lanzan 50 tareas de diseño analógico a nivel de transistor para evaluar el rendimiento.",
+      "why_it_matters": "Permite una evaluación más precisa de los agentes en tareas prolongadas y complejas.",
+      "sector_impact": "Ayuda a optimizar el diseño de circuitos en la industria electrónica."
+    },
+    {
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "summary": "Examina si los sistemas multi-agente superan a los sistemas de un solo agente, encontrando que a menudo el sistema de un solo agente es más eficaz.",
+      "category": "sector",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.28759",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "ai systems",
+        "development"
+      ],
+      "what_changed": "Se concluye que los sistemas optimizados de un solo agente a menudo son superiores.",
+      "why_it_matters": "Aporta claridad sobre la estrategia óptima en la arquitectura de agentes.",
+      "sector_impact": "Afecta la forma en que se diseñan y implementan sistemas de IA en diversas aplicaciones."
     }
   ]
 }

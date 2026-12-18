@@ -1,6 +1,124 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "executive_title": "Radar Diario de IA - Actualizaciones y Desarrollos",
+      "items": [
+        {
+          "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+          "summary": "Introducción de Tool Primitives que permite una comunicación más natural entre herramientas y modelos de lenguaje, mejorando la eficiencia y reducción de costos API.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2609.01736",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "tool",
+            "automation"
+          ],
+          "what_changed": "Se propone una arquitectura que mejora la invocación de herramientas mediante lenguaje natural.",
+          "why_it_matters": "Facilita la integración de diversas herramientas, haciendo el proceso más intuitivo y eficiente.",
+          "sector_impact": "Transforma el uso de modelos de lenguaje en aplicaciones del mundo real."
+        },
+        {
+          "title": "Project Alicization Technical Report: Building ALICE",
+          "summary": "ALICE es un compañero de IA modulable que gestiona la interacción de voz de manera efectiva y ha alcanzado puntuaciones altas en pruebas de diálogo en vivo.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.28911",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "voice agent",
+            "automation"
+          ],
+          "what_changed": "Implementación de un runtime de voz que permite una interacción más natural y efectiva.",
+          "why_it_matters": "Mejora significativamente la experiencia del usuario en interacciones con agentes de voz.",
+          "sector_impact": "Aumenta la eficacia en aplicaciones de voz en diversas industrias."
+        },
+        {
+          "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+          "summary": "PRISM-DS permite alinear las elecciones de modelado con características específicas de datos, mejorando la extracción de habilidades relevantes para la ciencia de datos.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.27692",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "data science",
+            "tool"
+          ],
+          "what_changed": "Cierre del bucle entre perfilado y recuperación de habilidades en el flujo de trabajo.",
+          "why_it_matters": "Optimiza la eficiencia en la ingeniería de datos y mejora los resultados de los modelos.",
+          "sector_impact": "Revoluciona los procesos de ciencia de datos mediante una mayor precisión y eficiencia."
+        },
+        {
+          "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+          "summary": "SWELSP integra el Protocolo de Servidor de Lenguaje a los flujos de trabajo existentes de los agentes, optimizando la navegación y reduciendo costos de API.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.29124",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "coding",
+            "navigation"
+          ],
+          "what_changed": "Se presenta una interfaz de navegación indexada por símbolos para mejorar la exploración de código.",
+          "why_it_matters": "Aumenta la eficiencia en la codificación y reduce los costos operativos.",
+          "sector_impact": "Impacta en el desarrollo de software al optimizar la búsqueda y recuperación de información."
+        },
+        {
+          "title": "Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents",
+          "summary": "AHA propone un método de investigación automática para descubrir vulnerabilidades en agentes de producción mediante un enfoque de red de conceptos de vulnerabilidad.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2607.11698",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "security",
+            "automation"
+          ],
+          "what_changed": "Introducción de un loop de autoresearch que registra conceptos de vulnerabilidad.",
+          "why_it_matters": "Mejora la seguridad y robustez de los modelos en producción.",
+          "sector_impact": "Aumenta la confiabilidad en la implementación de IA en entornos críticos."
+        },
+        {
+          "title": "Long-Horizon Analog Design Bench",
+          "summary": "Se introduce un benchmark para evaluar agentes en diseño de circuitos analógicos, mejorando la medición de resultados en tareas extendidas.",
+          "category": "sector",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2609.33356",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "engineering",
+            "benchmarking"
+          ],
+          "what_changed": "Se lanzan 50 tareas de diseño analógico a nivel de transistor para evaluar el rendimiento.",
+          "why_it_matters": "Permite una evaluación más precisa de los agentes en tareas prolongadas y complejas.",
+          "sector_impact": "Ayuda a optimizar el diseño de circuitos en la industria electrónica."
+        },
+        {
+          "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+          "summary": "Examina si los sistemas multi-agente superan a los sistemas de un solo agente, encontrando que a menudo el sistema de un solo agente es más eficaz.",
+          "category": "sector",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.28759",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "ai systems",
+            "development"
+          ],
+          "what_changed": "Se concluye que los sistemas optimizados de un solo agente a menudo son superiores.",
+          "why_it_matters": "Aporta claridad sobre la estrategia óptima en la arquitectura de agentes.",
+          "sector_impact": "Afecta la forma en que se diseñan y implementan sistemas de IA en diversas aplicaciones."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "executive_title": "Radar Diario de IA - Innovaciones y Avances",
       "items": [
@@ -728,109 +846,6 @@
           "what_changed": "Desarrollo de un protocolo que combina búsqueda, consulta y herramientas de razonamiento.",
           "why_it_matters": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
           "sector_impact": "Impacto en el ámbito académico y la investigación científica."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
-          "summary": "Un nuevo benchmark que evalúa cómo los agentes de IA manejan tareas colaborativas en un entorno simulado.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.15271",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "agentes",
-            "colaboración"
-          ],
-          "what_changed": "Introducción de un sistema de evaluación que incluye la colaboración humana.",
-          "why_it_matters": "Mejorar la capacidad de los agentes para interactuar de manera efectiva en entornos de trabajo con personas.",
-          "sector_impact": "Transforma la forma en que los agentes de IA se integran en los flujos de trabajo empresariales."
-        },
-        {
-          "title": "post-graph-rag: A PostgreSQL-Native Bi-Temporal Graph RAG Engine",
-          "summary": "Un motor de RAG que se basa en PostgreSQL y permite extracción y búsqueda de información eficiente.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2608.24921",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "análisis",
-            "base de datos",
-            "RAG"
-          ],
-          "what_changed": "Integración de un motor bi-temporal con capacidades de validación de datos.",
-          "why_it_matters": "Facilita la gestión de información compleja a través de un enfoque unificado y validado.",
-          "sector_impact": "Mejora la calidad de datos y la toma de decisiones en diversos dominios."
-        },
-        {
-          "title": "Code-Native Visual Intelligence",
-          "summary": "Un enfoque innovador donde un LLM resuelve tareas visuales escribiendo programas independientes.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.14575",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "visualización",
-            "programación"
-          ],
-          "what_changed": "Desarrollo de un LLM que combina capacidades visuales y computacionales.",
-          "why_it_matters": "Aumenta la efectividad de los modelos de IA en tareas de visión computacional.",
-          "sector_impact": "Revoluciona la forma en que se gestionan las tareas de inteligencia visual."
-        },
-        {
-          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-          "summary": "Un nuevo arnés de IA que permite que los modelos tomen decisiones autónomas.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.02442",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "agentes",
-            "autonomía"
-          ],
-          "what_changed": "Un enfoque que permite a los modelos decidir sin restricciones predefinidas.",
-          "why_it_matters": "Permite un mayor nivel de personalización y autonomia en el uso de agentes.",
-          "sector_impact": "Transforma la eficiencia y efectividad de los sistemas de IA."
-        },
-        {
-          "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs",
-          "summary": "Una herramienta que guía a agentes de LLM a través de gráficos de conocimiento ejecutables para codificación de procedimientos quirúrgicos.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.11687",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "salud",
-            "codificación"
-          ],
-          "what_changed": "Mejora la precisión en la codificación de procedimientos médicos.",
-          "why_it_matters": "Asegura el cumplimiento normativo y mejora la facturación en el sector salud.",
-          "sector_impact": "Introduce estándares más altos de precisión en la codificación médica."
-        },
-        {
-          "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-          "summary": "Una plataforma de evaluación diseñada para medir la efectividad de agentes de IA en problemas científicos reales.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.35868",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "científico",
-            "evaluación"
-          ],
-          "what_changed": "Establece un marco para conectar la I+D científica con la capacidad de IA.",
-          "why_it_matters": "Facilita la verificación de la efectividad de los modelos en contextos prácticos.",
-          "sector_impact": "Impulsa la innovación en investigación y desarrollo científico."
         }
       ]
     }
