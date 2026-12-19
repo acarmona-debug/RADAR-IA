@@ -1,6 +1,114 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "summary": "Gemini Titanium es nuestro modelo de ciberseguridad frontera con un rendimiento de última generación para la defensa cibernética.",
+          "category": "model",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "ciberseguridad",
+            "Gemini",
+            "IA"
+          ],
+          "what_changed": "Lanzamiento del modelo Gemini Titanium.",
+          "why_it_matters": "Ofrece un enfoque innovador y efectivo para la defensa cibernética.",
+          "sector_impact": "Mejora la seguridad en entornos digitales."
+        },
+        {
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "summary": "Esta función permite a los usuarios mostrar a ChatGPT lo que hay a su alrededor a través de la cámara de su teléfono.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "ChatGPT",
+            "video",
+            "interacción"
+          ],
+          "what_changed": "Incorporación de chat en vivo mediante video.",
+          "why_it_matters": "Aumenta la interactividad y la utilidad de ChatGPT.",
+          "sector_impact": "Transforma la forma en que se utilizan los modelos de IA en servicios al cliente."
+        },
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "summary": "Respuestas a preguntas sobre cómo GitHub Copilot selecciona modelos y optimiza revisiones de código.",
+          "category": "framework",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "GitHub Copilot",
+            "desarrollo",
+            "automatización"
+          ],
+          "what_changed": "Nuevos enfoques para la selección de modelos en Copilot Fusion.",
+          "why_it_matters": "Mejora la calidad y eficiencia en el proceso de desarrollo de software.",
+          "sector_impact": "Impulsa el desarrollo ágil y la implementación de IA en programación."
+        },
+        {
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "summary": "Claude ahora permite activar tareas y redactar correos electrónicos a través de comandos de voz.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Claude",
+            "automatización",
+            "voz"
+          ],
+          "what_changed": "Funcionalidad de activación por voz agregada a Claude.",
+          "why_it_matters": "Aumenta la accesibilidad y eficiencia en la gestión de tareas.",
+          "sector_impact": "Facilita un uso más efectivo de asistentes de IA en entornos laborales."
+        },
+        {
+          "title": "Meta’s Muse wants to be the voice of your app",
+          "summary": "El modelo detrás de Muse ahora está disponible para desarrolladores, facilitando interacciones por voz.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Meta",
+            "desarrollo",
+            "voz"
+          ],
+          "what_changed": "Disponibilidad del modelo para desarrolladores.",
+          "why_it_matters": "Permite la creación de aplicaciones más intuitivas y accesibles.",
+          "sector_impact": "Innovación en la experiencia del usuario en aplicaciones."
+        },
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "summary": "Herramienta para construir búsqueda y clasificación multimodal para biomedicina.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "biomedicina",
+            "IA",
+            "búsqueda"
+          ],
+          "what_changed": "Lanzamiento de EmbeddingGemma para biomedicina.",
+          "why_it_matters": "Facilita investigaciones más rápidas y efectivas en el campo biomédico.",
+          "sector_impact": "Acelera el desarrollo de soluciones de salud basadas en IA."
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "executive_title": "Radar Diario de IA - Actualizaciones y Desarrollos",
       "items": [
@@ -721,131 +829,6 @@
           "what_changed": "Publicación de los hallazgos y medidas implementadas.",
           "why_it_matters": "Aumenta la transparencia y confianza en la plataforma.",
           "sector_impact": "Refuerza la seguridad en entornos de desarrollo de software."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
-          "summary": "Se presenta una arquitectura JEV que mejora la planificación en agentes que llaman herramientas, aumentando la certeza en tareas simples con menos recursos.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.17231",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "planificación",
-            "agentes",
-            "verificación"
-          ],
-          "what_changed": "Introducción de un enfoque más eficiente para la validación de planes en agentes.",
-          "why_it_matters": "Aumenta la eficiencia de los agentes en entornos de baja complejidad, reduciendo el costo computacional.",
-          "sector_impact": "Impacta en la automatización y la implementación de IA en asistentes virtuales."
-        },
-        {
-          "title": "Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents",
-          "summary": "Se introduce un marco que organiza la ejecución de agentes LLM a largo plazo, enfocándose en la gestión de evidencia crítica para respuestas confiables.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2602.07092",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "organización",
-            "evidencia",
-            "agentes"
-          ],
-          "what_changed": "Desarrollo de un controlador que mejora la organización de la ejecución de trabajos complejos.",
-          "why_it_matters": "Contribuye a la efectividad en la labor de investigación y respuesta de LLMs en contextos complejos.",
-          "sector_impact": "Relevante para la automatización en investigación y procesos industriales."
-        },
-        {
-          "title": "DVBench-v1.0: End-to-End Benchmark for Real-World UVM Design Verification Agents",
-          "summary": "Se propone DVBench, un benchmark integral para evaluar agentes de verificación de diseños en UVM, cubriendo 95 tareas en múltiples dominios funcionales.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.25066",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "verificación",
-            "benchmark",
-            "UVM"
-          ],
-          "what_changed": "Implementación de un marco de referencia para evaluar la completitud del flujo de trabajo de verificación.",
-          "why_it_matters": "Ayuda a identificar mejoras en la automatización de procesos de verificación en hardware.",
-          "sector_impact": "Importante para el desarrollo de hardware y la integración de IA en verificación."
-        },
-        {
-          "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
-          "summary": "AgentOpt propone una optimización rentable para sistemas de agentes LLM, mejorando la evaluación de configuraciones con recomendaciones pareto.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.17228",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "optimización",
-            "costos",
-            "agentes"
-          ],
-          "what_changed": "Integración de recomendaciones frente a costos y calidad en configuraciones de agentes.",
-          "why_it_matters": "Brinda a los desarrolladores herramientas efectivas para optimizar recursos en implementación de IA.",
-          "sector_impact": "Aumenta la eficiencia operativa en implementación de sistemas de IA en diversas industrias."
-        },
-        {
-          "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
-          "summary": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.17067",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "matemáticas",
-            "descubrimiento",
-            "protocolos"
-          ],
-          "what_changed": "Creación de un marco que permite la orquestación de agentes para razonamiento profundo.",
-          "why_it_matters": "Un protocolo novedoso que facilita el descubrimiento matemático utilizando múltiples agentes de modelos LLM de vanguardia.",
-          "sector_impact": "Impacta la educación y el desarrollo de herramientas automatizadas de análisis matemático."
-        },
-        {
-          "title": "MemCtrl: Do users have control over their agent's memory?",
-          "summary": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.16892",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "memoria",
-            "control",
-            "usuarios"
-          ],
-          "what_changed": "Se estableció un sistema de evaluación que prueba el control de la memoria por parte del usuario.",
-          "why_it_matters": "Se presenta MemCtrl, un sistema para evaluar el control del usuario sobre la memoria de los agentes, analizando su efectividad en cumplir instrucciones de memoria.",
-          "sector_impact": "Relevante para la privacidad y la personalización en aplicaciones de IA."
-        },
-        {
-          "title": "Knowledge-Context Protocol for Chemistry",
-          "summary": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.16751",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "química",
-            "protocolos",
-            "verificación"
-          ],
-          "what_changed": "Desarrollo de un protocolo que combina búsqueda, consulta y herramientas de razonamiento.",
-          "why_it_matters": "El Knowledge-Context Protocol es una nueva forma de asegurar la verificación de información en tareas científicas utilizando LLM.",
-          "sector_impact": "Impacto en el ámbito académico y la investigación científica."
         }
       ]
     }
