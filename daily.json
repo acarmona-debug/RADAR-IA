@@ -1,110 +1,127 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Últimas novedades en herramientas, modelos y automatización de IA.",
-  "opening_message": "Explore las últimas innovaciones y desarrollos en inteligencia artificial que están cambiando la forma de trabajar y desarrollar tecnología.",
+  "intro_message": "Actualizaciones clave sobre herramientas, modelos y frameworks de IA.",
+  "opening_message": "Descubre las últimas innovaciones y desarrollos en el mundo de la inteligencia artificial.",
   "items": [
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium es nuestro modelo de ciberseguridad frontera con un rendimiento de última generación para la defensa cibernética.",
-      "category": "model",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "La nueva aplicación de Google Finance en iOS permite seguimiento de portafolios con datos en tiempo real y obteniendo insights instantáneos de IA.",
+      "category": "tool",
       "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "relevance_score": 7,
+      "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "relevance_score": 9,
       "status": "new",
       "tags": [
-        "ciberseguridad",
-        "Gemini",
+        "fintech",
+        "IA",
+        "app"
+      ],
+      "what_changed": "Lanzamiento de una nueva aplicación móvil con capacidades de IA.",
+      "why_it_matters": "Mejora el acceso a datos financieros relevantes y en tiempo real para usuarios.",
+      "sector_impact": "Financieros y Traders"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "Una guía paso a paso para maximizar el uso de GitHub Copilot.",
+      "category": "tool",
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "Copilot",
+        "programación",
         "IA"
       ],
-      "what_changed": "Lanzamiento del modelo Gemini Titanium.",
-      "why_it_matters": "Ofrece un enfoque innovador y efectivo para la defensa cibernética.",
-      "sector_impact": "Mejora la seguridad en entornos digitales."
+      "what_changed": "Mejoras en la eficiencia de Copilot con el uso de evals.",
+      "why_it_matters": "Optimiza el desempeño y la integración de Copilot para desarrolladores.",
+      "sector_impact": "Desarrolladores de software"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "Esta función permite a los usuarios mostrar a ChatGPT lo que hay a su alrededor a través de la cámara de su teléfono.",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "El constructor de aplicaciones AI amplía su capacidad para crear aplicaciones móviles nativas.",
       "category": "tool",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "relevance_score": 7,
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "relevance_score": 8,
       "status": "new",
       "tags": [
-        "ChatGPT",
-        "video",
-        "interacción"
+        "mobile",
+        "app",
+        "IA"
       ],
-      "what_changed": "Incorporación de chat en vivo mediante video.",
-      "why_it_matters": "Aumenta la interactividad y la utilidad de ChatGPT.",
-      "sector_impact": "Transforma la forma en que se utilizan los modelos de IA en servicios al cliente."
+      "what_changed": "Expansión de funcionalidades para crear aplicaciones nativas.",
+      "why_it_matters": "Facilita el desarrollo de aplicaciones móviles para un público más amplio.",
+      "sector_impact": "Desarrollo móvil"
     },
     {
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary": "Respuestas a preguntas sobre cómo GitHub Copilot selecciona modelos y optimiza revisiones de código.",
-      "category": "framework",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "GitHub Copilot",
-        "desarrollo",
-        "automatización"
-      ],
-      "what_changed": "Nuevos enfoques para la selección de modelos en Copilot Fusion.",
-      "why_it_matters": "Mejora la calidad y eficiencia en el proceso de desarrollo de software.",
-      "sector_impact": "Impulsa el desarrollo ágil y la implementación de IA en programación."
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude ahora permite activar tareas y redactar correos electrónicos a través de comandos de voz.",
-      "category": "tool",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "summary": "Mistral lanza dos nuevos modelos de IA competitivos con los estándares de apertura de capacidad.",
+      "category": "model",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "Claude",
-        "automatización",
-        "voz"
-      ],
-      "what_changed": "Funcionalidad de activación por voz agregada a Claude.",
-      "why_it_matters": "Aumenta la accesibilidad y eficiencia en la gestión de tareas.",
-      "sector_impact": "Facilita un uso más efectivo de asistentes de IA en entornos laborales."
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "summary": "El modelo detrás de Muse ahora está disponible para desarrolladores, facilitando interacciones por voz.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "Meta",
-        "desarrollo",
-        "voz"
-      ],
-      "what_changed": "Disponibilidad del modelo para desarrolladores.",
-      "why_it_matters": "Permite la creación de aplicaciones más intuitivas y accesibles.",
-      "sector_impact": "Innovación en la experiencia del usuario en aplicaciones."
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Herramienta para construir búsqueda y clasificación multimodal para biomedicina.",
-      "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "biomedicina",
+        "modelos",
         "IA",
-        "búsqueda"
+        "competencia"
       ],
-      "what_changed": "Lanzamiento de EmbeddingGemma para biomedicina.",
-      "why_it_matters": "Facilita investigaciones más rápidas y efectivas en el campo biomédico.",
-      "sector_impact": "Acelera el desarrollo de soluciones de salud basadas en IA."
+      "what_changed": "Introducción de modelos de peso abierto que compiten en eficiencia.",
+      "why_it_matters": "Impulsa la competencia en el mercado de IA ante predominancia de jugadores.",
+      "sector_impact": "Desarrollo de IA"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "La compañía tira de un modelo de IA en tiempo real tras meses de desarrollo.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "relevance_score": 4,
+      "status": "new",
+      "tags": [
+        "IA",
+        "innovación",
+        "tecnología"
+      ],
+      "what_changed": "Lanzamiento de un modelo de IA en tiempo real tras pruebas anteriores.",
+      "why_it_matters": "Representa un avance clave en modelos de respuesta rápida.",
+      "sector_impact": "Tecnología de IA"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Actualización del sistema Granite Switch para mejorar modelos de frontera.",
+      "category": "tool",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "relevance_score": 4,
+      "status": "new",
+      "tags": [
+        "framework",
+        "IA",
+        "modelos"
+      ],
+      "what_changed": "Mejoras en la integración de modelos mediante Granite Switch.",
+      "why_it_matters": "Optimiza la utilización de modelos avanzados en aplicaciones.",
+      "sector_impact": "Integración de IA"
+    },
+    {
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "summary": "Pocket se posiciona como un actor clave en la automatización del trabajo con 600K dispositivos vendidos.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "automatización",
+        "IA",
+        "dispositivos"
+      ],
+      "what_changed": "Incremento en ventas, apuntando a un lanzamiento en automatización.",
+      "why_it_matters": "Potencial para facilitar la productividad laboral con agentes automatizados.",
+      "sector_impact": "Automatización negocio"
     }
   ]
 }

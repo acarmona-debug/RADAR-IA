@@ -1,6 +1,131 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "summary": "La nueva aplicación de Google Finance en iOS permite seguimiento de portafolios con datos en tiempo real y obteniendo insights instantáneos de IA.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "relevance_score": 9,
+          "status": "new",
+          "tags": [
+            "fintech",
+            "IA",
+            "app"
+          ],
+          "what_changed": "Lanzamiento de una nueva aplicación móvil con capacidades de IA.",
+          "why_it_matters": "Mejora el acceso a datos financieros relevantes y en tiempo real para usuarios.",
+          "sector_impact": "Financieros y Traders"
+        },
+        {
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "summary": "Una guía paso a paso para maximizar el uso de GitHub Copilot.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "Copilot",
+            "programación",
+            "IA"
+          ],
+          "what_changed": "Mejoras en la eficiencia de Copilot con el uso de evals.",
+          "why_it_matters": "Optimiza el desempeño y la integración de Copilot para desarrolladores.",
+          "sector_impact": "Desarrolladores de software"
+        },
+        {
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "summary": "El constructor de aplicaciones AI amplía su capacidad para crear aplicaciones móviles nativas.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "mobile",
+            "app",
+            "IA"
+          ],
+          "what_changed": "Expansión de funcionalidades para crear aplicaciones nativas.",
+          "why_it_matters": "Facilita el desarrollo de aplicaciones móviles para un público más amplio.",
+          "sector_impact": "Desarrollo móvil"
+        },
+        {
+          "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+          "summary": "Mistral lanza dos nuevos modelos de IA competitivos con los estándares de apertura de capacidad.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "modelos",
+            "IA",
+            "competencia"
+          ],
+          "what_changed": "Introducción de modelos de peso abierto que compiten en eficiencia.",
+          "why_it_matters": "Impulsa la competencia en el mercado de IA ante predominancia de jugadores.",
+          "sector_impact": "Desarrollo de IA"
+        },
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "summary": "La compañía tira de un modelo de IA en tiempo real tras meses de desarrollo.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "IA",
+            "innovación",
+            "tecnología"
+          ],
+          "what_changed": "Lanzamiento de un modelo de IA en tiempo real tras pruebas anteriores.",
+          "why_it_matters": "Representa un avance clave en modelos de respuesta rápida.",
+          "sector_impact": "Tecnología de IA"
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "summary": "Actualización del sistema Granite Switch para mejorar modelos de frontera.",
+          "category": "tool",
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "framework",
+            "IA",
+            "modelos"
+          ],
+          "what_changed": "Mejoras en la integración de modelos mediante Granite Switch.",
+          "why_it_matters": "Optimiza la utilización de modelos avanzados en aplicaciones.",
+          "sector_impact": "Integración de IA"
+        },
+        {
+          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+          "summary": "Pocket se posiciona como un actor clave en la automatización del trabajo con 600K dispositivos vendidos.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "automatización",
+            "IA",
+            "dispositivos"
+          ],
+          "what_changed": "Incremento en ventas, apuntando a un lanzamiento en automatización.",
+          "why_it_matters": "Potencial para facilitar la productividad laboral con agentes automatizados.",
+          "sector_impact": "Automatización negocio"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -687,148 +812,6 @@
           "what_changed": "Cambio en la estrategia de infraestructura para abordar quejas.",
           "why_it_matters": "SpaceX construirá una pared de 64 pies para mitigar quejas sobre sus centros de datos.",
           "sector_impact": "Refuerza la importancia de la gestión de infraestructura en entornos de IA."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Prueba tu Google AI Ultra plan en agentes de codificación elegibles",
-          "summary": "Usa tu plan Google AI Ultra con Gemini 4 en Amp, fx de Vercel, y otros.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Google AI",
-            "Gemini",
-            "plan"
-          ],
-          "what_changed": "Lanzamiento de Google AI Ultra para agentes de codificación.",
-          "why_it_matters": "Facilita la integración de herramientas de IA en proyectos de desarrollo.",
-          "sector_impact": "Transforma la forma en que los desarrolladores utilizan IA en el desarrollo de software."
-        },
-        {
-          "title": "Nuevas actualizaciones al SynthID Detector",
-          "summary": "Actualización del SynthID Detector para verificar credenciales C2PA y lanzamiento de la API Verificar AI.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "SynthID",
-            "IA",
-            "verificación"
-          ],
-          "what_changed": "Incorporación de nuevas capacidades de verificación.",
-          "why_it_matters": "Ayuda a potenciar la confianza y la seguridad en contenidos generados por IA.",
-          "sector_impact": "Impacto significativo en la confianza del contenido digital."
-        },
-        {
-          "title": "Gemini en Chrome puede aplicar automáticamente habilidades de IA guardadas",
-          "summary": "Ahora Chrome aplica automáticamente habilidades, permitiendo crear e implementar habilidades con Gemini.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Gemini",
-            "Chrome",
-            "IA"
-          ],
-          "what_changed": "Actualización de Chrome con integración de Gemini.",
-          "why_it_matters": "Facilita el uso de IA en la experiencia del navegador.",
-          "sector_impact": "Acelera la adopción de IA en herramientas de productividad."
-        },
-        {
-          "title": "Instinct lleva su agente de IA a Google Messages con soporte RCS",
-          "summary": "El asistente de IA se expande a través de una asociación con Google, permitiendo interacciones sin app adicional.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Instinct",
-            "Google Messages",
-            "RCS"
-          ],
-          "what_changed": "Expansión de funcionalidades del agente de IA a Google Messages.",
-          "why_it_matters": "Aumenta la accesibilidad de interactuar con IA en plataformas comunes.",
-          "sector_impact": "Mejora la interacción de usuarios con asistentes virtuales."
-        },
-        {
-          "title": "Muse ahora se integra con Adobe, HubSpot y otras plataformas",
-          "summary": "Muse se conecta a numerosas aplicaciones populares de negocios como Shopify y Slack, ahora incluye Adobe y más.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Muse",
-            "integraciones",
-            "Business Apps"
-          ],
-          "what_changed": "Nuevas integraciones con plataformas populares.",
-          "why_it_matters": "Facilita a los usuarios la incorporación de IA en sus flujos de trabajo.",
-          "sector_impact": "Impulsa la automatización y eficiencia en entornos empresariales."
-        },
-        {
-          "title": "Playground se expande a más países e idiomas",
-          "summary": "Google Playground expande su alcance a más de 30 países y 40 idiomas, permitiendo construir juegos sin código.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Playground",
-            "desarrollo",
-            "IA"
-          ],
-          "what_changed": "Expansión geográfica y lingüística del Playground.",
-          "why_it_matters": "Promueve el acceso a herramientas de IA para más desarrolladores.",
-          "sector_impact": "Fomenta la creatividad y desarrollo en nuevos mercados."
-        },
-        {
-          "title": "Search Live añade nuevas respuestas visuales",
-          "summary": "Google Search Live ahora entrega respuestas visuales para soportar conversaciones por voz.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Search Live",
-            "IA",
-            "conversaciones"
-          ],
-          "what_changed": "Mejoras en las respuestas visuales de Search Live.",
-          "why_it_matters": "Mejora la experiencia de usuario en interacciones por voz.",
-          "sector_impact": "Impacto en la usabilidad de tecnologías de búsqueda."
-        },
-        {
-          "title": "Actualización sobre el incidente de seguridad de GitHub de mayo de 2026",
-          "summary": "Revisión del incidente de seguridad de GitHub, compartiendo causas y cambios en respuesta.",
-          "category": "tool",
-          "source_name": "GitHub AI",
-          "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "GitHub",
-            "seguridad",
-            "incidente"
-          ],
-          "what_changed": "Publicación de los hallazgos y medidas implementadas.",
-          "why_it_matters": "Aumenta la transparencia y confianza en la plataforma.",
-          "sector_impact": "Refuerza la seguridad en entornos de desarrollo de software."
         }
       ]
     }
