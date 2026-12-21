@@ -1,6 +1,147 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+          "summary": "Framework EDA impulsado por IA que genera netlists sintetizadas seguras para diseños de hardware complejos.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.30548",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "synthesis",
+            "hardware",
+            "security"
+          ],
+          "what_changed": "Se introduce un método que genera netlists tecnológicamente mapeadas.",
+          "why_it_matters": "Abordar la síntesis segura de circuitos es crucial para evitar filtraciones de información.",
+          "sector_impact": "Transforma la automatización del diseño electrónico."
+        },
+        {
+          "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery",
+          "summary": "Nuevo método para la difusión de descubrimiento matemático utilizando diferentes modelos.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.29781",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "mathematics",
+            "agents",
+            "discovery"
+          ],
+          "what_changed": "Presenta un método de orquestación amnésica para descubrimientos más eficientes.",
+          "why_it_matters": "Permite descubrir nuevos teoremas a gran velocidad y bajo costo.",
+          "sector_impact": "Mejora la eficiencia en la investigación matemática."
+        },
+        {
+          "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization",
+          "summary": "Metodología para optimización de algoritmos utilizando múltiples agentes.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.29655",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "algorithm",
+            "optimization",
+            "multi-agent"
+          ],
+          "what_changed": "Separa la fase de investigación de la fase de codificación en un enfoque de múltiples agentes.",
+          "why_it_matters": "Mejora la eficacia en la optimización de algoritmos.",
+          "sector_impact": "Potencia la innovación en la ingeniería de software."
+        },
+        {
+          "title": "Verified Before You Sign: Portfolio Advice Sensitivity in LLMs",
+          "summary": "Analiza la sensibilidad de los modelos de IA en la elaboración de recomendaciones de portafolio.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.29821",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "finance",
+            "LLM",
+            "portfolio"
+          ],
+          "what_changed": "Proporciona un nuevo enfoque para documentar la sensibilidad de los agentes financieros.",
+          "why_it_matters": "Asegura la informada toma de decisiones en inversiones.",
+          "sector_impact": "Refuerza la confianza en la asesoría financiera automatizada."
+        },
+        {
+          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+          "summary": "Marco de investigación para el uso seguro de agentes informática.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.29645",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "security",
+            "agent",
+            "framework"
+          ],
+          "what_changed": "Establece un agente que opera en un entorno seguro y controlado.",
+          "why_it_matters": "Asegura que los agentes mantengan la seguridad en el uso de computadoras.",
+          "sector_impact": "Facilita el uso de la automatización en entornos sensibles."
+        },
+        {
+          "title": "Characterizing Generative Diversity in LLM-Assisted Qualitative Assessment",
+          "summary": "Investiga la diversidad generativa en la evaluación cualitativa asistida por LLM.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2405.18632",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "evaluation",
+            "LLM",
+            "assessment"
+          ],
+          "what_changed": "Define y evalúa la variación generativa en la evaluación cualitativa.",
+          "why_it_matters": "Mejora la calidad de las evaluaciones utilizando modelos de IA.",
+          "sector_impact": "Define nuevos estándares en la educación y formación."
+        },
+        {
+          "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery",
+          "summary": "Propone un enfoque de múltiples agentes para el descubrimiento automatizado.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.30761",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "discovery",
+            "agents"
+          ],
+          "what_changed": "Introduce una nueva jerarquía de orquestadores para el trabajo en paralelo.",
+          "why_it_matters": "Aumenta la eficacia y la escalabilidad en procesos de descubrimiento.",
+          "sector_impact": "Impulsa la innovación en la investigación automatizada."
+        },
+        {
+          "title": "What if We All Just Submit the Transcripts? AI-Native Research Processes",
+          "summary": "Explora la idea de que los investigadores presenten transcripciones completas de sus procesos de IA.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.30764",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "transparency",
+            "AI",
+            "research"
+          ],
+          "what_changed": "Propone un concepto de presentación de transcripciones para mejorar la transparencia.",
+          "why_it_matters": "Fomenta la rendición de cuentas en la investigación impulsada por IA.",
+          "sector_impact": "Transforma los estándares de transparencia en investigaciones académicas."
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -670,148 +811,6 @@
           "what_changed": "Financiamiento para innovaciones en enfriamiento de chips.",
           "why_it_matters": "Aborda un desafío crítico en la gestión térmica de la tecnología de IA.",
           "sector_impact": "Potencial mejora en la eficiencia de hardware de IA."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "summary": "Instinct lanza su propia app mientras se ve obligado a salir de WhatsApp, señalando un cambio en la estrategia de agentes de IA.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "AI",
-            "agent",
-            "app"
-          ],
-          "what_changed": "Instinct ahora tiene una app independiente.",
-          "why_it_matters": "Esto refleja la evolución del uso de agentes de IA fuera de plataformas tradicionales.",
-          "sector_impact": "Impulsa la autonomía de los agentes en el mercado."
-        },
-        {
-          "title": "Claude users’ biggest request is AI safety",
-          "summary": "Usuarios de Claude destacan la importancia de la seguridad en IA, lo que puede influir en futuras características de producto.",
-          "category": "model",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "Claude",
-            "AI",
-            "safety"
-          ],
-          "what_changed": "Incremento en la demanda de herramientas de seguridad en IA.",
-          "why_it_matters": "La seguridad es clave para la confianza del usuario en tecnologías de IA.",
-          "sector_impact": "Todo el sector de IA se beneficiará de mejoras en la seguridad."
-        },
-        {
-          "title": "The Open Data Behind Nemotron Models",
-          "summary": "",
-          "category": "model",
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "Nemotron",
-            "data",
-            "model"
-          ],
-          "what_changed": "Se ha publicado una nueva línea de datos abierta para los modelos Nemotron.",
-          "why_it_matters": "Una mayor accesibilidad a datos puede acelerar el desarrollo de modelos en IA.",
-          "sector_impact": "Fomenta la colaboración abierta en la investigación de IA."
-        },
-        {
-          "title": "Google engineer resigns over ‘reckless pace of AI development’",
-          "summary": "Jeff Klingner renuncia a Google en protesta por la aceleración en el desarrollo de IA.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Google",
-            "AI",
-            "ethics"
-          ],
-          "what_changed": "Una notable preocupación ética surge en torno al desarrollo de IA.",
-          "why_it_matters": "La presión sobre el desarrollo responsable es cada vez más crítica.",
-          "sector_impact": "Puede llevar a un debate sobre la regulación y prácticas éticas en el sector."
-        },
-        {
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "summary": "Investigadores identifican un nuevo enfoque para combatir ciberataques utilizando videojuegos.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "AI",
-            "cybersecurity",
-            "games"
-          ],
-          "what_changed": "Descubrimiento de una técnica innovadora en la defensa ante ataques.",
-          "why_it_matters": "Las estrategias no convencionales pueden revolucionar la ciberseguridad en el contexto de IA.",
-          "sector_impact": "Aumenta la capacidad de defensa contra amenazas emergentes."
-        },
-        {
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "summary": "Apple se prepara para una serie de lanzamientos de productos este año, incluyendo artículos relacionados con IA.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Apple",
-            "smart glasses",
-            "AI"
-          ],
-          "what_changed": "Nuevos productos de Apple incluirán integración avanzada de IA.",
-          "why_it_matters": "Los dispositivos de Apple podrían redefinir la interacción del usuario con tecnologías de IA.",
-          "sector_impact": "Acelera la adopción de IA en tecnología de consumo."
-        },
-        {
-          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-          "summary": "Sunflower presenta una aplicación de correo basada en IA para mejorar la gestión de inbox.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "Sunflower",
-            "email",
-            "AI"
-          ],
-          "what_changed": "Lanzamiento de una app para personalizar la experiencia de email con IA.",
-          "why_it_matters": "Propone mejorar la productividad reduciendo el desorden digital.",
-          "sector_impact": "Impacto en la eficiencia laboral y gestión de tiempo."
-        },
-        {
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "summary": "SpaceX construirá una pared de 64 pies para mitigar quejas sobre sus centros de datos.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-          "relevance_score": 4,
-          "status": "new",
-          "tags": [
-            "SpaceX",
-            "data",
-            "centers"
-          ],
-          "what_changed": "Cambio en la estrategia de infraestructura para abordar quejas.",
-          "why_it_matters": "SpaceX construirá una pared de 64 pies para mitigar quejas sobre sus centros de datos.",
-          "sector_impact": "Refuerza la importancia de la gestión de infraestructura en entornos de IA."
         }
       ]
     }
