@@ -1,143 +1,128 @@
 {
-  "date": "2026-12-21",
-  "executive_title": "Radar Diario de IA",
-  "intro_message": "Las mejores innovaciones y herramientas en el campo de la Inteligencia Artificial.",
-  "opening_message": "A continuación, se presentan las últimas novedades en herramientas, modelos y agentes de IA.",
+  "date": "2026-12-22",
+  "executive_title": "Radar Diario de IA: Innovaciones y Herramientas en Inteligencia Artificial",
+  "intro_message": "Descubre las últimas novedades en herramientas y modelos de IA que están revolucionando el campo.",
+  "opening_message": "Aquí están los desarrollos más relevantes del día que impactan el ámbito de la inteligencia artificial.",
   "items": [
     {
-      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
-      "summary": "Framework EDA impulsado por IA que genera netlists sintetizadas seguras para diseños de hardware complejos.",
+      "title": "NetPilot: Un Agente LLM Aumentado por Herramientas para Análisis de Netlist",
+      "summary": "Un agente LLM diseñado para responder preguntas sobre netlists y realizar análisis utilizando razonamiento asistido por herramientas, logrando tasas de éxito del 82.97% en resultados.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.35246",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "LLM",
+        "EDA",
+        "automación",
+        "análisis"
+      ],
+      "what_changed": "Implementación de un agente que integra razonamiento con herramientas específicas.",
+      "why_it_matters": "Permite una automatización más eficaz en el diseño de circuitos eléctricos.",
+      "sector_impact": "Transformación en el ámbito de la automatización del diseño electrónico."
+    },
+    {
+      "title": "Surge-RSI: Evaluación de Modelos Frontera como Investigadores Post-Entrenamiento",
+      "summary": "Se presenta un marco de referencia evaluando la mejora de modelos de IA post-entrenamiento a través de tareas realizadas por agentes, destacando la eficiencia de GPT y Claude.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.32598",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "evaluación",
+        "modelos",
+        "autorefinamiento"
+      ],
+      "what_changed": "Introducción de un benchmark que mide el auto-mejoramiento de modelos.",
+      "why_it_matters": "Contribuye a la investigación sobre la capacidad de mejora de modelos de IA en diferentes tareas.",
+      "sector_impact": "Impulsa la investigación en R&D usando IA."
+    },
+    {
+      "title": "MedBiasBench: Banco de Pruebas de Sesgo Médico para LLM",
+      "summary": "Un nuevo benchmark que evalúa sesgos en modelos de lenguaje aplicados a contextos médicos utilizando 261 preguntas clínicas.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.32087",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "sesgo",
+        "salud",
+        "evaluación"
+      ],
+      "what_changed": "Desarrollo de un marco sistemático para identificar sesgos en LLM en la medicina.",
+      "why_it_matters": "Aborda la problemática de recomendaciones médicas sesgadas basadas en datos de entrenamiento.",
+      "sector_impact": "Mejora la equidad en el sector salud al evaluar recomendaciones médicas."
+    },
+    {
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "summary": "Los agentes LLM pueden superar herramientas comerciales de EDA diseñando algoritmos de colocación y enrutamiento desde cero, logrando mejores métricas de PPA.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.35488",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "EDA",
+        "modelos",
+        "optimización"
+      ],
+      "what_changed": "Uso de agentes LLM para crear herramientas de EDA innovadoras.",
+      "why_it_matters": "Representa un avance significativo en el uso de IA en la automatización del diseño electrónico.",
+      "sector_impact": "Revoluciona el desarrollo de software en la ingeniería electrónica."
+    },
+    {
+      "title": "Inter-Cascade: Aprendizaje en Cascada para Modelos de Lenguaje",
+      "summary": "Un marco que permite a los modelos de lenguaje 'aprender' en el trabajo, mejorando el rendimiento sin necesidad de ajuste de parámetros costosos.",
       "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.30548",
+      "source_url": "https://arxiv.org/abs/2509.22984",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "synthesis",
-        "hardware",
-        "security"
+        "optimización",
+        "aprendizaje",
+        "modelo"
       ],
-      "what_changed": "Se introduce un método que genera netlists tecnológicamente mapeadas.",
-      "why_it_matters": "Abordar la síntesis segura de circuitos es crucial para evitar filtraciones de información.",
-      "sector_impact": "Transforma la automatización del diseño electrónico."
+      "what_changed": "Implementación de un sistema de reutilización de estrategias de aprendizaje en cascada.",
+      "why_it_matters": "Reduce los costos de API y mejora la eficiencia operativa.",
+      "sector_impact": "Optimiza el uso de modelos en aplicaciones de IA."
     },
     {
-      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery",
-      "summary": "Nuevo método para la difusión de descubrimiento matemático utilizando diferentes modelos.",
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "summary": "Optimización del rendimiento de agentes LLM sin ajustar parámetros mediante el uso de métodos de aprendizaje por refuerzo aplicados a componentes externos.",
       "category": "model",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.29781",
-      "relevance_score": 7,
+      "source_url": "https://arxiv.org/abs/2612.31743",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "mathematics",
-        "agents",
-        "discovery"
+        "aprendizaje por refuerzo",
+        "optimización",
+        "agentes"
       ],
-      "what_changed": "Presenta un método de orquestación amnésica para descubrimientos más eficientes.",
-      "why_it_matters": "Permite descubrir nuevos teoremas a gran velocidad y bajo costo.",
-      "sector_impact": "Mejora la eficiencia en la investigación matemática."
+      "what_changed": "Enfoque novedoso para mejorar agentes LLM sin acceso a pesos de modelo.",
+      "why_it_matters": "Facilita el uso de agentes LLM en condiciones de recursos limitados.",
+      "sector_impact": "Permite la implementación de IA en aplicaciones menos accesibles."
     },
     {
-      "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization",
-      "summary": "Metodología para optimización de algoritmos utilizando múltiples agentes.",
+      "title": "ProgramBench Pro: Evaluación de la Capacidad de Agentes para Construir Aplicaciones GUI Reales",
+      "summary": "Un nuevo benchmark que evalúa la habilidad de los agentes de IA para reconstruir aplicaciones GUI de la vida real dentro de un límite de tiempo y sin código fuente.",
       "category": "tool",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.29655",
-      "relevance_score": 7,
+      "source_url": "https://arxiv.org/abs/2612.33947",
+      "relevance_score": 6,
       "status": "new",
       "tags": [
-        "algorithm",
-        "optimization",
-        "multi-agent"
+        "evaluación",
+        "agentes",
+        "aplicaciones"
       ],
-      "what_changed": "Separa la fase de investigación de la fase de codificación en un enfoque de múltiples agentes.",
-      "why_it_matters": "Mejora la eficacia en la optimización de algoritmos.",
-      "sector_impact": "Potencia la innovación en la ingeniería de software."
-    },
-    {
-      "title": "Verified Before You Sign: Portfolio Advice Sensitivity in LLMs",
-      "summary": "Analiza la sensibilidad de los modelos de IA en la elaboración de recomendaciones de portafolio.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.29821",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "finance",
-        "LLM",
-        "portfolio"
-      ],
-      "what_changed": "Proporciona un nuevo enfoque para documentar la sensibilidad de los agentes financieros.",
-      "why_it_matters": "Asegura la informada toma de decisiones en inversiones.",
-      "sector_impact": "Refuerza la confianza en la asesoría financiera automatizada."
-    },
-    {
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "summary": "Marco de investigación para el uso seguro de agentes informática.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.29645",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "security",
-        "agent",
-        "framework"
-      ],
-      "what_changed": "Establece un agente que opera en un entorno seguro y controlado.",
-      "why_it_matters": "Asegura que los agentes mantengan la seguridad en el uso de computadoras.",
-      "sector_impact": "Facilita el uso de la automatización en entornos sensibles."
-    },
-    {
-      "title": "Characterizing Generative Diversity in LLM-Assisted Qualitative Assessment",
-      "summary": "Investiga la diversidad generativa en la evaluación cualitativa asistida por LLM.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2405.18632",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "evaluation",
-        "LLM",
-        "assessment"
-      ],
-      "what_changed": "Define y evalúa la variación generativa en la evaluación cualitativa.",
-      "why_it_matters": "Mejora la calidad de las evaluaciones utilizando modelos de IA.",
-      "sector_impact": "Define nuevos estándares en la educación y formación."
-    },
-    {
-      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery",
-      "summary": "Propone un enfoque de múltiples agentes para el descubrimiento automatizado.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.30761",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "discovery",
-        "agents"
-      ],
-      "what_changed": "Introduce una nueva jerarquía de orquestadores para el trabajo en paralelo.",
-      "why_it_matters": "Aumenta la eficacia y la escalabilidad en procesos de descubrimiento.",
-      "sector_impact": "Impulsa la innovación en la investigación automatizada."
-    },
-    {
-      "title": "What if We All Just Submit the Transcripts? AI-Native Research Processes",
-      "summary": "Explora la idea de que los investigadores presenten transcripciones completas de sus procesos de IA.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.30764",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "transparency",
-        "AI",
-        "research"
-      ],
-      "what_changed": "Propone un concepto de presentación de transcripciones para mejorar la transparencia.",
-      "why_it_matters": "Fomenta la rendición de cuentas en la investigación impulsada por IA.",
-      "sector_impact": "Transforma los estándares de transparencia en investigaciones académicas."
+      "what_changed": "Introducción de un benchmark completo para evaluar aplicaciones de software.",
+      "why_it_matters": "Ofrece nuevas métricas para evaluar la capacidad de desarrollo software en agentes de IA.",
+      "sector_impact": "Impulsa el desarrollo de aplicaciones de software a través de IA."
     }
   ]
 }
