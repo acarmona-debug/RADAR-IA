@@ -1,128 +1,144 @@
 {
-  "date": "2026-12-22",
-  "executive_title": "Radar Diario de IA: Innovaciones y Herramientas en Inteligencia Artificial",
-  "intro_message": "Descubre las últimas novedades en herramientas y modelos de IA que están revolucionando el campo.",
-  "opening_message": "Aquí están los desarrollos más relevantes del día que impactan el ámbito de la inteligencia artificial.",
+  "date": "2026-12-23",
+  "executive_title": "Radar Diario de IA - 21 de Diciembre de 2026",
+  "intro_message": "En este radar, presentamos los últimos avances y herramientas relevantes en el campo de la inteligencia artificial.",
+  "opening_message": "La automatización, integración de nuevas características y el desarrollo de modelos son claves en el progreso tecnológico actual.",
   "items": [
     {
-      "title": "NetPilot: Un Agente LLM Aumentado por Herramientas para Análisis de Netlist",
-      "summary": "Un agente LLM diseñado para responder preguntas sobre netlists y realizar análisis utilizando razonamiento asistido por herramientas, logrando tasas de éxito del 82.97% en resultados.",
+      "title": "Anthropic lanza nuevos modelos Sonnet y Opus con habilidades 3D mejoradas",
+      "summary": "Los nuevos modelos ofrecen habilidades mejoradas para tareas 3D.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "relevance_score": 11,
+      "status": "new",
+      "tags": [
+        "modelos",
+        "AI",
+        "3D"
+      ],
+      "what_changed": "Se introdujeron capacidades mejoradas en los modelos.",
+      "why_it_matters": "Estas mejoras permiten aplicaciones más avanzadas para la creación y manipulación de entornos 3D.",
+      "sector_impact": "Aumenta la competencia en modelos de IA para diseño y gaming."
+    },
+    {
+      "title": "OpenAI busca socios para GPT-Ada, un potente modelo de IA no lanzado",
+      "summary": "OpenAI está buscando colaboradores para probar su modelo GPT-Ada.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "relevance_score": 9,
+      "status": "new",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "colaboración"
+      ],
+      "what_changed": "Se invita a desarrolladores a colaborar en pruebas.",
+      "why_it_matters": "Puede revolucionar aplicaciones en diversas áreas con su lanzamiento.",
+      "sector_impact": "Impacto significativo en el desarrollo de aplicaciones de IA."
+    },
+    {
+      "title": "Cognition lleva a su agente de codificación AI Devin a iPhone y iPad",
+      "summary": "Los desarrolladores pueden delegar tareas de codificación y revisar solicitudes de cambios desde sus dispositivos móviles.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.35246",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "LLM",
-        "EDA",
-        "automación",
-        "análisis"
+        "herramienta",
+        "codificación",
+        "movilidad"
       ],
-      "what_changed": "Implementación de un agente que integra razonamiento con herramientas específicas.",
-      "why_it_matters": "Permite una automatización más eficaz en el diseño de circuitos eléctricos.",
-      "sector_impact": "Transformación en el ámbito de la automatización del diseño electrónico."
+      "what_changed": "El agente de codificación ahora está disponible en dispositivos móviles.",
+      "why_it_matters": "Facilita el trabajo de los desarrolladores en cualquier momento y lugar.",
+      "sector_impact": "Mejora la accesibilidad y eficiencia en el desarrollo de software."
     },
     {
-      "title": "Surge-RSI: Evaluación de Modelos Frontera como Investigadores Post-Entrenamiento",
-      "summary": "Se presenta un marco de referencia evaluando la mejora de modelos de IA post-entrenamiento a través de tareas realizadas por agentes, destacando la eficiencia de GPT y Claude.",
+      "title": "Un agente de análisis de datos que puede aprender entre solicitudes",
+      "summary": "Primer paso hacia un agente de análisis auto-mejorado.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.32598",
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "evaluación",
-        "modelos",
-        "autorefinamiento"
+        "agentes",
+        "analítica",
+        "auto-mejora"
       ],
-      "what_changed": "Introducción de un benchmark que mide el auto-mejoramiento de modelos.",
-      "why_it_matters": "Contribuye a la investigación sobre la capacidad de mejora de modelos de IA en diferentes tareas.",
-      "sector_impact": "Impulsa la investigación en R&D usando IA."
+      "what_changed": "Se explora la capacidad de mejorar desde la experiencia previa.",
+      "why_it_matters": "Los agentes más inteligentes pueden optimizar procesos analíticos.",
+      "sector_impact": "Impulsa la eficiencia en la toma de decisiones basadas en datos."
     },
     {
-      "title": "MedBiasBench: Banco de Pruebas de Sesgo Médico para LLM",
-      "summary": "Un nuevo benchmark que evalúa sesgos en modelos de lenguaje aplicados a contextos médicos utilizando 261 preguntas clínicas.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.32087",
-      "relevance_score": 7,
+      "title": "OpenAI afloja restricciones en sus modelos para profesionales de ciberseguridad",
+      "summary": "Se lanzó un nuevo modelo de ciberseguridad diseñado para ayudar a los defensores a corregir sistemas más rápido.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "relevance_score": 8,
       "status": "new",
       "tags": [
-        "sesgo",
-        "salud",
-        "evaluación"
-      ],
-      "what_changed": "Desarrollo de un marco sistemático para identificar sesgos en LLM en la medicina.",
-      "why_it_matters": "Aborda la problemática de recomendaciones médicas sesgadas basadas en datos de entrenamiento.",
-      "sector_impact": "Mejora la equidad en el sector salud al evaluar recomendaciones médicas."
-    },
-    {
-      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-      "summary": "Los agentes LLM pueden superar herramientas comerciales de EDA diseñando algoritmos de colocación y enrutamiento desde cero, logrando mejores métricas de PPA.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.35488",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "EDA",
-        "modelos",
-        "optimización"
-      ],
-      "what_changed": "Uso de agentes LLM para crear herramientas de EDA innovadoras.",
-      "why_it_matters": "Representa un avance significativo en el uso de IA en la automatización del diseño electrónico.",
-      "sector_impact": "Revoluciona el desarrollo de software en la ingeniería electrónica."
-    },
-    {
-      "title": "Inter-Cascade: Aprendizaje en Cascada para Modelos de Lenguaje",
-      "summary": "Un marco que permite a los modelos de lenguaje 'aprender' en el trabajo, mejorando el rendimiento sin necesidad de ajuste de parámetros costosos.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2509.22984",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "optimización",
-        "aprendizaje",
+        "ciberseguridad",
+        "OpenAI",
         "modelo"
       ],
-      "what_changed": "Implementación de un sistema de reutilización de estrategias de aprendizaje en cascada.",
-      "why_it_matters": "Reduce los costos de API y mejora la eficiencia operativa.",
-      "sector_impact": "Optimiza el uso de modelos en aplicaciones de IA."
+      "what_changed": "Restricciones para modelos de ciberseguridad han sido reducidas.",
+      "why_it_matters": "Facilita la capacidad de respuesta ante ciberataques.",
+      "sector_impact": "Aumenta la efectividad en la protección de datos."
     },
     {
-      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "summary": "Optimización del rendimiento de agentes LLM sin ajustar parámetros mediante el uso de métodos de aprendizaje por refuerzo aplicados a componentes externos.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.31743",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "aprendizaje por refuerzo",
-        "optimización",
-        "agentes"
-      ],
-      "what_changed": "Enfoque novedoso para mejorar agentes LLM sin acceso a pesos de modelo.",
-      "why_it_matters": "Facilita el uso de agentes LLM en condiciones de recursos limitados.",
-      "sector_impact": "Permite la implementación de IA en aplicaciones menos accesibles."
-    },
-    {
-      "title": "ProgramBench Pro: Evaluación de la Capacidad de Agentes para Construir Aplicaciones GUI Reales",
-      "summary": "Un nuevo benchmark que evalúa la habilidad de los agentes de IA para reconstruir aplicaciones GUI de la vida real dentro de un límite de tiempo y sin código fuente.",
+      "title": "Git 2.98 mejora la velocidad de sincronización en repositorios grandes",
+      "summary": "Mejoras en el rendimiento al compartir objetos entre repositorios.",
       "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.33947",
-      "relevance_score": 6,
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "relevance_score": 8,
       "status": "new",
       "tags": [
-        "evaluación",
-        "agentes",
-        "aplicaciones"
+        "herramienta",
+        "Git",
+        "rendimiento"
       ],
-      "what_changed": "Introducción de un benchmark completo para evaluar aplicaciones de software.",
-      "why_it_matters": "Ofrece nuevas métricas para evaluar la capacidad de desarrollo software en agentes de IA.",
-      "sector_impact": "Impulsa el desarrollo de aplicaciones de software a través de IA."
+      "what_changed": "Se mejoró la eficiencia en las sincronizaciones.",
+      "why_it_matters": "Permite a los equipos trabajar de manera más rápida y eficiente.",
+      "sector_impact": "Optimiza la colaboración en el desarrollo de software."
+    },
+    {
+      "title": "AI protagoniza un aumento del 3,000% en llamadas de respuesta a ciberataques",
+      "summary": "Las herramientas de hacking potenciadas por IA permiten a los atacantes acelerar sus campañas.",
+      "category": "sector",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "ciberseguridad",
+        "AI",
+        "ciberataques"
+      ],
+      "what_changed": "Incremento drástico en las actividades de respuesta a ciberataques.",
+      "why_it_matters": "Se requiere mayor atención y recursos en defensa cibernética.",
+      "sector_impact": "Aumenta la urgencia de fortalecer la seguridad digital."
+    },
+    {
+      "title": "OpenAI y su obsesión por las limitaciones en la velocidad de IA",
+      "summary": "OpenAI cree que 'perplejidad' podría ayudar a poner un límite de velocidad en la IA; investigadores ven puntos ciegos.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "OpenAI",
+        "perplejidad",
+        "modelo"
+      ],
+      "what_changed": "Explora nuevos métodos para medir las capacidades de la IA.",
+      "why_it_matters": "Puede informar la discusión sobre el desarrollo seguro de la IA.",
+      "sector_impact": "Influye en la regulación y desarrollo responsable de la tecnología IA."
     }
   ]
 }
