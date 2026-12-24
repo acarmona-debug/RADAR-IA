@@ -1,6 +1,131 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "La popular app de tareas Things ahora funciona con ChatGPT y Claude",
+          "summary": "Los usuarios pueden pedir a su asistente de IA preferido que cree tareas, organice proyectos y gestione sus horarios en Things.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "ChatGPT",
+            "Claude",
+            "productividad"
+          ],
+          "what_changed": "Integración de asistentes de IA en la app de tareas.",
+          "why_it_matters": "Facilita la gestión de tareas mediante intuitivas interacciones con IA.",
+          "sector_impact": "Aumenta la eficiencia en la organización personal y profesional."
+        },
+        {
+          "title": "70 de nuestros consejos y sugerencias útiles de IA para 2026",
+          "summary": "Google comparte 70 tips para maximizar el uso de Gemini, Gemini Notebook, modo IA en búsqueda y más.",
+          "category": "tool",
+          "source_name": "Google AI",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "Gemini",
+            "tips",
+            "optimización"
+          ],
+          "what_changed": "Publicación de consejos prácticos para usar herramientas de IA.",
+          "why_it_matters": "Ayuda a los usuarios a ser más productivos con herramientas de IA.",
+          "sector_impact": "Mejora la adopción y uso de tecnología AI en la vida diaria."
+        },
+        {
+          "title": "Proton se enfrenta a Google Translate con un servicio de traducción centrado en la privacidad",
+          "summary": "Un servicio de IA que traduce textos, imágenes y documentos sin retener el contenido de los usuarios.",
+          "category": "tool",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "traducción",
+            "privacidad",
+            "IA"
+          ],
+          "what_changed": "Lanzamiento de un servicio de traducción enfocado en la privacidad.",
+          "why_it_matters": "Ofrece una alternativa segura a los servicios existentes.",
+          "sector_impact": "Potencia la confianza en el uso de servicios de traducción de IA."
+        },
+        {
+          "title": "Desarrolladores de GitHub comparten habilidades de Copilot que usan a diario",
+          "summary": "Empleados de GitHub muestran cómo automatizan su trabajo usando Copilot.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "Copilot",
+            "automación",
+            "desarrollo"
+          ],
+          "what_changed": "Compartición de experiencias sobre el uso de Copilot en el desarrollo.",
+          "why_it_matters": "Fomenta el aprendizaje de mejores prácticas de automatización.",
+          "sector_impact": "Optimiza la productividad en el desarrollo de software."
+        },
+        {
+          "title": "Earendil lanza Pi Roam, un sistema operativo agentic de código abierto",
+          "summary": "Una plataforma que permite la creación y gestión de sistemas operativos dirigidos por IA.",
+          "category": "framework",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "sistema operativo",
+            "open source",
+            "agentes"
+          ],
+          "what_changed": "Lanzamiento de un sistema operativo de código abierto especializado.",
+          "why_it_matters": "Facilita el acceso a tecnología innovadora para desarrolladores.",
+          "sector_impact": "Amplía la infraestructura para desarrollos de IA."
+        },
+        {
+          "title": "Anthropic opera con cientos de miles de agentes de IA",
+          "summary": "La primera empresa de IA que cotiza en bolsa gestiona agentes IA a gran escala.",
+          "category": "sector",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "relevance_score": 5,
+          "status": "new",
+          "tags": [
+            "agentes",
+            "operaciones",
+            "IA"
+          ],
+          "what_changed": "Desarrollo acelerado de IA operando con agentes múltiples.",
+          "why_it_matters": "Define el futuro de la operación de empresas basadas en IA.",
+          "sector_impact": "Revoluciona el funcionamiento de sectores gestionados por IA."
+        },
+        {
+          "title": "Compania de Palo Alto Networks adquiere Terra Security para enfrentar amenazas de seguridad de IA",
+          "summary": "La compra permitirá a las organizaciones proteger sus sistemas antes de que sean atacados por IA.",
+          "category": "sector",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "relevance_score": 4,
+          "status": "new",
+          "tags": [
+            "seguridad",
+            "IA",
+            "adquisición"
+          ],
+          "what_changed": "Adquisición para fortalecer la seguridad frente a amenazas emergentes.",
+          "why_it_matters": "Aumenta la protección contra ciberataques de IA.",
+          "sector_impact": "Fortalece la ciberseguridad en múltiples sectores."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "executive_title": "Radar Diario de IA - 21 de Diciembre de 2026",
       "items": [
@@ -757,148 +882,6 @@
           "what_changed": "Se concluye que los sistemas optimizados de un solo agente a menudo son superiores.",
           "why_it_matters": "Aporta claridad sobre la estrategia óptima en la arquitectura de agentes.",
           "sector_impact": "Afecta la forma en que se diseñan y implementan sistemas de IA en diversas aplicaciones."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "executive_title": "Radar Diario de IA - Innovaciones y Avances",
-      "items": [
-        {
-          "title": "Marketing-Bench: Evaluando Capacidades de Marketing de Modelos y Agentes",
-          "summary": "Una nueva herramienta, Marketing-Bench, permite evaluar modelos de IA en aplicaciones de marketing, introduciendo una evaluación verificada de tareas generativas y discriminativas.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2611.32012",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "marketing",
-            "benchmark",
-            "evaluación"
-          ],
-          "what_changed": "Presenta un conjunto de evaluación para medir capacidades de marketing con modelos de IA.",
-          "why_it_matters": "Ofrece un marco objetivo para evaluar y mejorar el rendimiento de modelos de marketing en el mundo real.",
-          "sector_impact": "Elevado; crucial para mejorar las estrategias de marketing impulsadas por IA."
-        },
-        {
-          "title": "AdaExplore: Generación de Kernels Eficiente a Través de Adaptación Basada en Fallos",
-          "summary": "AdaExplore mejora la generación de código kernel mediante un enfoque de adaptación impulsada por la retroalimentación de ejecución y búsqueda de diversidad.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2604.16625",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "auto-mejora",
-            "kernels",
-            "adaptación"
-          ],
-          "what_changed": "Introduce un marco que permite la adaptación de código en tiempo real.",
-          "why_it_matters": "Maximiza la eficiencia en la generación de kernels al aprender de los errores previos.",
-          "sector_impact": "Moderado a alto; relevante para el desarrollo de software y computación de alto rendimiento."
-        },
-        {
-          "title": "FoamRSI: Evolución Dual para Simulación de CFD",
-          "summary": "FoamRSI permite la auto-mejora en simulaciones de dinámica de fluidos, optimizando la generación de tareas en un marco recursivo.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.23954",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "CFD",
-            "simulación",
-            "auto-mejora"
-          ],
-          "what_changed": "Introduce técnicas de auto-mejora para facilitar tareas complejas en dinámica de fluidos.",
-          "why_it_matters": "Reduce la necesidad de intervención manual y mejora la precisión en simulaciones complejas.",
-          "sector_impact": "Alto; esencial para la ingeniería y la investigación científica."
-        },
-        {
-          "title": "Scraping with Jev: Extracción Híbrida de Datos Web",
-          "summary": "Una nueva metodología para mejorar la extracción de datos web usando un modelo de decisiones estructuradas que optimiza el rendimiento.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.23053",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "scraping",
-            "extracción de datos",
-            "optimización"
-          ],
-          "what_changed": "Proporciona un enfoque híbrido que combina modelos determinístas con LLMs para una extracción de datos más eficiente.",
-          "why_it_matters": "Disminuye costos y mejora la precisión en los datos extraídos.",
-          "sector_impact": "Moderado; significativo para marketing, investigación y análisis de datos."
-        },
-        {
-          "title": "DataAmbigBench: Evaluando el Razonamiento Conciente de Ambigüedad en Análisis de Datos",
-          "summary": "DataAmbigBench es un nuevo banco de pruebas que permite evaluar modelos de IA en su capacidad de manejar consultas ambiguas en análisis de datos.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.24662",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "análisis de datos",
-            "benchmark",
-            "razonamiento"
-          ],
-          "what_changed": "Introduce métricas para medir la precisión de los modelos en condiciones ambiguas.",
-          "why_it_matters": "Ayuda a los desarrolladores a construir soluciones más robustas para el análisis de datos del mundo real.",
-          "sector_impact": "Alto; crítico para la ciencia de datos y la toma de decisiones informadas."
-        },
-        {
-          "title": "PhysAgentGym: Evaluadores de Leyes Físicas para Entrenamiento de Agentes de Razonamiento de Código",
-          "summary": "PhysAgentGym propone un entorno para entrenar agentes de IA en simulaciones físicas, utilizando leyes físicas como verificación automática.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.23406",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "simulación",
-            "entrenamiento",
-            "física"
-          ],
-          "what_changed": "Utiliza verificadores basados en principios físicos para garantizar la correcta ejecución de trayectorias.",
-          "why_it_matters": "Reduce la dependencia de anotaciones humanas en el entrenamiento de modelos de razonamiento de código.",
-          "sector_impact": "Moderado; útil para la educación y aplicaciones en ingeniería."
-        },
-        {
-          "title": "Code2World: Generación de Código Visual para Modelos de Mundo Interactivo",
-          "summary": "Code2World es un innovador modelo que mejora la predicción de interfaces de usuario a través de la generación de código renderizable.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2602.09856",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "interacción de usuario",
-            "generación de código",
-            "AI"
-          ],
-          "what_changed": "Facilita una predicción más precisa del estado UI mediante la generación de código basado en contexto visual.",
-          "why_it_matters": "Code2World es un innovador modelo que mejora la predicción de interfaces de usuario a través de la generación de código renderizable.",
-          "sector_impact": "Alto; relevante para el desarrollo de aplicaciones y diseño de interfaces."
-        },
-        {
-          "title": "An Evidence-Constrained Multi-Agent Framework for Auditable Mechanical Design",
-          "summary": "Propuesta de un nuevo marco que permite la auditoría en el diseño mecánico a través de agentes de IA con verificación de bucles cerrados.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.22966",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "diseño mecánico",
-            "auditoría",
-            "verificación"
-          ],
-          "what_changed": "Introduce mecanismos de auditoría y verificación automáticos para el diseño mecánico.",
-          "why_it_matters": "Propuesta de un nuevo marco que permite la auditoría en el diseño mecánico a través de agentes de IA con verificación de bucles cerrados.",
-          "sector_impact": "Moderado; esencial en ingenierías y desarrollo de productos."
         }
       ]
     }

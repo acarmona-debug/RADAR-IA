@@ -1,144 +1,127 @@
 {
-  "date": "2026-12-23",
-  "executive_title": "Radar Diario de IA - 21 de Diciembre de 2026",
-  "intro_message": "En este radar, presentamos los últimos avances y herramientas relevantes en el campo de la inteligencia artificial.",
-  "opening_message": "La automatización, integración de nuevas características y el desarrollo de modelos son claves en el progreso tecnológico actual.",
+  "date": "2026-12-24",
+  "executive_title": "Radar Diario de IA",
+  "intro_message": "Las últimas novedades en herramientas, modelos y automatización de IA.",
+  "opening_message": "Este informe destaca las innovaciones más relevantes en el campo de la inteligencia artificial, enfocándose en las herramientas y características que impulsan la automatización y la integración en diversos sectores.",
   "items": [
     {
-      "title": "Anthropic lanza nuevos modelos Sonnet y Opus con habilidades 3D mejoradas",
-      "summary": "Los nuevos modelos ofrecen habilidades mejoradas para tareas 3D.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "relevance_score": 11,
-      "status": "new",
-      "tags": [
-        "modelos",
-        "AI",
-        "3D"
-      ],
-      "what_changed": "Se introdujeron capacidades mejoradas en los modelos.",
-      "why_it_matters": "Estas mejoras permiten aplicaciones más avanzadas para la creación y manipulación de entornos 3D.",
-      "sector_impact": "Aumenta la competencia en modelos de IA para diseño y gaming."
-    },
-    {
-      "title": "OpenAI busca socios para GPT-Ada, un potente modelo de IA no lanzado",
-      "summary": "OpenAI está buscando colaboradores para probar su modelo GPT-Ada.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "relevance_score": 9,
-      "status": "new",
-      "tags": [
-        "OpenAI",
-        "GPT-Ada",
-        "colaboración"
-      ],
-      "what_changed": "Se invita a desarrolladores a colaborar en pruebas.",
-      "why_it_matters": "Puede revolucionar aplicaciones en diversas áreas con su lanzamiento.",
-      "sector_impact": "Impacto significativo en el desarrollo de aplicaciones de IA."
-    },
-    {
-      "title": "Cognition lleva a su agente de codificación AI Devin a iPhone y iPad",
-      "summary": "Los desarrolladores pueden delegar tareas de codificación y revisar solicitudes de cambios desde sus dispositivos móviles.",
+      "title": "La popular app de tareas Things ahora funciona con ChatGPT y Claude",
+      "summary": "Los usuarios pueden pedir a su asistente de IA preferido que cree tareas, organice proyectos y gestione sus horarios en Things.",
       "category": "tool",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "relevance_score": 8,
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "herramienta",
-        "codificación",
-        "movilidad"
+        "ChatGPT",
+        "Claude",
+        "productividad"
       ],
-      "what_changed": "El agente de codificación ahora está disponible en dispositivos móviles.",
-      "why_it_matters": "Facilita el trabajo de los desarrolladores en cualquier momento y lugar.",
-      "sector_impact": "Mejora la accesibilidad y eficiencia en el desarrollo de software."
+      "what_changed": "Integración de asistentes de IA en la app de tareas.",
+      "why_it_matters": "Facilita la gestión de tareas mediante intuitivas interacciones con IA.",
+      "sector_impact": "Aumenta la eficiencia en la organización personal y profesional."
     },
     {
-      "title": "Un agente de análisis de datos que puede aprender entre solicitudes",
-      "summary": "Primer paso hacia un agente de análisis auto-mejorado.",
+      "title": "70 de nuestros consejos y sugerencias útiles de IA para 2026",
+      "summary": "Google comparte 70 tips para maximizar el uso de Gemini, Gemini Notebook, modo IA en búsqueda y más.",
+      "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "Gemini",
+        "tips",
+        "optimización"
+      ],
+      "what_changed": "Publicación de consejos prácticos para usar herramientas de IA.",
+      "why_it_matters": "Ayuda a los usuarios a ser más productivos con herramientas de IA.",
+      "sector_impact": "Mejora la adopción y uso de tecnología AI en la vida diaria."
+    },
+    {
+      "title": "Proton se enfrenta a Google Translate con un servicio de traducción centrado en la privacidad",
+      "summary": "Un servicio de IA que traduce textos, imágenes y documentos sin retener el contenido de los usuarios.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "traducción",
+        "privacidad",
+        "IA"
+      ],
+      "what_changed": "Lanzamiento de un servicio de traducción enfocado en la privacidad.",
+      "why_it_matters": "Ofrece una alternativa segura a los servicios existentes.",
+      "sector_impact": "Potencia la confianza en el uso de servicios de traducción de IA."
+    },
+    {
+      "title": "Desarrolladores de GitHub comparten habilidades de Copilot que usan a diario",
+      "summary": "Empleados de GitHub muestran cómo automatizan su trabajo usando Copilot.",
       "category": "tool",
       "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "relevance_score": 8,
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "Copilot",
+        "automación",
+        "desarrollo"
+      ],
+      "what_changed": "Compartición de experiencias sobre el uso de Copilot en el desarrollo.",
+      "why_it_matters": "Fomenta el aprendizaje de mejores prácticas de automatización.",
+      "sector_impact": "Optimiza la productividad en el desarrollo de software."
+    },
+    {
+      "title": "Earendil lanza Pi Roam, un sistema operativo agentic de código abierto",
+      "summary": "Una plataforma que permite la creación y gestión de sistemas operativos dirigidos por IA.",
+      "category": "framework",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "sistema operativo",
+        "open source",
+        "agentes"
+      ],
+      "what_changed": "Lanzamiento de un sistema operativo de código abierto especializado.",
+      "why_it_matters": "Facilita el acceso a tecnología innovadora para desarrolladores.",
+      "sector_impact": "Amplía la infraestructura para desarrollos de IA."
+    },
+    {
+      "title": "Anthropic opera con cientos de miles de agentes de IA",
+      "summary": "La primera empresa de IA que cotiza en bolsa gestiona agentes IA a gran escala.",
+      "category": "sector",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "relevance_score": 5,
       "status": "new",
       "tags": [
         "agentes",
-        "analítica",
-        "auto-mejora"
+        "operaciones",
+        "IA"
       ],
-      "what_changed": "Se explora la capacidad de mejorar desde la experiencia previa.",
-      "why_it_matters": "Los agentes más inteligentes pueden optimizar procesos analíticos.",
-      "sector_impact": "Impulsa la eficiencia en la toma de decisiones basadas en datos."
+      "what_changed": "Desarrollo acelerado de IA operando con agentes múltiples.",
+      "why_it_matters": "Define el futuro de la operación de empresas basadas en IA.",
+      "sector_impact": "Revoluciona el funcionamiento de sectores gestionados por IA."
     },
     {
-      "title": "OpenAI afloja restricciones en sus modelos para profesionales de ciberseguridad",
-      "summary": "Se lanzó un nuevo modelo de ciberseguridad diseñado para ayudar a los defensores a corregir sistemas más rápido.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "ciberseguridad",
-        "OpenAI",
-        "modelo"
-      ],
-      "what_changed": "Restricciones para modelos de ciberseguridad han sido reducidas.",
-      "why_it_matters": "Facilita la capacidad de respuesta ante ciberataques.",
-      "sector_impact": "Aumenta la efectividad en la protección de datos."
-    },
-    {
-      "title": "Git 2.98 mejora la velocidad de sincronización en repositorios grandes",
-      "summary": "Mejoras en el rendimiento al compartir objetos entre repositorios.",
-      "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "herramienta",
-        "Git",
-        "rendimiento"
-      ],
-      "what_changed": "Se mejoró la eficiencia en las sincronizaciones.",
-      "why_it_matters": "Permite a los equipos trabajar de manera más rápida y eficiente.",
-      "sector_impact": "Optimiza la colaboración en el desarrollo de software."
-    },
-    {
-      "title": "AI protagoniza un aumento del 3,000% en llamadas de respuesta a ciberataques",
-      "summary": "Las herramientas de hacking potenciadas por IA permiten a los atacantes acelerar sus campañas.",
+      "title": "Compania de Palo Alto Networks adquiere Terra Security para enfrentar amenazas de seguridad de IA",
+      "summary": "La compra permitirá a las organizaciones proteger sus sistemas antes de que sean atacados por IA.",
       "category": "sector",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "relevance_score": 8,
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "relevance_score": 4,
       "status": "new",
       "tags": [
-        "ciberseguridad",
-        "AI",
-        "ciberataques"
+        "seguridad",
+        "IA",
+        "adquisición"
       ],
-      "what_changed": "Incremento drástico en las actividades de respuesta a ciberataques.",
-      "why_it_matters": "Se requiere mayor atención y recursos en defensa cibernética.",
-      "sector_impact": "Aumenta la urgencia de fortalecer la seguridad digital."
-    },
-    {
-      "title": "OpenAI y su obsesión por las limitaciones en la velocidad de IA",
-      "summary": "OpenAI cree que 'perplejidad' podría ayudar a poner un límite de velocidad en la IA; investigadores ven puntos ciegos.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "OpenAI",
-        "perplejidad",
-        "modelo"
-      ],
-      "what_changed": "Explora nuevos métodos para medir las capacidades de la IA.",
-      "why_it_matters": "Puede informar la discusión sobre el desarrollo seguro de la IA.",
-      "sector_impact": "Influye en la regulación y desarrollo responsable de la tecnología IA."
+      "what_changed": "Adquisición para fortalecer la seguridad frente a amenazas emergentes.",
+      "why_it_matters": "Aumenta la protección contra ciberataques de IA.",
+      "sector_impact": "Fortalece la ciberseguridad en múltiples sectores."
     }
   ]
 }
