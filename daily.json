@@ -1,127 +1,127 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Las últimas novedades en herramientas, modelos y automatización de IA.",
-  "opening_message": "Este informe destaca las innovaciones más relevantes en el campo de la inteligencia artificial, enfocándose en las herramientas y características que impulsan la automatización y la integración en diversos sectores.",
+  "intro_message": "Este radar diario resume las innovaciones recientes y herramientas en el campo de la inteligencia artificial, proporcionando información valiosa para developers y profesionales del área.",
+  "opening_message": "A continuación, se presentan los avances más significativos, priorizando herramientas, modelos y frameworks que impactan directamente en la automatización y la desarrollo de AI.",
   "items": [
     {
-      "title": "La popular app de tareas Things ahora funciona con ChatGPT y Claude",
-      "summary": "Los usuarios pueden pedir a su asistente de IA preferido que cree tareas, organice proyectos y gestione sus horarios en Things.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "relevance_score": 7,
+      "title": "Ctx2Skill: Un nuevo marco para el aprendizaje de contexto",
+      "summary": "Un marco que permite a los modelos de lenguaje aprender habilidades contextuales sin supervisión. Mejora el rendimiento en el aprendizaje contextual.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2604.27660",
+      "relevance_score": 8,
       "status": "new",
       "tags": [
-        "ChatGPT",
-        "Claude",
-        "productividad"
-      ],
-      "what_changed": "Integración de asistentes de IA en la app de tareas.",
-      "why_it_matters": "Facilita la gestión de tareas mediante intuitivas interacciones con IA.",
-      "sector_impact": "Aumenta la eficiencia en la organización personal y profesional."
-    },
-    {
-      "title": "70 de nuestros consejos y sugerencias útiles de IA para 2026",
-      "summary": "Google comparte 70 tips para maximizar el uso de Gemini, Gemini Notebook, modo IA en búsqueda y más.",
-      "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "Gemini",
-        "tips",
-        "optimización"
-      ],
-      "what_changed": "Publicación de consejos prácticos para usar herramientas de IA.",
-      "why_it_matters": "Ayuda a los usuarios a ser más productivos con herramientas de IA.",
-      "sector_impact": "Mejora la adopción y uso de tecnología AI en la vida diaria."
-    },
-    {
-      "title": "Proton se enfrenta a Google Translate con un servicio de traducción centrado en la privacidad",
-      "summary": "Un servicio de IA que traduce textos, imágenes y documentos sin retener el contenido de los usuarios.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "traducción",
-        "privacidad",
+        "aprendizaje automático",
+        "marco",
         "IA"
       ],
-      "what_changed": "Lanzamiento de un servicio de traducción enfocado en la privacidad.",
-      "why_it_matters": "Ofrece una alternativa segura a los servicios existentes.",
-      "sector_impact": "Potencia la confianza en el uso de servicios de traducción de IA."
+      "what_changed": "Introducción del marco Ctx2Skill.",
+      "why_it_matters": "Facilita el aprendizaje de habilidades contextuales en modelos de lenguaje, aumentando su efectividad.",
+      "sector_impact": "Mejora en la aplicación de modelos en tareas complejas."
     },
     {
-      "title": "Desarrolladores de GitHub comparten habilidades de Copilot que usan a diario",
-      "summary": "Empleados de GitHub muestran cómo automatizan su trabajo usando Copilot.",
-      "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "Copilot",
-        "automación",
-        "desarrollo"
-      ],
-      "what_changed": "Compartición de experiencias sobre el uso de Copilot en el desarrollo.",
-      "why_it_matters": "Fomenta el aprendizaje de mejores prácticas de automatización.",
-      "sector_impact": "Optimiza la productividad en el desarrollo de software."
-    },
-    {
-      "title": "Earendil lanza Pi Roam, un sistema operativo agentic de código abierto",
-      "summary": "Una plataforma que permite la creación y gestión de sistemas operativos dirigidos por IA.",
+      "title": "CoMATE: Consolidación de memoria para la exploración interactiva",
+      "summary": "Framework diseñado para mejorar el rendimiento a largo plazo de los agentes mediante la consolidación de memoria evidencial.",
       "category": "framework",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "relevance_score": 5,
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.38711",
+      "relevance_score": 8,
       "status": "new",
       "tags": [
-        "sistema operativo",
-        "open source",
+        "memoria",
+        "exploración",
         "agentes"
       ],
-      "what_changed": "Lanzamiento de un sistema operativo de código abierto especializado.",
-      "why_it_matters": "Facilita el acceso a tecnología innovadora para desarrolladores.",
-      "sector_impact": "Amplía la infraestructura para desarrollos de IA."
+      "what_changed": "Se introduce una nueva metodología para la consolidación de memoria.",
+      "why_it_matters": "Mejora la capacidad de los agentes para realizar tareas complejas a largo plazo.",
+      "sector_impact": "Aumenta la eficacia en la intervención de agentes inteligentes en entornos interactivos."
     },
     {
-      "title": "Anthropic opera con cientos de miles de agentes de IA",
-      "summary": "La primera empresa de IA que cotiza en bolsa gestiona agentes IA a gran escala.",
-      "category": "sector",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "relevance_score": 5,
+      "title": "BioBot: Sistema de QA mejorado para el aprendizaje biomedico",
+      "summary": "Un sistema de preguntas y respuestas que combina IA y un enfoque de recuperación de información para facilitar el aprendizaje biomedico.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.39217",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "agentes",
-        "operaciones",
+        "biomedicina",
+        "IA",
+        "aprendizaje"
+      ],
+      "what_changed": "Desarrollo de BioBot como herramienta educativa.",
+      "why_it_matters": "Facilita el acceso a información biomedica, mejorando la educación y la comprensión.",
+      "sector_impact": "Transforma cómo los estudiantes interactúan y aprenden sobre biomedicina."
+    },
+    {
+      "title": "Session Master Kit: Mantenimiento de un ciclo autónomo",
+      "summary": "Kit de coordinación de código abierto para mantener un ciclo autónomo entre los agentes de LLM.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.39690",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "autonomía",
+        "gestión de sesiones",
         "IA"
       ],
-      "what_changed": "Desarrollo acelerado de IA operando con agentes múltiples.",
-      "why_it_matters": "Define el futuro de la operación de empresas basadas en IA.",
-      "sector_impact": "Revoluciona el funcionamiento de sectores gestionados por IA."
+      "what_changed": "Introducción de un kit para la gestión de sesiones entre agentes.",
+      "why_it_matters": "Permite que varios proyectos se ejecuten simultáneamente y mejora la eficiencia.",
+      "sector_impact": "Optimiza flujos de trabajo en entornos de desarrollo complejo."
     },
     {
-      "title": "Compania de Palo Alto Networks adquiere Terra Security para enfrentar amenazas de seguridad de IA",
-      "summary": "La compra permitirá a las organizaciones proteger sus sistemas antes de que sean atacados por IA.",
-      "category": "sector",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "relevance_score": 4,
+      "title": "CAMSPER: Plataforma gobernada para ciencia intensiva de datos",
+      "summary": "Una plataforma de IA que permite la exploración y investigación científica apoyada por agentes.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.39236",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "seguridad",
+        "ciencia",
         "IA",
-        "adquisición"
+        "plataforma"
       ],
-      "what_changed": "Adquisición para fortalecer la seguridad frente a amenazas emergentes.",
-      "why_it_matters": "Aumenta la protección contra ciberataques de IA.",
-      "sector_impact": "Fortalece la ciberseguridad en múltiples sectores."
+      "what_changed": "Desarrollo de una nueva plataforma para la investigación científica.",
+      "why_it_matters": "Facilita la colaboración y mejora la gestión de proyectos científicos.",
+      "sector_impact": "Transforma la investigación científica mediante la automatización y el uso de IA."
+    },
+    {
+      "title": "Memory as Program: Nuevas bases para la experiencia de agentes LLM",
+      "summary": "Proporciona a los agentes de IA la capacidad de ejecutar su experiencia pasada como programas en lugar de solo revisarla.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.38570",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "memoria",
+        "modelo",
+        "IA"
+      ],
+      "what_changed": "Introducción del marco MemAP para el uso de memoria.",
+      "why_it_matters": "Optimiza cómo los agentes utilizan su experiencia y toman decisiones.",
+      "sector_impact": "Mejora el rendimiento de los agentes en diversas aplicaciones."
+    },
+    {
+      "title": "DuplexCUA-Bench: Un nuevo marco para evaluar agentes de voz",
+      "summary": "Nuevo benchmark para evaluar agentes de voz en tareas de computadora utilizando interacción en tiempo real.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.32416",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "evaluación",
+        "agentes de voz",
+        "IA"
+      ],
+      "what_changed": "Desarrollo de un nuevo benchmark para la evaluación de agentes de voz.",
+      "why_it_matters": "Mejora la interacción natural entre humanos y máquinas.",
+      "sector_impact": "Transforma cómo se evalúan y mejoran los agentes de voz."
     }
   ]
 }

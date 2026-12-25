@@ -1,6 +1,131 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Ctx2Skill: Un nuevo marco para el aprendizaje de contexto",
+          "summary": "Un marco que permite a los modelos de lenguaje aprender habilidades contextuales sin supervisión. Mejora el rendimiento en el aprendizaje contextual.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2604.27660",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "aprendizaje automático",
+            "marco",
+            "IA"
+          ],
+          "what_changed": "Introducción del marco Ctx2Skill.",
+          "why_it_matters": "Facilita el aprendizaje de habilidades contextuales en modelos de lenguaje, aumentando su efectividad.",
+          "sector_impact": "Mejora en la aplicación de modelos en tareas complejas."
+        },
+        {
+          "title": "CoMATE: Consolidación de memoria para la exploración interactiva",
+          "summary": "Framework diseñado para mejorar el rendimiento a largo plazo de los agentes mediante la consolidación de memoria evidencial.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.38711",
+          "relevance_score": 8,
+          "status": "new",
+          "tags": [
+            "memoria",
+            "exploración",
+            "agentes"
+          ],
+          "what_changed": "Se introduce una nueva metodología para la consolidación de memoria.",
+          "why_it_matters": "Mejora la capacidad de los agentes para realizar tareas complejas a largo plazo.",
+          "sector_impact": "Aumenta la eficacia en la intervención de agentes inteligentes en entornos interactivos."
+        },
+        {
+          "title": "BioBot: Sistema de QA mejorado para el aprendizaje biomedico",
+          "summary": "Un sistema de preguntas y respuestas que combina IA y un enfoque de recuperación de información para facilitar el aprendizaje biomedico.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.39217",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "biomedicina",
+            "IA",
+            "aprendizaje"
+          ],
+          "what_changed": "Desarrollo de BioBot como herramienta educativa.",
+          "why_it_matters": "Facilita el acceso a información biomedica, mejorando la educación y la comprensión.",
+          "sector_impact": "Transforma cómo los estudiantes interactúan y aprenden sobre biomedicina."
+        },
+        {
+          "title": "Session Master Kit: Mantenimiento de un ciclo autónomo",
+          "summary": "Kit de coordinación de código abierto para mantener un ciclo autónomo entre los agentes de LLM.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.39690",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "autonomía",
+            "gestión de sesiones",
+            "IA"
+          ],
+          "what_changed": "Introducción de un kit para la gestión de sesiones entre agentes.",
+          "why_it_matters": "Permite que varios proyectos se ejecuten simultáneamente y mejora la eficiencia.",
+          "sector_impact": "Optimiza flujos de trabajo en entornos de desarrollo complejo."
+        },
+        {
+          "title": "CAMSPER: Plataforma gobernada para ciencia intensiva de datos",
+          "summary": "Una plataforma de IA que permite la exploración y investigación científica apoyada por agentes.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.39236",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "ciencia",
+            "IA",
+            "plataforma"
+          ],
+          "what_changed": "Desarrollo de una nueva plataforma para la investigación científica.",
+          "why_it_matters": "Facilita la colaboración y mejora la gestión de proyectos científicos.",
+          "sector_impact": "Transforma la investigación científica mediante la automatización y el uso de IA."
+        },
+        {
+          "title": "Memory as Program: Nuevas bases para la experiencia de agentes LLM",
+          "summary": "Proporciona a los agentes de IA la capacidad de ejecutar su experiencia pasada como programas en lugar de solo revisarla.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.38570",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "memoria",
+            "modelo",
+            "IA"
+          ],
+          "what_changed": "Introducción del marco MemAP para el uso de memoria.",
+          "why_it_matters": "Optimiza cómo los agentes utilizan su experiencia y toman decisiones.",
+          "sector_impact": "Mejora el rendimiento de los agentes en diversas aplicaciones."
+        },
+        {
+          "title": "DuplexCUA-Bench: Un nuevo marco para evaluar agentes de voz",
+          "summary": "Nuevo benchmark para evaluar agentes de voz en tareas de computadora utilizando interacción en tiempo real.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.32416",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "evaluación",
+            "agentes de voz",
+            "IA"
+          ],
+          "what_changed": "Desarrollo de un nuevo benchmark para la evaluación de agentes de voz.",
+          "why_it_matters": "Mejora la interacción natural entre humanos y máquinas.",
+          "sector_impact": "Transforma cómo se evalúan y mejoran los agentes de voz."
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -764,124 +889,6 @@
           "what_changed": "Lanzamiento de EmbeddingGemma para biomedicina.",
           "why_it_matters": "Facilita investigaciones más rápidas y efectivas en el campo biomédico.",
           "sector_impact": "Acelera el desarrollo de soluciones de salud basadas en IA."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "executive_title": "Radar Diario de IA - Actualizaciones y Desarrollos",
-      "items": [
-        {
-          "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
-          "summary": "Introducción de Tool Primitives que permite una comunicación más natural entre herramientas y modelos de lenguaje, mejorando la eficiencia y reducción de costos API.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2609.01736",
-          "relevance_score": 8,
-          "status": "new",
-          "tags": [
-            "tool",
-            "automation"
-          ],
-          "what_changed": "Se propone una arquitectura que mejora la invocación de herramientas mediante lenguaje natural.",
-          "why_it_matters": "Facilita la integración de diversas herramientas, haciendo el proceso más intuitivo y eficiente.",
-          "sector_impact": "Transforma el uso de modelos de lenguaje en aplicaciones del mundo real."
-        },
-        {
-          "title": "Project Alicization Technical Report: Building ALICE",
-          "summary": "ALICE es un compañero de IA modulable que gestiona la interacción de voz de manera efectiva y ha alcanzado puntuaciones altas en pruebas de diálogo en vivo.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.28911",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "voice agent",
-            "automation"
-          ],
-          "what_changed": "Implementación de un runtime de voz que permite una interacción más natural y efectiva.",
-          "why_it_matters": "Mejora significativamente la experiencia del usuario en interacciones con agentes de voz.",
-          "sector_impact": "Aumenta la eficacia en aplicaciones de voz en diversas industrias."
-        },
-        {
-          "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-          "summary": "PRISM-DS permite alinear las elecciones de modelado con características específicas de datos, mejorando la extracción de habilidades relevantes para la ciencia de datos.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.27692",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "data science",
-            "tool"
-          ],
-          "what_changed": "Cierre del bucle entre perfilado y recuperación de habilidades en el flujo de trabajo.",
-          "why_it_matters": "Optimiza la eficiencia en la ingeniería de datos y mejora los resultados de los modelos.",
-          "sector_impact": "Revoluciona los procesos de ciencia de datos mediante una mayor precisión y eficiencia."
-        },
-        {
-          "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
-          "summary": "SWELSP integra el Protocolo de Servidor de Lenguaje a los flujos de trabajo existentes de los agentes, optimizando la navegación y reduciendo costos de API.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.29124",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "coding",
-            "navigation"
-          ],
-          "what_changed": "Se presenta una interfaz de navegación indexada por símbolos para mejorar la exploración de código.",
-          "why_it_matters": "Aumenta la eficiencia en la codificación y reduce los costos operativos.",
-          "sector_impact": "Impacta en el desarrollo de software al optimizar la búsqueda y recuperación de información."
-        },
-        {
-          "title": "Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents",
-          "summary": "AHA propone un método de investigación automática para descubrir vulnerabilidades en agentes de producción mediante un enfoque de red de conceptos de vulnerabilidad.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2607.11698",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "security",
-            "automation"
-          ],
-          "what_changed": "Introducción de un loop de autoresearch que registra conceptos de vulnerabilidad.",
-          "why_it_matters": "Mejora la seguridad y robustez de los modelos en producción.",
-          "sector_impact": "Aumenta la confiabilidad en la implementación de IA en entornos críticos."
-        },
-        {
-          "title": "Long-Horizon Analog Design Bench",
-          "summary": "Se introduce un benchmark para evaluar agentes en diseño de circuitos analógicos, mejorando la medición de resultados en tareas extendidas.",
-          "category": "sector",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2609.33356",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "engineering",
-            "benchmarking"
-          ],
-          "what_changed": "Se lanzan 50 tareas de diseño analógico a nivel de transistor para evaluar el rendimiento.",
-          "why_it_matters": "Permite una evaluación más precisa de los agentes en tareas prolongadas y complejas.",
-          "sector_impact": "Ayuda a optimizar el diseño de circuitos en la industria electrónica."
-        },
-        {
-          "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
-          "summary": "Examina si los sistemas multi-agente superan a los sistemas de un solo agente, encontrando que a menudo el sistema de un solo agente es más eficaz.",
-          "category": "sector",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.28759",
-          "relevance_score": 5,
-          "status": "new",
-          "tags": [
-            "ai systems",
-            "development"
-          ],
-          "what_changed": "Se concluye que los sistemas optimizados de un solo agente a menudo son superiores.",
-          "why_it_matters": "Aporta claridad sobre la estrategia óptima en la arquitectura de agentes.",
-          "sector_impact": "Afecta la forma en que se diseñan y implementan sistemas de IA en diversas aplicaciones."
         }
       ]
     }
