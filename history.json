@@ -1,6 +1,131 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "SNAIL: Reconocimiento Automático de Entidades en Bioinformática",
+          "summary": "SNAIL es un nuevo marco que identifica menciones de herramientas y bases de datos en la literatura bioinformática, logrando un F1 score del 94.4%.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2608.19201",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "bioinformática",
+            "reconocimiento de entidades",
+            "IA"
+          ],
+          "what_changed": "Se desarrolló un nuevo marco para mejorar el reconocimiento de entidades en bioinformática.",
+          "why_it_matters": "Facilita la construcción de un catálogo actualizado de herramientas que impactan en la biología moderna.",
+          "sector_impact": "Bioinformática y biología"
+        },
+        {
+          "title": "Adversarial Decision Support Harness (ADSH)",
+          "summary": "ADSH permite una construcción reutilizable de inyecciones de prompts para agentes de IA, aumentando la tasa de éxito en ataques en más del 95%.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.40277",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "agentes",
+            "decisiones adversariales",
+            "seguridad"
+          ],
+          "what_changed": "Introducción de un nuevo sistema para evaluar vulnerabilidades de agentes de IA.",
+          "why_it_matters": "Mejora la seguridad de los modelos de lenguaje frente a ataques adversariales.",
+          "sector_impact": "Seguridad en IA"
+        },
+        {
+          "title": "BV-SALA: Medición Verificable de Ahorros en Modelos de Lenguaje",
+          "summary": "BV-SALA es un SDK que integra mecanismos de optimización con contabilidad de uso, logrando reducciones de costos significativas en aplicaciones de LLM.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.39856",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "economía",
+            "eficiencia",
+            "modelos de lenguaje"
+          ],
+          "what_changed": "Desarrollo de un nuevo marco para medir y verificar ahorros en modelos de lenguaje.",
+          "why_it_matters": "Facilita la evaluación de costos en la implementación de LLMs.",
+          "sector_impact": "Economía y finanzas"
+        },
+        {
+          "title": "WEDex: Modelos Controlando Robots Bimanuales",
+          "summary": "WEDex evalúa modelos que controlan robots con manos de cinco dedos en tareas del mundo real, mostrando resultados mixtos en éxito.",
+          "category": "model",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.40532",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "robotica",
+            "modelos de IA",
+            "automatización"
+          ],
+          "what_changed": "Introducción de un marco para evaluar el control robótico mediante modelos de LLM.",
+          "why_it_matters": "Aporta avances en la robótica y el control de tareas complejas.",
+          "sector_impact": "Robótica"
+        },
+        {
+          "title": "PlayForge: Entrenamiento en Tiempo de Prueba para la Creación de Juegos",
+          "summary": "Se presenta PlayForge, un marco de entrenamiento en línea para la creación de juegos automatizada, mejorando verificación y eficiencia.",
+          "category": "tool",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.40781",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "juegos",
+            "creación automatizada",
+            "IA"
+          ],
+          "what_changed": "Desarrollo de un nuevo sistema para optimizar la creación de juegos con agentes de IA.",
+          "why_it_matters": "Transforma cómo se crean y prueban juegos, especialmente en entornos 2D y 3D.",
+          "sector_impact": "Entretenimiento y tecnología"
+        },
+        {
+          "title": "Continuous Compliance and Automated Assurance para Sistemas de IA Agente",
+          "summary": "Propuesta de un marco arquitectónico para asegurar el cumplimiento continuo en sistemas de IA agentada durante todo su ciclo de vida.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.40308",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "compliance",
+            "IA",
+            "auditoría"
+          ],
+          "what_changed": "Introducción de un nuevo enfoque para mantener evidencia de cumplimiento en IA.",
+          "why_it_matters": "Aborda las limitaciones de los ciclos de auditoría convencionales y mejora la confianza en sistemas de IA.",
+          "sector_impact": "Regulación y tecnología"
+        },
+        {
+          "title": "Trustworthy Agentic AI para Optimización del Diseño Multidisciplinario de Aeronaves",
+          "summary": "Se propone un marco de IA confiable que optimiza el diseño de aeronaves, garantizando transparencia y reproducibilidad en los flujos de trabajo.",
+          "category": "framework",
+          "source_name": "ArXiv AI",
+          "source_url": "https://arxiv.org/abs/2612.39850",
+          "relevance_score": 7,
+          "status": "new",
+          "tags": [
+            "aeronáutica",
+            "optimización",
+            "IA"
+          ],
+          "what_changed": "Desarrollo de un nuevo marco para la automatización en el diseño de aeronaves.",
+          "why_it_matters": "Mejora la eficiencia y confiabilidad en el diseño aeronáutico.",
+          "sector_impact": "Aeronáutica"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "executive_title": "Radar Diario de IA",
       "items": [
@@ -781,114 +906,6 @@
           "what_changed": "Incremento en ventas, apuntando a un lanzamiento en automatización.",
           "why_it_matters": "Potencial para facilitar la productividad laboral con agentes automatizados.",
           "sector_impact": "Automatización negocio"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "summary": "Gemini Titanium es nuestro modelo de ciberseguridad frontera con un rendimiento de última generación para la defensa cibernética.",
-          "category": "model",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "ciberseguridad",
-            "Gemini",
-            "IA"
-          ],
-          "what_changed": "Lanzamiento del modelo Gemini Titanium.",
-          "why_it_matters": "Ofrece un enfoque innovador y efectivo para la defensa cibernética.",
-          "sector_impact": "Mejora la seguridad en entornos digitales."
-        },
-        {
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "summary": "Esta función permite a los usuarios mostrar a ChatGPT lo que hay a su alrededor a través de la cámara de su teléfono.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "ChatGPT",
-            "video",
-            "interacción"
-          ],
-          "what_changed": "Incorporación de chat en vivo mediante video.",
-          "why_it_matters": "Aumenta la interactividad y la utilidad de ChatGPT.",
-          "sector_impact": "Transforma la forma en que se utilizan los modelos de IA en servicios al cliente."
-        },
-        {
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "summary": "Respuestas a preguntas sobre cómo GitHub Copilot selecciona modelos y optimiza revisiones de código.",
-          "category": "framework",
-          "source_name": "GitHub AI",
-          "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "GitHub Copilot",
-            "desarrollo",
-            "automatización"
-          ],
-          "what_changed": "Nuevos enfoques para la selección de modelos en Copilot Fusion.",
-          "why_it_matters": "Mejora la calidad y eficiencia en el proceso de desarrollo de software.",
-          "sector_impact": "Impulsa el desarrollo ágil y la implementación de IA en programación."
-        },
-        {
-          "title": "Claude will now let you trigger tasks and write emails by voice",
-          "summary": "Claude ahora permite activar tareas y redactar correos electrónicos a través de comandos de voz.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Claude",
-            "automatización",
-            "voz"
-          ],
-          "what_changed": "Funcionalidad de activación por voz agregada a Claude.",
-          "why_it_matters": "Aumenta la accesibilidad y eficiencia en la gestión de tareas.",
-          "sector_impact": "Facilita un uso más efectivo de asistentes de IA en entornos laborales."
-        },
-        {
-          "title": "Meta’s Muse wants to be the voice of your app",
-          "summary": "El modelo detrás de Muse ahora está disponible para desarrolladores, facilitando interacciones por voz.",
-          "category": "tool",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "Meta",
-            "desarrollo",
-            "voz"
-          ],
-          "what_changed": "Disponibilidad del modelo para desarrolladores.",
-          "why_it_matters": "Permite la creación de aplicaciones más intuitivas y accesibles.",
-          "sector_impact": "Innovación en la experiencia del usuario en aplicaciones."
-        },
-        {
-          "title": "Introducing EmbeddingGemma for Biomedicine",
-          "summary": "Herramienta para construir búsqueda y clasificación multimodal para biomedicina.",
-          "category": "tool",
-          "source_name": "Google AI",
-          "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-          "relevance_score": 6,
-          "status": "new",
-          "tags": [
-            "biomedicina",
-            "IA",
-            "búsqueda"
-          ],
-          "what_changed": "Lanzamiento de EmbeddingGemma para biomedicina.",
-          "why_it_matters": "Facilita investigaciones más rápidas y efectivas en el campo biomédico.",
-          "sector_impact": "Acelera el desarrollo de soluciones de salud basadas en IA."
         }
       ]
     }

@@ -1,127 +1,127 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Este radar diario resume las innovaciones recientes y herramientas en el campo de la inteligencia artificial, proporcionando información valiosa para developers y profesionales del área.",
-  "opening_message": "A continuación, se presentan los avances más significativos, priorizando herramientas, modelos y frameworks que impactan directamente en la automatización y la desarrollo de AI.",
+  "intro_message": "Actualizaciones importantes sobre herramientas y modelos de IA.",
+  "opening_message": "Aquí tienes las últimas innovaciones y desarrollos que pueden impactar en el mundo de la inteligencia artificial.",
   "items": [
     {
-      "title": "Ctx2Skill: Un nuevo marco para el aprendizaje de contexto",
-      "summary": "Un marco que permite a los modelos de lenguaje aprender habilidades contextuales sin supervisión. Mejora el rendimiento en el aprendizaje contextual.",
+      "title": "SNAIL: Reconocimiento Automático de Entidades en Bioinformática",
+      "summary": "SNAIL es un nuevo marco que identifica menciones de herramientas y bases de datos en la literatura bioinformática, logrando un F1 score del 94.4%.",
       "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2604.27660",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "aprendizaje automático",
-        "marco",
-        "IA"
-      ],
-      "what_changed": "Introducción del marco Ctx2Skill.",
-      "why_it_matters": "Facilita el aprendizaje de habilidades contextuales en modelos de lenguaje, aumentando su efectividad.",
-      "sector_impact": "Mejora en la aplicación de modelos en tareas complejas."
-    },
-    {
-      "title": "CoMATE: Consolidación de memoria para la exploración interactiva",
-      "summary": "Framework diseñado para mejorar el rendimiento a largo plazo de los agentes mediante la consolidación de memoria evidencial.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.38711",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "memoria",
-        "exploración",
-        "agentes"
-      ],
-      "what_changed": "Se introduce una nueva metodología para la consolidación de memoria.",
-      "why_it_matters": "Mejora la capacidad de los agentes para realizar tareas complejas a largo plazo.",
-      "sector_impact": "Aumenta la eficacia en la intervención de agentes inteligentes en entornos interactivos."
-    },
-    {
-      "title": "BioBot: Sistema de QA mejorado para el aprendizaje biomedico",
-      "summary": "Un sistema de preguntas y respuestas que combina IA y un enfoque de recuperación de información para facilitar el aprendizaje biomedico.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.39217",
+      "source_url": "https://arxiv.org/abs/2608.19201",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "biomedicina",
+        "bioinformática",
+        "reconocimiento de entidades",
+        "IA"
+      ],
+      "what_changed": "Se desarrolló un nuevo marco para mejorar el reconocimiento de entidades en bioinformática.",
+      "why_it_matters": "Facilita la construcción de un catálogo actualizado de herramientas que impactan en la biología moderna.",
+      "sector_impact": "Bioinformática y biología"
+    },
+    {
+      "title": "Adversarial Decision Support Harness (ADSH)",
+      "summary": "ADSH permite una construcción reutilizable de inyecciones de prompts para agentes de IA, aumentando la tasa de éxito en ataques en más del 95%.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.40277",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "agentes",
+        "decisiones adversariales",
+        "seguridad"
+      ],
+      "what_changed": "Introducción de un nuevo sistema para evaluar vulnerabilidades de agentes de IA.",
+      "why_it_matters": "Mejora la seguridad de los modelos de lenguaje frente a ataques adversariales.",
+      "sector_impact": "Seguridad en IA"
+    },
+    {
+      "title": "BV-SALA: Medición Verificable de Ahorros en Modelos de Lenguaje",
+      "summary": "BV-SALA es un SDK que integra mecanismos de optimización con contabilidad de uso, logrando reducciones de costos significativas en aplicaciones de LLM.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.39856",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "economía",
+        "eficiencia",
+        "modelos de lenguaje"
+      ],
+      "what_changed": "Desarrollo de un nuevo marco para medir y verificar ahorros en modelos de lenguaje.",
+      "why_it_matters": "Facilita la evaluación de costos en la implementación de LLMs.",
+      "sector_impact": "Economía y finanzas"
+    },
+    {
+      "title": "WEDex: Modelos Controlando Robots Bimanuales",
+      "summary": "WEDex evalúa modelos que controlan robots con manos de cinco dedos en tareas del mundo real, mostrando resultados mixtos en éxito.",
+      "category": "model",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.40532",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "robotica",
+        "modelos de IA",
+        "automatización"
+      ],
+      "what_changed": "Introducción de un marco para evaluar el control robótico mediante modelos de LLM.",
+      "why_it_matters": "Aporta avances en la robótica y el control de tareas complejas.",
+      "sector_impact": "Robótica"
+    },
+    {
+      "title": "PlayForge: Entrenamiento en Tiempo de Prueba para la Creación de Juegos",
+      "summary": "Se presenta PlayForge, un marco de entrenamiento en línea para la creación de juegos automatizada, mejorando verificación y eficiencia.",
+      "category": "tool",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.40781",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "juegos",
+        "creación automatizada",
+        "IA"
+      ],
+      "what_changed": "Desarrollo de un nuevo sistema para optimizar la creación de juegos con agentes de IA.",
+      "why_it_matters": "Transforma cómo se crean y prueban juegos, especialmente en entornos 2D y 3D.",
+      "sector_impact": "Entretenimiento y tecnología"
+    },
+    {
+      "title": "Continuous Compliance and Automated Assurance para Sistemas de IA Agente",
+      "summary": "Propuesta de un marco arquitectónico para asegurar el cumplimiento continuo en sistemas de IA agentada durante todo su ciclo de vida.",
+      "category": "framework",
+      "source_name": "ArXiv AI",
+      "source_url": "https://arxiv.org/abs/2612.40308",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "compliance",
         "IA",
-        "aprendizaje"
+        "auditoría"
       ],
-      "what_changed": "Desarrollo de BioBot como herramienta educativa.",
-      "why_it_matters": "Facilita el acceso a información biomedica, mejorando la educación y la comprensión.",
-      "sector_impact": "Transforma cómo los estudiantes interactúan y aprenden sobre biomedicina."
+      "what_changed": "Introducción de un nuevo enfoque para mantener evidencia de cumplimiento en IA.",
+      "why_it_matters": "Aborda las limitaciones de los ciclos de auditoría convencionales y mejora la confianza en sistemas de IA.",
+      "sector_impact": "Regulación y tecnología"
     },
     {
-      "title": "Session Master Kit: Mantenimiento de un ciclo autónomo",
-      "summary": "Kit de coordinación de código abierto para mantener un ciclo autónomo entre los agentes de LLM.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.39690",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "autonomía",
-        "gestión de sesiones",
-        "IA"
-      ],
-      "what_changed": "Introducción de un kit para la gestión de sesiones entre agentes.",
-      "why_it_matters": "Permite que varios proyectos se ejecuten simultáneamente y mejora la eficiencia.",
-      "sector_impact": "Optimiza flujos de trabajo en entornos de desarrollo complejo."
-    },
-    {
-      "title": "CAMSPER: Plataforma gobernada para ciencia intensiva de datos",
-      "summary": "Una plataforma de IA que permite la exploración y investigación científica apoyada por agentes.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.39236",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "ciencia",
-        "IA",
-        "plataforma"
-      ],
-      "what_changed": "Desarrollo de una nueva plataforma para la investigación científica.",
-      "why_it_matters": "Facilita la colaboración y mejora la gestión de proyectos científicos.",
-      "sector_impact": "Transforma la investigación científica mediante la automatización y el uso de IA."
-    },
-    {
-      "title": "Memory as Program: Nuevas bases para la experiencia de agentes LLM",
-      "summary": "Proporciona a los agentes de IA la capacidad de ejecutar su experiencia pasada como programas en lugar de solo revisarla.",
+      "title": "Trustworthy Agentic AI para Optimización del Diseño Multidisciplinario de Aeronaves",
+      "summary": "Se propone un marco de IA confiable que optimiza el diseño de aeronaves, garantizando transparencia y reproducibilidad en los flujos de trabajo.",
       "category": "framework",
       "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.38570",
+      "source_url": "https://arxiv.org/abs/2612.39850",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "memoria",
-        "modelo",
+        "aeronáutica",
+        "optimización",
         "IA"
       ],
-      "what_changed": "Introducción del marco MemAP para el uso de memoria.",
-      "why_it_matters": "Optimiza cómo los agentes utilizan su experiencia y toman decisiones.",
-      "sector_impact": "Mejora el rendimiento de los agentes en diversas aplicaciones."
-    },
-    {
-      "title": "DuplexCUA-Bench: Un nuevo marco para evaluar agentes de voz",
-      "summary": "Nuevo benchmark para evaluar agentes de voz en tareas de computadora utilizando interacción en tiempo real.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.32416",
-      "relevance_score": 6,
-      "status": "new",
-      "tags": [
-        "evaluación",
-        "agentes de voz",
-        "IA"
-      ],
-      "what_changed": "Desarrollo de un nuevo benchmark para la evaluación de agentes de voz.",
-      "why_it_matters": "Mejora la interacción natural entre humanos y máquinas.",
-      "sector_impact": "Transforma cómo se evalúan y mejoran los agentes de voz."
+      "what_changed": "Desarrollo de un nuevo marco para la automatización en el diseño de aeronaves.",
+      "why_it_matters": "Mejora la eficiencia y confiabilidad en el diseño aeronáutico.",
+      "sector_impact": "Aeronáutica"
     }
   ]
 }
