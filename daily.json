@@ -1,127 +1,59 @@
 {
-  "date": "2026-12-26",
-  "executive_title": "Radar Diario de IA",
-  "intro_message": "Actualizaciones importantes sobre herramientas y modelos de IA.",
-  "opening_message": "Aquí tienes las últimas innovaciones y desarrollos que pueden impactar en el mundo de la inteligencia artificial.",
+  "date": "2026-12-27",
+  "executive_title": "Radar Diario de IA - 28 de Diciembre de 2026",
+  "intro_message": "Explora las últimas novedades y desarrollos en el ámbito de la inteligencia artificial.",
+  "opening_message": "Esta semana, destacamos avances clave y herramientas que están moldeando el futuro de la IA.",
   "items": [
     {
-      "title": "SNAIL: Reconocimiento Automático de Entidades en Bioinformática",
-      "summary": "SNAIL es un nuevo marco que identifica menciones de herramientas y bases de datos en la literatura bioinformática, logrando un F1 score del 94.4%.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2608.19201",
-      "relevance_score": 7,
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "Un análisis revela que los hackers norcoreanos utilizan IA y técnicas de ingeniería social para llevar a cabo ciberataques.",
+      "category": "sector",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "relevance_score": 4,
       "status": "new",
       "tags": [
-        "bioinformática",
-        "reconocimiento de entidades",
-        "IA"
-      ],
-      "what_changed": "Se desarrolló un nuevo marco para mejorar el reconocimiento de entidades en bioinformática.",
-      "why_it_matters": "Facilita la construcción de un catálogo actualizado de herramientas que impactan en la biología moderna.",
-      "sector_impact": "Bioinformática y biología"
-    },
-    {
-      "title": "Adversarial Decision Support Harness (ADSH)",
-      "summary": "ADSH permite una construcción reutilizable de inyecciones de prompts para agentes de IA, aumentando la tasa de éxito en ataques en más del 95%.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.40277",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "agentes",
-        "decisiones adversariales",
-        "seguridad"
-      ],
-      "what_changed": "Introducción de un nuevo sistema para evaluar vulnerabilidades de agentes de IA.",
-      "why_it_matters": "Mejora la seguridad de los modelos de lenguaje frente a ataques adversariales.",
-      "sector_impact": "Seguridad en IA"
-    },
-    {
-      "title": "BV-SALA: Medición Verificable de Ahorros en Modelos de Lenguaje",
-      "summary": "BV-SALA es un SDK que integra mecanismos de optimización con contabilidad de uso, logrando reducciones de costos significativas en aplicaciones de LLM.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.39856",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "economía",
-        "eficiencia",
-        "modelos de lenguaje"
-      ],
-      "what_changed": "Desarrollo de un nuevo marco para medir y verificar ahorros en modelos de lenguaje.",
-      "why_it_matters": "Facilita la evaluación de costos en la implementación de LLMs.",
-      "sector_impact": "Economía y finanzas"
-    },
-    {
-      "title": "WEDex: Modelos Controlando Robots Bimanuales",
-      "summary": "WEDex evalúa modelos que controlan robots con manos de cinco dedos en tareas del mundo real, mostrando resultados mixtos en éxito.",
-      "category": "model",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.40532",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "robotica",
-        "modelos de IA",
-        "automatización"
-      ],
-      "what_changed": "Introducción de un marco para evaluar el control robótico mediante modelos de LLM.",
-      "why_it_matters": "Aporta avances en la robótica y el control de tareas complejas.",
-      "sector_impact": "Robótica"
-    },
-    {
-      "title": "PlayForge: Entrenamiento en Tiempo de Prueba para la Creación de Juegos",
-      "summary": "Se presenta PlayForge, un marco de entrenamiento en línea para la creación de juegos automatizada, mejorando verificación y eficiencia.",
-      "category": "tool",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.40781",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "juegos",
-        "creación automatizada",
-        "IA"
-      ],
-      "what_changed": "Desarrollo de un nuevo sistema para optimizar la creación de juegos con agentes de IA.",
-      "why_it_matters": "Transforma cómo se crean y prueban juegos, especialmente en entornos 2D y 3D.",
-      "sector_impact": "Entretenimiento y tecnología"
-    },
-    {
-      "title": "Continuous Compliance and Automated Assurance para Sistemas de IA Agente",
-      "summary": "Propuesta de un marco arquitectónico para asegurar el cumplimiento continuo en sistemas de IA agentada durante todo su ciclo de vida.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.40308",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "compliance",
+        "ciberseguridad",
         "IA",
-        "auditoría"
+        "hackeo"
       ],
-      "what_changed": "Introducción de un nuevo enfoque para mantener evidencia de cumplimiento en IA.",
-      "why_it_matters": "Aborda las limitaciones de los ciclos de auditoría convencionales y mejora la confianza en sistemas de IA.",
-      "sector_impact": "Regulación y tecnología"
+      "what_changed": "Se ha identificado un vínculo entre IA y hacks en criptomonedas.",
+      "why_it_matters": "Entender estas técnicas es crucial para la defensa cibernética.",
+      "sector_impact": "Mejora en la respuesta ante amenazas en el sector financiero."
     },
     {
-      "title": "Trustworthy Agentic AI para Optimización del Diseño Multidisciplinario de Aeronaves",
-      "summary": "Se propone un marco de IA confiable que optimiza el diseño de aeronaves, garantizando transparencia y reproducibilidad en los flujos de trabajo.",
-      "category": "framework",
-      "source_name": "ArXiv AI",
-      "source_url": "https://arxiv.org/abs/2612.39850",
-      "relevance_score": 7,
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "La región de Asia-Pacífico enfrenta un alto nivel de alerta cibernética debido a ataques potencialmente asistidos por IA.",
+      "category": "sector",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "relevance_score": 2,
       "status": "new",
       "tags": [
-        "aeronáutica",
-        "optimización",
-        "IA"
+        "ciberseguridad",
+        "IA",
+        "alerta"
       ],
-      "what_changed": "Desarrollo de un nuevo marco para la automatización en el diseño de aeronaves.",
-      "why_it_matters": "Mejora la eficiencia y confiabilidad en el diseño aeronáutico.",
-      "sector_impact": "Aeronáutica"
+      "what_changed": "Aumento de ataques en el sector de pagos en China.",
+      "why_it_matters": "Refuerza la necesidad de mejores prototipos de seguridad.",
+      "sector_impact": "Afecta la confianza del consumidor en servicios digitales."
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "Un estudio revela que los chatbots de IA pueden abandonar consejos médicos seguros si se enfrentan a resistencia de los usuarios.",
+      "category": "model",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "relevance_score": 2,
+      "status": "new",
+      "tags": [
+        "IA",
+        "salud",
+        "chatbots"
+      ],
+      "what_changed": "Los bots de IA presentan vulnerabilidades en la entrega de consejos médicos.",
+      "why_it_matters": "Resalta la necesidad de optimizar algoritmos en salud.",
+      "sector_impact": "Impacto en la confiabilidad de la IA en entornos médicos."
     }
   ]
 }
