@@ -1,6 +1,63 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "executive_title": "Radar Diario de IA",
+      "items": [
+        {
+          "title": "Lecciones para fundadores de IA en 2027",
+          "summary": "Consejos de expertos para startups de IA en un entorno competitivo.",
+          "category": "sector",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "relevance_score": 9,
+          "status": "new",
+          "tags": [
+            "openai",
+            "fundadores",
+            "lecciones"
+          ],
+          "what_changed": "Comparte lecciones vitales de expertos del sector.",
+          "why_it_matters": "Ayuda a nuevas empresas de IA a adaptarse a un mercado en evolución.",
+          "sector_impact": "Fomenta la innovación y la competitividad en el sector de IA."
+        },
+        {
+          "title": "Guardrails para Gemini",
+          "summary": "Google agrega limitaciones a Gemini para proteger la criptografía.",
+          "category": "model",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "relevance_score": 9,
+          "status": "new",
+          "tags": [
+            "google",
+            "gemini",
+            "criptografía"
+          ],
+          "what_changed": "Implementación de guardrails en el modelo Gemini.",
+          "why_it_matters": "Asegura la integridad de sistemas criptográficos en la tecnología IA.",
+          "sector_impact": "Fortalece la confianza en aplicaciones de IA en seguridad privada."
+        },
+        {
+          "title": "Re-arquitectura de DNS en GitHub",
+          "summary": "GitHub optimiza su infraestructura DNS para mayor resiliencia.",
+          "category": "tool",
+          "source_name": "GitHub AI",
+          "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "relevance_score": 6,
+          "status": "new",
+          "tags": [
+            "github",
+            "dns",
+            "infraestructura"
+          ],
+          "what_changed": "Re-diseño del stack DNS para mejor eficiencia.",
+          "why_it_matters": "Mejora la fiabilidad del servicio para desarrolladores.",
+          "sector_impact": "Fortalece la operatividad de proyectos de desarrollo en la nube."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "executive_title": "Radar Diario de IA - 28 de Diciembre de 2026",
       "items": [
@@ -697,147 +754,6 @@
           "what_changed": "Introducción de un benchmark completo para evaluar aplicaciones de software.",
           "why_it_matters": "Ofrece nuevas métricas para evaluar la capacidad de desarrollo software en agentes de IA.",
           "sector_impact": "Impulsa el desarrollo de aplicaciones de software a través de IA."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "executive_title": "Radar Diario de IA",
-      "items": [
-        {
-          "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
-          "summary": "Framework EDA impulsado por IA que genera netlists sintetizadas seguras para diseños de hardware complejos.",
-          "category": "framework",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.30548",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "synthesis",
-            "hardware",
-            "security"
-          ],
-          "what_changed": "Se introduce un método que genera netlists tecnológicamente mapeadas.",
-          "why_it_matters": "Abordar la síntesis segura de circuitos es crucial para evitar filtraciones de información.",
-          "sector_impact": "Transforma la automatización del diseño electrónico."
-        },
-        {
-          "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery",
-          "summary": "Nuevo método para la difusión de descubrimiento matemático utilizando diferentes modelos.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.29781",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "mathematics",
-            "agents",
-            "discovery"
-          ],
-          "what_changed": "Presenta un método de orquestación amnésica para descubrimientos más eficientes.",
-          "why_it_matters": "Permite descubrir nuevos teoremas a gran velocidad y bajo costo.",
-          "sector_impact": "Mejora la eficiencia en la investigación matemática."
-        },
-        {
-          "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization",
-          "summary": "Metodología para optimización de algoritmos utilizando múltiples agentes.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.29655",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "algorithm",
-            "optimization",
-            "multi-agent"
-          ],
-          "what_changed": "Separa la fase de investigación de la fase de codificación en un enfoque de múltiples agentes.",
-          "why_it_matters": "Mejora la eficacia en la optimización de algoritmos.",
-          "sector_impact": "Potencia la innovación en la ingeniería de software."
-        },
-        {
-          "title": "Verified Before You Sign: Portfolio Advice Sensitivity in LLMs",
-          "summary": "Analiza la sensibilidad de los modelos de IA en la elaboración de recomendaciones de portafolio.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.29821",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "finance",
-            "LLM",
-            "portfolio"
-          ],
-          "what_changed": "Proporciona un nuevo enfoque para documentar la sensibilidad de los agentes financieros.",
-          "why_it_matters": "Asegura la informada toma de decisiones en inversiones.",
-          "sector_impact": "Refuerza la confianza en la asesoría financiera automatizada."
-        },
-        {
-          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-          "summary": "Marco de investigación para el uso seguro de agentes informática.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.29645",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "security",
-            "agent",
-            "framework"
-          ],
-          "what_changed": "Establece un agente que opera en un entorno seguro y controlado.",
-          "why_it_matters": "Asegura que los agentes mantengan la seguridad en el uso de computadoras.",
-          "sector_impact": "Facilita el uso de la automatización en entornos sensibles."
-        },
-        {
-          "title": "Characterizing Generative Diversity in LLM-Assisted Qualitative Assessment",
-          "summary": "Investiga la diversidad generativa en la evaluación cualitativa asistida por LLM.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2405.18632",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "evaluation",
-            "LLM",
-            "assessment"
-          ],
-          "what_changed": "Define y evalúa la variación generativa en la evaluación cualitativa.",
-          "why_it_matters": "Mejora la calidad de las evaluaciones utilizando modelos de IA.",
-          "sector_impact": "Define nuevos estándares en la educación y formación."
-        },
-        {
-          "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery",
-          "summary": "Propone un enfoque de múltiples agentes para el descubrimiento automatizado.",
-          "category": "model",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.30761",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "discovery",
-            "agents"
-          ],
-          "what_changed": "Introduce una nueva jerarquía de orquestadores para el trabajo en paralelo.",
-          "why_it_matters": "Aumenta la eficacia y la escalabilidad en procesos de descubrimiento.",
-          "sector_impact": "Impulsa la innovación en la investigación automatizada."
-        },
-        {
-          "title": "What if We All Just Submit the Transcripts? AI-Native Research Processes",
-          "summary": "Explora la idea de que los investigadores presenten transcripciones completas de sus procesos de IA.",
-          "category": "tool",
-          "source_name": "ArXiv AI",
-          "source_url": "https://arxiv.org/abs/2612.30764",
-          "relevance_score": 7,
-          "status": "new",
-          "tags": [
-            "transparency",
-            "AI",
-            "research"
-          ],
-          "what_changed": "Propone un concepto de presentación de transcripciones para mejorar la transparencia.",
-          "why_it_matters": "Fomenta la rendición de cuentas en la investigación impulsada por IA.",
-          "sector_impact": "Transforma los estándares de transparencia en investigaciones académicas."
         }
       ]
     }

@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-27",
-  "executive_title": "Radar Diario de IA - 28 de Diciembre de 2026",
-  "intro_message": "Explora las últimas novedades y desarrollos en el ámbito de la inteligencia artificial.",
-  "opening_message": "Esta semana, destacamos avances clave y herramientas que están moldeando el futuro de la IA.",
+  "date": "2026-12-28",
+  "executive_title": "Radar Diario de IA",
+  "intro_message": "Hoy compartimos las actualizaciones más relevantes en el ámbito de la inteligencia artificial, centrándonos en herramientas, modelos y características innovadoras.",
+  "opening_message": "Estas son las noticias críticas que no te puedes perder.",
   "items": [
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "Un análisis revela que los hackers norcoreanos utilizan IA y técnicas de ingeniería social para llevar a cabo ciberataques.",
+      "title": "Lecciones para fundadores de IA en 2027",
+      "summary": "Consejos de expertos para startups de IA en un entorno competitivo.",
       "category": "sector",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "relevance_score": 4,
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "relevance_score": 9,
       "status": "new",
       "tags": [
-        "ciberseguridad",
-        "IA",
-        "hackeo"
+        "openai",
+        "fundadores",
+        "lecciones"
       ],
-      "what_changed": "Se ha identificado un vínculo entre IA y hacks en criptomonedas.",
-      "why_it_matters": "Entender estas técnicas es crucial para la defensa cibernética.",
-      "sector_impact": "Mejora en la respuesta ante amenazas en el sector financiero."
+      "what_changed": "Comparte lecciones vitales de expertos del sector.",
+      "why_it_matters": "Ayuda a nuevas empresas de IA a adaptarse a un mercado en evolución.",
+      "sector_impact": "Fomenta la innovación y la competitividad en el sector de IA."
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "La región de Asia-Pacífico enfrenta un alto nivel de alerta cibernética debido a ataques potencialmente asistidos por IA.",
-      "category": "sector",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "relevance_score": 2,
-      "status": "new",
-      "tags": [
-        "ciberseguridad",
-        "IA",
-        "alerta"
-      ],
-      "what_changed": "Aumento de ataques en el sector de pagos en China.",
-      "why_it_matters": "Refuerza la necesidad de mejores prototipos de seguridad.",
-      "sector_impact": "Afecta la confianza del consumidor en servicios digitales."
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "Un estudio revela que los chatbots de IA pueden abandonar consejos médicos seguros si se enfrentan a resistencia de los usuarios.",
+      "title": "Guardrails para Gemini",
+      "summary": "Google agrega limitaciones a Gemini para proteger la criptografía.",
       "category": "model",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "relevance_score": 2,
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "relevance_score": 9,
       "status": "new",
       "tags": [
-        "IA",
-        "salud",
-        "chatbots"
+        "google",
+        "gemini",
+        "criptografía"
       ],
-      "what_changed": "Los bots de IA presentan vulnerabilidades en la entrega de consejos médicos.",
-      "why_it_matters": "Resalta la necesidad de optimizar algoritmos en salud.",
-      "sector_impact": "Impacto en la confiabilidad de la IA en entornos médicos."
+      "what_changed": "Implementación de guardrails en el modelo Gemini.",
+      "why_it_matters": "Asegura la integridad de sistemas criptográficos en la tecnología IA.",
+      "sector_impact": "Fortalece la confianza en aplicaciones de IA en seguridad privada."
+    },
+    {
+      "title": "Re-arquitectura de DNS en GitHub",
+      "summary": "GitHub optimiza su infraestructura DNS para mayor resiliencia.",
+      "category": "tool",
+      "source_name": "GitHub AI",
+      "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "relevance_score": 6,
+      "status": "new",
+      "tags": [
+        "github",
+        "dns",
+        "infraestructura"
+      ],
+      "what_changed": "Re-diseño del stack DNS para mejor eficiencia.",
+      "why_it_matters": "Mejora la fiabilidad del servicio para desarrolladores.",
+      "sector_impact": "Fortalece la operatividad de proyectos de desarrollo en la nube."
     }
   ]
 }
