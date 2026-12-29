@@ -1,59 +1,93 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Hoy compartimos las actualizaciones más relevantes en el ámbito de la inteligencia artificial, centrándonos en herramientas, modelos y características innovadoras.",
-  "opening_message": "Estas son las noticias críticas que no te puedes perder.",
+  "intro_message": "Descubre las noticias más relevantes en el mundo de la inteligencia artificial.",
+  "opening_message": "Este radar incluye las últimas herramientas, modelos y lanzamientos que están impactando el sector de la IA.",
   "items": [
     {
-      "title": "Lecciones para fundadores de IA en 2027",
-      "summary": "Consejos de expertos para startups de IA en un entorno competitivo.",
-      "category": "sector",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "relevance_score": 9,
-      "status": "new",
-      "tags": [
-        "openai",
-        "fundadores",
-        "lecciones"
-      ],
-      "what_changed": "Comparte lecciones vitales de expertos del sector.",
-      "why_it_matters": "Ayuda a nuevas empresas de IA a adaptarse a un mercado en evolución.",
-      "sector_impact": "Fomenta la innovación y la competitividad en el sector de IA."
-    },
-    {
-      "title": "Guardrails para Gemini",
-      "summary": "Google agrega limitaciones a Gemini para proteger la criptografía.",
-      "category": "model",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "relevance_score": 9,
-      "status": "new",
-      "tags": [
-        "google",
-        "gemini",
-        "criptografía"
-      ],
-      "what_changed": "Implementación de guardrails en el modelo Gemini.",
-      "why_it_matters": "Asegura la integridad de sistemas criptográficos en la tecnología IA.",
-      "sector_impact": "Fortalece la confianza en aplicaciones de IA en seguridad privada."
-    },
-    {
-      "title": "Re-arquitectura de DNS en GitHub",
-      "summary": "GitHub optimiza su infraestructura DNS para mayor resiliencia.",
+      "title": "60 de nuestros mayores anuncios en 2026",
+      "summary": "Una cronología de 60 de los principales lanzamientos de Google AI en 2026, que incluye Gemini 4 y Gemini Omni.",
       "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "relevance_score": 9,
+      "status": "new",
+      "tags": [
+        "Gemini",
+        "lanzamientos",
+        "novedades"
+      ],
+      "what_changed": "Se anunciaron varias herramientas y modelos avanzados de IA.",
+      "why_it_matters": "Estos anuncios marcan un avance significativo en la tecnología de IA que puede ser aprovechado por desarrolladores.",
+      "sector_impact": "Alto, influirá en varias aplicaciones de IA en múltiples industrias."
+    },
+    {
+      "title": "Niels Provos sobre bcrypt, honeypots y agentes de IA",
+      "summary": "Charlas sobre la seguridad en el uso de agentes de IA y la ciberseguridad relacionada.",
+      "category": "model",
       "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "relevance_score": 8,
+      "status": "new",
+      "tags": [
+        "ciberseguridad",
+        "agentes",
+        "bypass"
+      ],
+      "what_changed": "Nuevas perspectivas sobre la seguridad de los agentes de IA.",
+      "why_it_matters": "Aumenta la conciencia sobre posibles vulnerabilidades en tecnologías de IA.",
+      "sector_impact": "Moderado, especialmente en empresas que integran IA."
+    },
+    {
+      "title": "Últimas novedades de IA anunciadas en diciembre de 2026",
+      "summary": "Actualizaciones recientes de Google sobre avances de IA.",
+      "category": "tool",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "relevance_score": 7,
+      "status": "new",
+      "tags": [
+        "actualizaciones",
+        "IA",
+        "Google"
+      ],
+      "what_changed": "Se divulgaron nuevos avances y mejoras en sus modelos de IA.",
+      "why_it_matters": "Se mantiene al mercado informado sobre las últimas tendencias y herramientas.",
+      "sector_impact": "Alto, contribuye a la evolución de productos basados en IA."
+    },
+    {
+      "title": "¿Puede un juego de adivinanza controlar la IA?",
+      "summary": "Explora cómo Perplexity ofrece una medida precisa de las capacidades de los modelos de IA.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "relevance_score": 6,
       "status": "new",
       "tags": [
-        "github",
-        "dns",
-        "infraestructura"
+        "herramientas",
+        "métricas",
+        "IA"
       ],
-      "what_changed": "Re-diseño del stack DNS para mejor eficiencia.",
-      "why_it_matters": "Mejora la fiabilidad del servicio para desarrolladores.",
-      "sector_impact": "Fortalece la operatividad de proyectos de desarrollo en la nube."
+      "what_changed": "Introducción de un nuevo enfoque para medir IA.",
+      "why_it_matters": "Puede ayudar a prevenir errores en la investigación y desarrollo de IA.",
+      "sector_impact": "Moderado, especialmente en laboratorios de investigación."
+    },
+    {
+      "title": "AI será más barato de usar y más caro de construir en 2027",
+      "summary": "Predicciones sobre cambios en el costo de utilizar y desarrollar IA.",
+      "category": "tool",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "relevance_score": 5,
+      "status": "new",
+      "tags": [
+        "tendencias",
+        "mercado",
+        "IA"
+      ],
+      "what_changed": "Análisis sobre cambios económicos en el sector de IA.",
+      "why_it_matters": "Impactará las decisiones de inversión y desarrollo en inteligencia artificial.",
+      "sector_impact": "Alto, afectará cómo las empresas manejan recursos y estrategia."
     }
   ]
 }
