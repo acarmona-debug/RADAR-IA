@@ -1,93 +1,56 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Descubre las noticias más relevantes en el mundo de la inteligencia artificial.",
-  "opening_message": "Este radar incluye las últimas herramientas, modelos y lanzamientos que están impactando el sector de la IA.",
+  "intro_message": "Descubre las últimas herramientas y características en el ámbito de la inteligencia artificial.",
+  "opening_message": "En esta edición, priorizamos las innovaciones y desarrollos que transforman el sector de la IA.",
   "items": [
     {
-      "title": "60 de nuestros mayores anuncios en 2026",
-      "summary": "Una cronología de 60 de los principales lanzamientos de Google AI en 2026, que incluye Gemini 4 y Gemini Omni.",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Revisión de las historias más relevantes sobre agentes de codificación y automatización en GitHub.",
       "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "relevance_score": 9,
-      "status": "new",
-      "tags": [
-        "Gemini",
-        "lanzamientos",
-        "novedades"
-      ],
-      "what_changed": "Se anunciaron varias herramientas y modelos avanzados de IA.",
-      "why_it_matters": "Estos anuncios marcan un avance significativo en la tecnología de IA que puede ser aprovechado por desarrolladores.",
-      "sector_impact": "Alto, influirá en varias aplicaciones de IA en múltiples industrias."
-    },
-    {
-      "title": "Niels Provos sobre bcrypt, honeypots y agentes de IA",
-      "summary": "Charlas sobre la seguridad en el uso de agentes de IA y la ciberseguridad relacionada.",
-      "category": "model",
       "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
       "relevance_score": 8,
       "status": "new",
       "tags": [
-        "ciberseguridad",
         "agentes",
-        "bypass"
+        "automatización"
       ],
-      "what_changed": "Nuevas perspectivas sobre la seguridad de los agentes de IA.",
-      "why_it_matters": "Aumenta la conciencia sobre posibles vulnerabilidades en tecnologías de IA.",
-      "sector_impact": "Moderado, especialmente en empresas que integran IA."
+      "what_changed": "Nuevas estrategias para la implementación de agentes de codificación.",
+      "why_it_matters": "Facilita el trabajo de los desarrolladores, permitiendo centrarse en tareas más creativas.",
+      "sector_impact": "Aligera la carga de trabajo en el desarrollo de software."
     },
     {
-      "title": "Últimas novedades de IA anunciadas en diciembre de 2026",
-      "summary": "Actualizaciones recientes de Google sobre avances de IA.",
+      "title": "Getting rid of AI pop-ups in Google Docs",
+      "summary": "Instrucciones para desactivar las molestas ventanas emergentes de 'escribir con Gemini' en Google Docs.",
       "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "actualizaciones",
-        "IA",
-        "Google"
+        "Google Docs",
+        "Gemini"
       ],
-      "what_changed": "Se divulgaron nuevos avances y mejoras en sus modelos de IA.",
-      "why_it_matters": "Se mantiene al mercado informado sobre las últimas tendencias y herramientas.",
-      "sector_impact": "Alto, contribuye a la evolución de productos basados en IA."
+      "what_changed": "Actualización de opciones de personalización en Google Docs.",
+      "why_it_matters": "Mejora la experiencia del usuario al eliminar interrupciones innecesarias.",
+      "sector_impact": "Aumenta la productividad en entornos de trabajo colaborativo."
     },
     {
-      "title": "¿Puede un juego de adivinanza controlar la IA?",
-      "summary": "Explora cómo Perplexity ofrece una medida precisa de las capacidades de los modelos de IA.",
-      "category": "tool",
+      "title": "Nvidia’s biggest startup bets since 2023",
+      "summary": "Un análisis de las principales inversiones de Nvidia en startups de IA, abarcando más de 100 empresas.",
+      "category": "sector",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "relevance_score": 6,
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "relevance_score": 7,
       "status": "new",
       "tags": [
-        "herramientas",
-        "métricas",
-        "IA"
+        "inversiones",
+        "startups"
       ],
-      "what_changed": "Introducción de un nuevo enfoque para medir IA.",
-      "why_it_matters": "Puede ayudar a prevenir errores en la investigación y desarrollo de IA.",
-      "sector_impact": "Moderado, especialmente en laboratorios de investigación."
-    },
-    {
-      "title": "AI será más barato de usar y más caro de construir en 2027",
-      "summary": "Predicciones sobre cambios en el costo de utilizar y desarrollar IA.",
-      "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "relevance_score": 5,
-      "status": "new",
-      "tags": [
-        "tendencias",
-        "mercado",
-        "IA"
-      ],
-      "what_changed": "Análisis sobre cambios económicos en el sector de IA.",
-      "why_it_matters": "Impactará las decisiones de inversión y desarrollo en inteligencia artificial.",
-      "sector_impact": "Alto, afectará cómo las empresas manejan recursos y estrategia."
+      "what_changed": "Nuevos enfoques en la inversión de startups emergentes de IA.",
+      "why_it_matters": "Impulsa la innovación y expansión en el sector de la inteligencia artificial.",
+      "sector_impact": "Fomenta el desarrollo de nuevas tecnologías disruptivas."
     }
   ]
 }
