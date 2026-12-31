@@ -1,56 +1,42 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Descubre las últimas herramientas y características en el ámbito de la inteligencia artificial.",
-  "opening_message": "En esta edición, priorizamos las innovaciones y desarrollos que transforman el sector de la IA.",
+  "intro_message": "Bienvenidos al Radar Diario de IA, donde destacamos las últimas innovaciones y herramientas en el mundo de la inteligencia artificial.",
+  "opening_message": "Aquí encontrarás las novedades más relevantes que pueden impactar tu trabajo y proyectos en el sector de la IA.",
   "items": [
     {
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "summary": "Revisión de las historias más relevantes sobre agentes de codificación y automatización en GitHub.",
+      "title": "Agentic Resource Discovery 1.0 y Banyan: Conectando Agentes a los Datos Abiertos del Mundo",
+      "summary": "Una nueva versión que permite que los agentes accedan a recursos de datos abiertos de manera más eficiente.",
       "category": "tool",
-      "source_name": "GitHub AI",
-      "source_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
       "relevance_score": 8,
       "status": "new",
       "tags": [
         "agentes",
-        "automatización"
+        "datos abiertos",
+        "descubrimiento"
       ],
-      "what_changed": "Nuevas estrategias para la implementación de agentes de codificación.",
-      "why_it_matters": "Facilita el trabajo de los desarrolladores, permitiendo centrarse en tareas más creativas.",
-      "sector_impact": "Aligera la carga de trabajo en el desarrollo de software."
+      "what_changed": "Lanzamiento de una versión mejorada del descubrimiento de recursos.",
+      "why_it_matters": "Facilita la integración y uso de datos abiertos para aplicaciones de IA.",
+      "sector_impact": "Aumenta la capacidad de los desarrolladores para construir aplicaciones más informadas."
     },
     {
-      "title": "Getting rid of AI pop-ups in Google Docs",
-      "summary": "Instrucciones para desactivar las molestas ventanas emergentes de 'escribir con Gemini' en Google Docs.",
+      "title": "Métodos para Cumplir tus Resoluciones de Año Nuevo con IA",
+      "summary": "Uso de herramientas como AI Mode y Personal Intelligence para ayudar a los usuarios a alcanzar sus metas.",
       "category": "tool",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "relevance_score": 7,
       "status": "new",
       "tags": [
-        "Google Docs",
-        "Gemini"
+        "herramientas",
+        "AI Mode",
+        "resoluciones"
       ],
-      "what_changed": "Actualización de opciones de personalización en Google Docs.",
-      "why_it_matters": "Mejora la experiencia del usuario al eliminar interrupciones innecesarias.",
-      "sector_impact": "Aumenta la productividad en entornos de trabajo colaborativo."
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023",
-      "summary": "Un análisis de las principales inversiones de Nvidia en startups de IA, abarcando más de 100 empresas.",
-      "category": "sector",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "inversiones",
-        "startups"
-      ],
-      "what_changed": "Nuevos enfoques en la inversión de startups emergentes de IA.",
-      "why_it_matters": "Impulsa la innovación y expansión en el sector de la inteligencia artificial.",
-      "sector_impact": "Fomenta el desarrollo de nuevas tecnologías disruptivas."
+      "what_changed": "Integración de inteligencia artificial en el proceso de cumplimiento de resoluciones.",
+      "why_it_matters": "Promueve el uso de IA en aplicaciones cotidianas, aumentando su aceptación.",
+      "sector_impact": "Mejora la relación del consumidor con tecnologías de IA."
     }
   ]
 }
