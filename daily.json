@@ -1,42 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "executive_title": "Radar Diario de IA",
-  "intro_message": "Bienvenidos al Radar Diario de IA, donde destacamos las últimas innovaciones y herramientas en el mundo de la inteligencia artificial.",
-  "opening_message": "Aquí encontrarás las novedades más relevantes que pueden impactar tu trabajo y proyectos en el sector de la IA.",
-  "items": [
-    {
-      "title": "Agentic Resource Discovery 1.0 y Banyan: Conectando Agentes a los Datos Abiertos del Mundo",
-      "summary": "Una nueva versión que permite que los agentes accedan a recursos de datos abiertos de manera más eficiente.",
-      "category": "tool",
-      "source_name": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "relevance_score": 8,
-      "status": "new",
-      "tags": [
-        "agentes",
-        "datos abiertos",
-        "descubrimiento"
-      ],
-      "what_changed": "Lanzamiento de una versión mejorada del descubrimiento de recursos.",
-      "why_it_matters": "Facilita la integración y uso de datos abiertos para aplicaciones de IA.",
-      "sector_impact": "Aumenta la capacidad de los desarrolladores para construir aplicaciones más informadas."
-    },
-    {
-      "title": "Métodos para Cumplir tus Resoluciones de Año Nuevo con IA",
-      "summary": "Uso de herramientas como AI Mode y Personal Intelligence para ayudar a los usuarios a alcanzar sus metas.",
-      "category": "tool",
-      "source_name": "Google AI",
-      "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "relevance_score": 7,
-      "status": "new",
-      "tags": [
-        "herramientas",
-        "AI Mode",
-        "resoluciones"
-      ],
-      "what_changed": "Integración de inteligencia artificial en el proceso de cumplimiento de resoluciones.",
-      "why_it_matters": "Promueve el uso de IA en aplicaciones cotidianas, aumentando su aceptación.",
-      "sector_impact": "Mejora la relación del consumidor con tecnologías de IA."
-    }
-  ]
+  "intro_message": "Bienvenido al radar diario de IA, donde priorizamos las herramientas, modelos y nuevas características que están dando forma al futuro de la inteligencia artificial.",
+  "opening_message": "Descubre lo más relevante en el mundo de la IA, desde nuevas integraciones hasta lanzamientos para desarrolladores.",
+  "items": []
 }
